@@ -1455,6 +1455,120 @@ export const aircraftModels: AircraftModel[] = [
     specNote:
       "Specifications are Piper Aircraft published figures from the M350 brochure: maximum cruise speed 213 ktas, maximum range 1,343 nm (ISA, no wind), cabin 4.1 ft wide and 12.3 ft long, and a six-seat configuration. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
   },
+  // ---------------------------------------------------------------------------
+  // Turboprop, ultra-long-range, and large-cabin additions.
+  // Specifications are manufacturer-published figures only.
+  // Cost and market-value inputs are intentionally omitted (not published by Calder).
+  // ---------------------------------------------------------------------------
+  {
+    slug: "daher-tbm-960",
+    name: "Daher TBM 960",
+    manufacturer: "Daher",
+    category: "Turboprop",
+    rangeNm: 1730,
+    rangeLabel: "Maximum range (max fuel, 252 KTAS, 45 min reserve)",
+    cruiseKtas: null,
+    highSpeedKtas: 330,
+    maxMach: null,
+    cabinHeightFt: null,
+    cabinWidthFt: null,
+    cabinLengthFt: 13.29,
+    passengersTypical: 5,
+    passengersMax: 5,
+    seatingLabel: "1 pilot + 5 passengers",
+    baggageCuFt: 35,
+    baggageNote: "Maximum luggage volume (large net), 35 cu ft",
+    engines: "One Pratt & Whitney Canada PT6E-66XT",
+    avionics: "Garmin G3000 with HomeSafe emergency autoland",
+    overview:
+      "The TBM 960 is Daher's single-engine turboprop, built around the owner-pilot and fast regional travel. Daher publishes a maximum range of 1,730 nm at 252 KTAS with maximum fuel and a 45-minute reserve, a maximum cruise speed of 330 kts, and typical accommodation for one pilot and five passengers. Its digitally controlled PT6E-66XT engine, Garmin G3000 flight deck, and HomeSafe emergency autoland make it a frequent comparison with the Pilatus PC-12 NGX for buyers who prioritize speed over cabin volume.",
+    cabinHighlights: [
+      "Typical accommodation of 1 pilot plus 5 passengers",
+      "Maximum cabin length of 13 ft 3.45 in",
+      "Maximum luggage volume of 35 cu ft with the large net",
+      "Pressurized cabin with electrically heated seats and dimmable windows",
+    ],
+    acquisitionNotes: [
+      "Confirm the PT6E-66XT engine program status, engine hours and cycles, and propeller condition.",
+      "Review Garmin G3000 software loads, HomeSafe autoland status, and installed options.",
+      "Check for unimproved-runway or training use and any damage history.",
+      "Review single-pilot insurance conditions and the pilot's training history.",
+    ],
+    specNote:
+      "Specifications are Daher published figures from the TBM 960 product page: maximum range 1,730 nm (maximum fuel, ISA, MTOW, no wind, one pilot, 45-minute fuel reserve, 31,000 ft, 252 KTAS), maximum cruise speed 330 kts, typical accommodation 1 pilot + 5 passengers, maximum cabin length 13 ft 3.45 in, and maximum luggage volume 35 cu ft. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  {
+    slug: "gulfstream-g800",
+    name: "Gulfstream G800",
+    manufacturer: "Gulfstream",
+    category: "Ultra Long Range",
+    rangeNm: 8200,
+    rangeLabel: "Maximum range (NBAA IFR, Mach 0.85, 8 passengers, 4 crew)",
+    cruiseKtas: null,
+    highSpeedKtas: null,
+    maxMach: 0.935,
+    cabinHeightFt: 6.25,
+    cabinWidthFt: 8.17,
+    cabinLengthFt: 46.83,
+    passengersTypical: 15,
+    passengersMax: 19,
+    seatingLabel: "Up to 19 passengers",
+    baggageCuFt: 195,
+    engines: "Two Rolls-Royce Pearl 700",
+    avionics: "Gulfstream Symmetry Flight Deck",
+    overview:
+      "The G800 is Gulfstream's longest-range business jet. Gulfstream publishes a maximum range of 8,200 nm, an NBAA IFR theoretical range at Mach 0.85 with eight passengers, four crew, and NBAA IFR reserves, and a high-speed cruise range of 7,000 nm at Mach 0.90. The cabin offers up to four living areas, seats up to 19 passengers, and sleeps up to 10, with the Symmetry Flight Deck and two Rolls-Royce Pearl 700 engines.",
+    cabinHighlights: [
+      "Finished cabin 6 ft 3 in high, 8 ft 2 in wide, and 46 ft 10 in long excluding baggage",
+      "Up to four living areas, seating for up to 19 passengers, and berthing for up to 10",
+      "Sixteen Gulfstream panoramic oval windows",
+      "Forward galley with forward and aft vacuum lavatories",
+    ],
+    acquisitionNotes: [
+      "Newer aircraft trade on delivery timing, cabin specification, and remaining warranty, so confirm the completion specification in writing.",
+      "Confirm Pearl 700 engine program enrollment and Symmetry Flight Deck software status.",
+      "Review logbooks, inspection records, and any damage history, including for aircraft that have changed registry.",
+      "International registry and import history matter for buyers who will operate outside the United States.",
+    ],
+    specNote:
+      "Specifications are Gulfstream published figures from the G800 product page: maximum range 8,200 nm (NBAA IFR theoretical range at Mach 0.85 with 8 passengers, 4 crew, and NBAA IFR reserves), long-range cruise Mach 0.85, high-speed cruise Mach 0.90, MMO Mach 0.935, finished cabin 6 ft 3 in high, 8 ft 2 in wide, and 46 ft 10 in long excluding baggage, up to 19 seats, and 195 cu ft of baggage. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  {
+    slug: "bombardier-global-5500",
+    name: "Bombardier Global 5500",
+    manufacturer: "Bombardier",
+    category: "Heavy",
+    rangeNm: 5900,
+    rangeLabel: "Maximum range (NBAA IFR, Mach 0.85, 8 passengers, 3 crew)",
+    cruiseKtas: null,
+    highSpeedKtas: null,
+    maxMach: 0.9,
+    cabinHeightFt: 6.17,
+    cabinWidthFt: 7.92,
+    cabinLengthFt: 40.75,
+    passengersTypical: 13,
+    passengersMax: 16,
+    seatingLabel: "Up to 16 passengers",
+    baggageCuFt: null,
+    engines: "Two Rolls-Royce Pearl 15",
+    avionics: "Bombardier Vision flight deck",
+    overview:
+      "The Global 5500 is the shorter-range member of Bombardier's Global 5500 and Global 6500 pair, sharing the Global cabin and Rolls-Royce Pearl 15 engines. Bombardier publishes a maximum range of 5,900 nm, a theoretical range with NBAA IFR reserves at Mach 0.85 with eight passengers and three crew, a top speed of Mach 0.90, and seating for up to 16 passengers. It suits owners who want a large Global cabin for transcontinental and intercontinental missions without stepping up to the longer-range Global models.",
+    cabinHighlights: [
+      "Cabin 6 ft 2 in high, 7 ft 11 in wide, and 40 ft 9 in long from the cockpit divider to the aft-most cabin, excluding baggage",
+      "Club, conference, and private suite layouts with Nuage seats",
+      "Up to 16 passengers",
+      "Bombardier cabin air purification system, circadian-based lighting, and 4K cabin entertainment",
+    ],
+    acquisitionNotes: [
+      "Distinguish the Global 5500 from the Global 6500 and earlier Global 5000 and 6000 aircraft on range, engines, avionics, and cabin.",
+      "Confirm Pearl 15 engine program enrollment and Vision flight deck software status.",
+      "Review cabin completion, connectivity, and any refurbishment history.",
+      "Check inspection status, logbook continuity, and damage history before the pre-buy.",
+    ],
+    specNote:
+      "Specifications are Bombardier published figures from the Global 5500 factsheet: maximum range 5,900 nm (theoretical range with NBAA IFR reserves, ISA, Mach 0.85, 8 passengers and 3 crew), top speed Mach 0.90, high-speed cruise Mach 0.88, typical cruise Mach 0.85, cabin 6 ft 2 in high, 7 ft 11 in wide, and 40 ft 9 in long, and up to 16 passengers. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
 ];
 
 export function getAircraft(slug: string): AircraftModel | undefined {

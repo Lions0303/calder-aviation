@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/JsonLd";
 import Link from "next/link";
 import { AircraftMark } from "@/components/AircraftMark";
 import { MissionFinder } from "@/components/MissionFinder";
@@ -7,6 +8,7 @@ import { inventory, listingModel } from "@/data/inventory";
 import { tools } from "@/data/tools";
 import { formatNumber, formatUsdCompact } from "@/lib/format";
 import { pageMetadata } from "@/lib/seo";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata = pageMetadata(
   "Calder Aviation",
@@ -20,6 +22,18 @@ export default function HomePage() {
 
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: SITE_NAME,
+          url: `${SITE_URL}/`,
+          description:
+            "Global aircraft acquisitions and advisory. Review representative brokerage inventory, aircraft data, and planning tools for private aviation decisions.",
+          publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+          inLanguage: "en-US",
+        }}
+      />
       <section className="relative overflow-hidden border-b border-line">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 py-20 lg:grid-cols-[1.15fr_0.85fr] lg:px-8 lg:py-28">
           <div>

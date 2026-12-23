@@ -1,3 +1,4 @@
+import { ToolJsonLd } from "@/components/ToolJsonLd";
 import { Suspense } from "react";
 import { CompareFromQuery } from "@/components/tools/CompareFromQuery";
 import { pageMetadata } from "@/lib/seo";
@@ -11,6 +12,7 @@ export const metadata = pageMetadata(
 export default function ComparePage() {
   return (
     <div className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
+      <ToolJsonLd href="/tools/compare" />
       <p className="kicker">Tool 03</p>
       <h1 className="mt-3 font-serif text-5xl text-ivory">Side-by-side comparison</h1>
       <p className="mt-4 max-w-3xl text-sm leading-7 text-slate">

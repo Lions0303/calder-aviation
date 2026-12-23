@@ -12,6 +12,7 @@ import {
 } from "@/data/aircraft";
 import { formatFeet, formatNumber, formatUsd, formatUsdCompact } from "@/lib/format";
 import { classForCategory } from "@/data/aircraftClasses";
+import { modelFaqs, relatedGuides } from "@/data/aircraftModelContent";
 import { pageMetadata } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 
@@ -56,6 +57,9 @@ export default async function AircraftModelPage({ params }: { params: Promise<{ 
       value: `${formatNumber(model.highSpeedKtas)} kt`,
     });
   }
+  if (model.cruiseKtas === null && model.highSpeedKtas === null && model.maxMach !== null) {
+    specs.push({ label: "Maximum operating Mach", value: `Mach ${model.maxMach}` });
+  }
   if (model.cabinHeightFt !== null) specs.push({ label: "Cabin height", value: formatFeet(model.cabinHeightFt) });
   if (model.cabinWidthFt !== null) specs.push({ label: "Cabin width", value: formatFeet(model.cabinWidthFt) });
   if (model.cabinLengthFt !== null) specs.push({ label: "Cabin length", value: formatFeet(model.cabinLengthFt) });
@@ -67,18 +71,35 @@ export default async function AircraftModelPage({ params }: { params: Promise<{ 
   if (withCosts && annual !== null) specs.push({ label: "Typical annual budget, 400 hr", value: formatUsd(annual) });
 
   const cruiseForSchema = model.cruiseKtas ?? model.highSpeedKtas;
+  const faqs = modelFaqs(model);
+  const related = relatedGuides(model);
+  const pageUrl = `${SITE_URL}/aircraft/${model.slug}/`;
+  const breadcrumbItems = [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+    { "@type": "ListItem", position: 2, name: "Aircraft", item: `${SITE_URL}/aircraft/` },
+    ...(classHub
+      ? [{ "@type": "ListItem", position: 3, name: classHub.name, item: `${SITE_URL}/aircraft/class/${classHub.slug}/` }]
+      : []),
+    {
+      "@type": "ListItem",
+      position: classHub ? 4 : 3,
+      name: model.name,
+      item: pageUrl,
+    },
+  ];
 
   return (
     <div className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
       <JsonLd
-        data={{
+        data={[
+        {
           "@context": "https://schema.org",
           "@type": "Product",
           name: model.name,
           brand: model.manufacturer,
           category: model.category,
           description: model.overview,
-          url: `${SITE_URL}/aircraft/${model.slug}`,
+          url: pageUrl,
           additionalProperty: [
             { "@type": "PropertyValue", name: "Range", value: `${model.rangeNm} nm` },
             ...(cruiseForSchema !== null
@@ -86,7 +107,22 @@ export default async function AircraftModelPage({ params }: { params: Promise<{ 
               : []),
             { "@type": "PropertyValue", name: "Passengers", value: String(model.passengersMax) },
           ],
-        }}
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: breadcrumbItems,
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqs.map((faq) => ({
+            "@type": "Question",
+            name: faq.question,
+            acceptedAnswer: { "@type": "Answer", text: faq.answer },
+          })),
+        },
+        ]}
       />
       <nav aria-label="Breadcrumb" className="text-xs uppercase tracking-[0.16em] text-slate">
         <Link href="/" className="hover:text-gold-bright">Home</Link>
@@ -202,7 +238,36 @@ export default async function AircraftModelPage({ params }: { params: Promise<{ 
           .
         </p>
       ) : null}
-      <p className="mt-6 text-sm leading-7 text-slate">
+      <section className="mt-14" aria-labelledby="buyer-seller-faqs">
+        <h2 id="buyer-seller-faqs" className="font-serif text-4xl text-ivory">
+          Buyer &amp; Seller FAQs
+        </h2>
+        <div className="mt-6 grid gap-4 lg:grid-cols-2">
+          {faqs.map((faq) => (
+            <div key={faq.question} className="panel p-6">
+              <h3 className="font-serif text-2xl text-ivory">{faq.question}</h3>
+              <p className="mt-3 text-sm leading-7 text-ivory-muted">{faq.answer}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-14" aria-labelledby="related-guides">
+        <h2 id="related-guides" className="font-serif text-4xl text-ivory">
+          Related Guides &amp; Comparisons
+        </h2>
+        <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {related.map((link) => (
+            <li key={link.href}>
+              <Link href={link.href} className="panel block h-full p-4 text-sm text-gold-bright hover:border-gold">
+                {link.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <p className="mt-10 text-sm leading-7 text-slate">
         {model.specNote ??
           "Range figures follow manufacturer NBAA IFR publications where available. Operating costs assume $6.75 per gallon and a managed-aircraft cost structure. Market values are typical ranges for orientation, not appraisals."}
       </p>

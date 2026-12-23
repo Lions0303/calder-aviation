@@ -1,3 +1,4 @@
+import { ToolJsonLd } from "@/components/ToolJsonLd";
 import { Suspense, type ReactNode } from "react";
 import { RangePlanner } from "@/components/tools/RangePlanner";
 import { pageMetadata } from "@/lib/seo";
@@ -35,6 +36,7 @@ function ToolFrame({
 }) {
   return (
     <div className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
+      <ToolJsonLd href="/tools/range-planner" />
       <p className="kicker">{kicker}</p>
       <h1 className="mt-3 font-serif text-5xl text-ivory">{title}</h1>
       <p className="mt-4 max-w-3xl text-sm leading-7 text-slate">{copy}</p>

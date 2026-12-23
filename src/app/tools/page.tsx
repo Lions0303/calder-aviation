@@ -1,6 +1,8 @@
+import { JsonLd } from "@/components/JsonLd";
 import Link from "next/link";
 import { tools } from "@/data/tools";
 import { pageMetadata } from "@/lib/seo";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata = pageMetadata(
   "Interactive Tools",
@@ -11,6 +13,36 @@ export const metadata = pageMetadata(
 export default function ToolsPage() {
   return (
     <div className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
+      <JsonLd
+        data={[
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            name: "Interactive Tools",
+            description:
+              "Private aviation planning tools for range, operating cost, comparison, ownership break-even, tax depreciation, pre-buy inspection, and valuation.",
+            url: `${SITE_URL}/tools/`,
+            isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE_URL}/` },
+            mainEntity: {
+              "@type": "ItemList",
+              itemListElement: tools.map((tool, index) => ({
+                "@type": "ListItem",
+                position: index + 1,
+                name: tool.name,
+                url: `${SITE_URL}${tool.href}/`,
+              })),
+            },
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+              { "@type": "ListItem", position: 2, name: "Tools", item: `${SITE_URL}/tools/` },
+            ],
+          },
+        ]}
+      />
       <p className="kicker">Tools</p>
       <h1 className="mt-3 font-serif text-5xl text-ivory">Planning instruments</h1>
       <p className="mt-4 max-w-3xl text-sm leading-7 text-slate">

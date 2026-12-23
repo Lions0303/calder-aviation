@@ -32,7 +32,7 @@ export const aircraftClasses: AircraftClass[] = [
       "Ultra-long-range jets explained for buyers and sellers: intercontinental missions, cabin and crew tradeoffs, the models in the Calder directory, and pre-buy focus.",
     h1: "Ultra-Long-Range Jets",
     intro: [
-      "Ultra-long-range jets are purpose-built business aircraft designed for nonstop intercontinental flights, with cabins laid out in several living areas and ranges that, in the Calder aircraft directory, run from about 6,450 nm to 8,000 nm. They are the aircraft principals choose when the mission regularly crosses oceans and a fuel stop would cost time, comfort, or discretion.",
+      "Ultra-long-range jets are purpose-built business aircraft designed for nonstop intercontinental flights, with cabins laid out in several living areas and ranges that, in the Calder aircraft directory, run from about 6,450 nm to 8,200 nm. They are the aircraft principals choose when the mission regularly crosses oceans and a fuel stop would cost time, comfort, or discretion.",
       "This hub brings together the ultra-long-range models in the Calder directory, the missions the class is built for, the tradeoffs buyers should weigh, and the checks that matter most before an acquisition or a sale.",
     ],
     mission: [
@@ -74,6 +74,7 @@ export const aircraftClasses: AircraftClass[] = [
       "gulfstream-g650er": "Established ultra-long-range Gulfstream with a published 7,500 nm range and a deep installed base.",
       "gulfstream-g600": "Current-generation Gulfstream with Symmetry flight deck and a published 6,600 nm range.",
       "gulfstream-g550": "Previous-generation long-range workhorse with a long cabin and a published 6,750 nm range.",
+      "gulfstream-g800": "Gulfstream's longest-range business jet, with a published maximum range of 8,200 nm and up to four living areas.",
       "bombardier-global-8000": "Bombardier's longest-range purpose-built business jet, published at 8,000 nm.",
       "bombardier-global-7500": "Four-living-space Global cabin with a published 7,700 nm range.",
       "bombardier-global-6500": "Proven Global cabin with Pearl 15 engines and a published 6,600 nm range.",
@@ -84,7 +85,7 @@ export const aircraftClasses: AircraftClass[] = [
       {
         question: "What is an ultra-long-range jet?",
         answer:
-          "An ultra-long-range jet is a large business jet designed for nonstop intercontinental flights, typically with a cabin divided into several living areas. In the Calder aircraft directory, ultra-long-range models show published NBAA IFR ranges from about 6,450 nm to 8,000 nm.",
+          "An ultra-long-range jet is a large business jet designed for nonstop intercontinental flights, typically with a cabin divided into several living areas. In the Calder aircraft directory, ultra-long-range models show published NBAA IFR ranges from about 6,450 nm to 8,200 nm.",
       },
       {
         question: "How is an ultra-long-range jet different from a large-cabin jet?",
@@ -127,7 +128,7 @@ export const aircraftClasses: AircraftClass[] = [
       "Large-cabin jets explained for buyers and sellers: transcontinental and transatlantic missions, cabin and runway tradeoffs, models in the Calder directory, and pre-buy focus.",
     h1: "Large-Cabin Jets",
     intro: [
-      "Large-cabin jets, often called heavy jets, offer wide, stand-up cabins and the range for transcontinental and many transatlantic missions without the full scale and cost structure of an ultra-long-range flagship. In the Calder aircraft directory, the large-cabin models show published NBAA IFR ranges from about 4,000 nm to 5,500 nm.",
+      "Large-cabin jets, often called heavy jets, offer wide, stand-up cabins and the range for transcontinental and many transatlantic missions without the full scale and cost structure of an ultra-long-range flagship. In the Calder aircraft directory, the large-cabin models show published NBAA IFR ranges from about 4,000 nm to 5,900 nm.",
       "This hub gathers the large-cabin models listed in the directory under the heavy category, explains the missions the class serves, and sets out the tradeoffs and pre-buy checks that matter to buyers and sellers.",
     ],
     mission: [
@@ -168,6 +169,7 @@ export const aircraftClasses: AircraftClass[] = [
       "dassault-falcon-6x": "Contemporary twin-engine heavy jet with a wide cabin and a published 5,500 nm range.",
       "bombardier-challenger-650": "Heavy jet with a wide cabin and a published 4,000 nm range, often used for corporate shuttles.",
       "dassault-falcon-2000lxs": "Large-cabin twin with a published 4,000 nm range and Dassault short-field performance.",
+      "bombardier-global-5500": "Global cabin with Pearl 15 engines and a published maximum range of 5,900 nm, the shorter-range sibling of the Global 6500.",
     },
     faqs: [
       {
@@ -178,7 +180,7 @@ export const aircraftClasses: AircraftClass[] = [
       {
         question: "Which large-cabin jets are in the Calder aircraft directory?",
         answer:
-          "The directory lists the Gulfstream G500, Dassault Falcon 6X, Bombardier Challenger 650, and Dassault Falcon 2000LXS in the heavy category that this hub covers.",
+          "The directory lists the Bombardier Global 5500, Gulfstream G500, Dassault Falcon 6X, Bombardier Challenger 650, and Dassault Falcon 2000LXS in the heavy category that this hub covers.",
       },
       {
         question: "Can a large-cabin jet fly across the Atlantic nonstop?",
@@ -540,6 +542,103 @@ export const aircraftClasses: AircraftClass[] = [
       { href: "/tools/compare", label: "Compare aircraft" },
     ],
     adjacent: ["light-jets", "midsize-jets"],
+  },
+  {
+    slug: "turboprops",
+    name: "Turboprops",
+    category: "Turboprop",
+    titleTag: "Turboprops: Models, Missions and Buyer Guide | Calder",
+    metaDescription:
+      "Turboprops explained for buyers and sellers: regional missions, single and twin-engine options, runway access, the turboprop models in the Calder directory, and pre-buy focus.",
+    h1: "Turboprops",
+    intro: [
+      "Turboprops are propeller aircraft powered by turbine engines. They are widely used for regional business and personal travel, and many can operate from shorter runways than comparable jets, including some unimproved strips depending on the model and conditions. Calder Aviation advises on pistons, turboprops, and jets, and this hub covers the turboprop side of that range.",
+      "This hub brings together the turboprop models in the Calder directory, the missions the class is built for, the tradeoffs buyers should weigh, and the checks that matter most before an acquisition or a sale.",
+    ],
+    mission: [
+      {
+        heading: "Typical missions",
+        paragraphs: [
+          "Typical turboprop missions are regional trips with a small group, such as travel between business locations, visits to remote sites, and personal travel where airline schedules are limited. Turboprops can carry passengers and cargo, and some models have a cargo door that makes loading bulky items easier.",
+          "Published range figures for turboprops can use different assumptions, such as an NBAA IFR range or a maximum range at a long-range cruise setting with a stated reserve. Compare the stated basis before comparing range across models, and use the range planner to test a specific route.",
+        ],
+      },
+      {
+        heading: "Single, twin and runway tradeoffs",
+        paragraphs: [
+          "Single-engine turboprops are simpler in layout and are often flown by owner-pilots, while twin-engine turboprops add a second engine, which brings different training, insurance, and maintenance considerations. Cabin size, cargo flexibility, and cruise speed vary by model, so buyers often compare single and twin designs side by side.",
+          "Turboprops are generally slower than jets, but they can offer access to shorter runways and more flexible cabin and cargo arrangements. Owners whose trips get longer or who want higher cruise speeds often compare turboprops with light jets and very light jets.",
+        ],
+      },
+    ],
+    fits: [
+      "Owner-pilots and businesses flying regional trips with a small group.",
+      "Operators that need access to shorter runways or remote destinations.",
+      "Owners moving up from a piston aircraft who want turbine performance and a pressurized cabin.",
+    ],
+    tradeoffs: [
+      "Lower cruise speeds than jets on longer sectors.",
+      "Smaller cabins than midsize and larger jets.",
+      "Single-engine turbine operations are sensitive to insurance and training requirements.",
+      "Engine and propeller overhaul status has a significant effect on value.",
+    ],
+    buyerChecks: [
+      "Complete airframe, engine, and propeller logbooks, with no unexplained gaps.",
+      "Engine and propeller overhaul status and program enrollment, where applicable.",
+      "Landing gear condition and any unimproved-runway or rough-field history.",
+      "Avionics configuration, software loads, and installed equipment such as ice protection.",
+      "Corrosion, damage history, and compliance with applicable airworthiness directives.",
+      "Insurance and training requirements for the intended pilots.",
+    ],
+    modelNotes: {
+      "pilatus-pc-12-ngx":
+        "Single-engine turboprop with a pressurized cabin, a standard cargo door, and a published range of about 1,800 nm.",
+      "beechcraft-king-air-360":
+        "Twin-engine turboprop flagship with autothrottles, the Pro Line Fusion flight deck, and a published range of about 1,800 nm.",
+      "daher-tbm-960":
+        "Single-engine turboprop aimed at owner-pilots, with a published maximum range of 1,730 nm, a maximum cruise speed of 330 kts, and HomeSafe emergency autoland.",
+    },
+    faqs: [
+      {
+        question: "What is a turboprop aircraft?",
+        answer:
+          "A turboprop is a propeller aircraft powered by one or more turbine engines. Turboprops are widely used for regional business and personal travel and often have pressurized cabins.",
+      },
+      {
+        question: "Which turboprops are in the Calder aircraft directory?",
+        answer:
+          "The directory lists the Pilatus PC-12 NGX, the Beechcraft King Air 360, and the Daher TBM 960 in the turboprop category that this hub covers.",
+      },
+      {
+        question: "Should I choose a single-engine or twin-engine turboprop?",
+        answer:
+          "Single-engine turboprops are often chosen by owner-pilots, while twin-engine turboprops add a second engine with different training, insurance, and maintenance considerations. Compare cabin size, cargo flexibility, cruise speed, runway needs, and operating requirements for your mission.",
+      },
+      {
+        question: "What should I check before buying a used turboprop?",
+        answer:
+          "Review complete airframe, engine, and propeller logbooks, engine and propeller overhaul status, landing gear condition, any unimproved-runway history, avionics, corrosion, and damage history. A pre-buy inspection at a qualified facility should confirm the records and condition.",
+      },
+      {
+        question: "How does a turboprop compare with a light jet?",
+        answer:
+          "Turboprops are generally slower than light jets, but they can offer access to shorter runways and flexible cabin and cargo arrangements. The right choice depends on the routes, airports, passengers, pilot plans, and operating budget.",
+      },
+    ],
+    related: [
+      { href: "/aircraft", label: "Aircraft model directory" },
+      { href: "/aircraft/class/piston-aircraft", label: "Piston aircraft" },
+      { href: "/aircraft/class/very-light-jets", label: "Very light jets" },
+      { href: "/insights/pilatus-pc-12-ngx-vs-beechcraft-king-air-360", label: "Pilatus PC-12 NGX vs Beechcraft King Air 360" },
+      { href: "/insights/how-to-sell-an-aircraft-for-maximum-value", label: "How to sell an aircraft for maximum value" },
+      { href: "/insights/aircraft-records-and-logbooks-guide", label: "Aircraft records and logbooks guide" },
+      { href: "/insights/aircraft-pre-buy-inspection-checklist-and-red-flags", label: "Aircraft pre-buy inspection checklist and red flags" },
+      { href: "/insights/aircraft-escrow-and-title-process", label: "Aircraft escrow and title process" },
+      { href: "/tools/pre-buy-checklist", label: "Pre-buy checklist" },
+      { href: "/tools/compare", label: "Compare aircraft" },
+      { href: "/tools/range-planner", label: "Range planner" },
+    ],
+    adjacent: ["piston-aircraft", "very-light-jets"],
   },
   {
     slug: "piston-aircraft",
