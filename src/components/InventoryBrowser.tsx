@@ -27,15 +27,15 @@ export function InventoryBrowser() {
       if (listing.year < minYear) return false;
       if (listing.airframeHours > maxHours) return false;
       if (listing.askingPrice !== null && listing.askingPrice > maxBudget) return false;
-      if (listing.askingPrice === null && maxBudget < model.marketValueLow) return false;
+      if (listing.askingPrice === null && model.marketValueLow !== undefined && maxBudget < model.marketValueLow) return false;
       return true;
     });
 
     return filtered.sort((a, b) => {
       const modelA = listingModel(a);
       const modelB = listingModel(b);
-      const priceA = a.askingPrice ?? modelA.marketValueHigh;
-      const priceB = b.askingPrice ?? modelB.marketValueHigh;
+      const priceA = a.askingPrice ?? modelA.marketValueHigh ?? 0;
+      const priceB = b.askingPrice ?? modelB.marketValueHigh ?? 0;
       if (sort === "price-asc") return priceA - priceB;
       if (sort === "price-desc") return priceB - priceA;
       if (sort === "hours-asc") return a.airframeHours - b.airframeHours;

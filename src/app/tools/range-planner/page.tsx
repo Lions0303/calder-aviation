@@ -13,7 +13,7 @@ export default function RangePlannerPage() {
     <ToolFrame
       kicker="Tool 01"
       title="Range and mission planner"
-      copy="Select an origin and destination. The planner measures the great-circle distance and lists every aircraft in the directory whose published range, including NBAA IFR reserves, covers the sector."
+      copy="Select an origin and destination. The planner measures the great-circle distance and lists every aircraft in the directory whose published range covers the sector."
     >
       <Suspense fallback={<p className="text-slate">Loading planner…</p>}>
         <RangePlanner />

@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { aircraftModels, getAircraft } from "@/data/aircraft";
+import { costModels, getAircraft, hasCostData } from "@/data/aircraft";
 import { formatNumber, formatUsd } from "@/lib/format";
 
 const TIERS = {
@@ -18,24 +18,25 @@ export function OperatingCost({ initialSlug = "gulfstream-g650er" }: { initialSl
   const [fuel, setFuel] = useState(6.75);
   const [tier, setTier] = useState<TierKey>("managed");
 
-  const model = getAircraft(slug) ?? aircraftModels[0];
+  const requested = getAircraft(slug);
+  const model = requested && hasCostData(requested) ? requested : costModels[0];
   const factors = TIERS[tier];
 
   const result = useMemo(() => {
-    const fuelCost = model.fuelBurnGph * fuel;
+    const fuelCost = (model.fuelBurnGph ?? 0) * fuel;
     const hourlyVariable =
-      fuelCost + model.maintenanceReservePerHour + model.engineReservePerHour + model.feesPerHour;
+      fuelCost + (model.maintenanceReservePerHour ?? 0) + (model.engineReservePerHour ?? 0) + (model.feesPerHour ?? 0);
     const annualFixed =
-      model.crewAnnual * factors.crew +
-      model.hangarAnnual * factors.hangar +
-      model.insuranceAnnual +
-      model.managementAnnual * factors.management +
-      model.trainingAnnual * factors.training +
-      model.miscFixedAnnual;
+      (model.crewAnnual ?? 0) * factors.crew +
+      (model.hangarAnnual ?? 0) * factors.hangar +
+      (model.insuranceAnnual ?? 0) +
+      (model.managementAnnual ?? 0) * factors.management +
+      (model.trainingAnnual ?? 0) * factors.training +
+      (model.miscFixedAnnual ?? 0);
     const annualVariable = hourlyVariable * hours;
     const total = annualFixed + annualVariable;
     const costPerHour = total / hours;
-    const annualNm = hours * model.cruiseKtas;
+    const annualNm = hours * (model.cruiseKtas ?? model.highSpeedKtas ?? 1);
     const costPerNm = total / annualNm;
     return { fuelCost, hourlyVariable, annualFixed, annualVariable, total, costPerHour, costPerNm };
   }, [model, hours, fuel, factors]);
@@ -46,7 +47,7 @@ export function OperatingCost({ initialSlug = "gulfstream-g650er" }: { initialSl
         <label className="grid gap-2 text-xs uppercase tracking-[0.14em] text-slate">
           Aircraft
           <select className="field" value={model.slug} onChange={(event) => setSlug(event.target.value)}>
-            {aircraftModels.map((item) => (
+            {costModels.map((item) => (
               <option key={item.slug} value={item.slug}>
                 {item.name}
               </option>
@@ -102,10 +103,10 @@ export function OperatingCost({ initialSlug = "gulfstream-g650er" }: { initialSl
         <div className="panel p-5 sm:col-span-2">
           <p className="kicker">Variable build-up</p>
           <ul className="mt-4 space-y-2 text-sm text-ivory-muted">
-            <li>Fuel: {formatUsd(result.fuelCost)} / hr at {formatNumber(model.fuelBurnGph)} gal/hr</li>
-            <li>Airframe maintenance reserve: {formatUsd(model.maintenanceReservePerHour)} / hr</li>
-            <li>Engine program reserve: {formatUsd(model.engineReservePerHour)} / hr</li>
-            <li>Fees and handling allowance: {formatUsd(model.feesPerHour)} / hr</li>
+            <li>Fuel: {formatUsd(result.fuelCost)} / hr at {formatNumber((model.fuelBurnGph ?? 0))} gal/hr</li>
+            <li>Airframe maintenance reserve: {formatUsd((model.maintenanceReservePerHour ?? 0))} / hr</li>
+            <li>Engine program reserve: {formatUsd((model.engineReservePerHour ?? 0))} / hr</li>
+            <li>Fees and handling allowance: {formatUsd((model.feesPerHour ?? 0))} / hr</li>
           </ul>
         </div>
       </div>

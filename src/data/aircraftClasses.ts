@@ -456,14 +456,14 @@ export const aircraftClasses: AircraftClass[] = [
   {
     slug: "very-light-jets",
     name: "Very Light Jets",
-    category: null,
+    category: "Very Light",
     titleTag: "Very Light Jets: Mission Profile and Buyer Guide | Calder",
     metaDescription:
       "Very light jets explained for buyers and sellers: short regional missions, owner-pilot operation, cabin and runway tradeoffs, and how the class compares with light jets and turboprops.",
     h1: "Very Light Jets",
     intro: [
       "Very light jets, often called VLJs, are the smallest category of business jet. They are typically designed around owner-pilots and small groups, flying short regional missions from smaller airports. They offer jet speed on routes where a larger jet would be more aircraft than the mission requires.",
-      "This hub explains the very light jet mission profile, who the class fits, and how it compares with light jets and turboprops. Model pages for very light jets are planned for a later update; until then, use the aircraft directory, the planning tools, and the guides linked below.",
+      "This hub brings together the very light jet models in the Calder directory, explains the mission profile, who the class fits, and how it compares with light jets and turboprops.",
     ],
     mission: [
       {
@@ -499,9 +499,14 @@ export const aircraftClasses: AircraftClass[] = [
       "Operating history, including training use.",
       "Insurance and training requirements for the intended pilots.",
     ],
-    modelNotes: {},
-    noModelsNote:
-      "Very light jet model pages are planned for a future update. In the meantime, the aircraft directory lists the light jets, midsize jets, and turboprops that very light jet buyers most often compare.",
+    modelNotes: {
+      "cirrus-vision-jet-sf50":
+        "Single-engine personal jet designed around the owner-pilot, with a published maximum range of 1,275 nm and seating for up to seven.",
+      "embraer-phenom-100ex":
+        "Embraer entry-level twinjet with a published 1,178 nm NBAA IFR range and a 1 + 7 seating configuration.",
+      "cessna-citation-m2-gen2":
+        "Single-pilot certified entry-level Citation with a published maximum range of 1,550 nm and up to seven passengers.",
+    },
     faqs: [
       {
         question: "What is a very light jet?",
@@ -535,6 +540,100 @@ export const aircraftClasses: AircraftClass[] = [
       { href: "/tools/compare", label: "Compare aircraft" },
     ],
     adjacent: ["light-jets", "midsize-jets"],
+  },
+  {
+    slug: "piston-aircraft",
+    name: "Piston Aircraft",
+    category: "Piston",
+    titleTag: "Piston Aircraft: Models, Missions and Buyer Guide | Calder",
+    metaDescription:
+      "Piston aircraft explained for buyers and sellers: owner-flown regional missions, single and twin-engine options, the piston models in the Calder directory, and pre-buy focus.",
+    h1: "Piston Aircraft",
+    intro: [
+      "Piston aircraft are propeller aircraft powered by piston engines, from single-engine four- and six-seat aircraft to twin-engine models and pressurized designs. They are typically owner-flown and used for personal travel, business trips between regional airports, and the step into aircraft ownership. Calder Aviation advises on pistons, turboprops, and jets, and this hub covers the piston side of that range.",
+      "This hub brings together the piston models in the Calder directory, the missions the class is built for, the tradeoffs buyers should weigh, and the checks that matter most before an acquisition or a sale.",
+    ],
+    mission: [
+      {
+        heading: "Typical missions",
+        paragraphs: [
+          "Typical piston missions are regional trips with a small group, such as travel between nearby cities, visits to family or clients, and personal flying. Many owners fly these aircraft themselves, which shapes training, insurance, and operating decisions.",
+          "Published range and cruise figures for piston aircraft often use different assumptions from the NBAA IFR ranges published for jets, such as a maximum-range power setting or VFR reserves. Compare the stated basis before comparing range across classes, and use the range planner as a starting point rather than a flight plan.",
+        ],
+      },
+      {
+        heading: "Single, twin and pressurized tradeoffs",
+        paragraphs: [
+          "Single-engine piston aircraft are simpler to operate and are a common first aircraft. Twin-engine piston aircraft add a second engine, which brings different training, insurance, and maintenance considerations. Pressurized and turbocharged models can fly higher, which can help on longer regional trips and in weather.",
+          "Owners whose missions grow longer, carry more passengers, or need more speed often compare piston aircraft with turboprops and very light jets. The right choice depends on routes, airports, passengers, pilot experience, and operating budget.",
+        ],
+      },
+    ],
+    fits: [
+      "Owner-pilots flying regional trips with a small group.",
+      "First-time aircraft buyers entering ownership.",
+      "Business owners who need flexible regional travel and plan to fly themselves.",
+    ],
+    tradeoffs: [
+      "Lower cruise speeds and generally shorter range than turboprops and jets.",
+      "Unpressurized models fly lower and may need supplemental oxygen at higher altitudes.",
+      "Cabin and baggage space are more limited than in turboprops and jets.",
+      "Pilot experience, training, and insurance requirements deserve careful review, especially for twin-engine models.",
+    ],
+    buyerChecks: [
+      "Complete airframe, engine, and propeller logbooks, with no unexplained gaps.",
+      "Engine time since new or overhaul, compression results, and cylinder work.",
+      "Corrosion, especially on aircraft based near the coast or stored outdoors.",
+      "Avionics configuration, software loads, and installed equipment such as ice protection.",
+      "Damage history and compliance with applicable airworthiness directives.",
+      "For Cirrus aircraft, CAPS parachute repack status and dates.",
+    ],
+    modelNotes: {
+      "cirrus-sr22t":
+        "Turbocharged single-engine Cirrus with a published maximum cruise speed of 213 KTAS and seating for the pilot and up to four passengers.",
+      "beechcraft-bonanza-g36":
+        "Six-seat single-engine Beechcraft with a published maximum cruise speed of 176 KTAS and a club-style cabin.",
+      "beechcraft-baron-g58":
+        "Six-seat twin-engine Beechcraft with a published maximum cruise speed of 202 KTAS and a nose baggage compartment.",
+      "diamond-da62":
+        "Composite twin-engine Diamond with jet-fuel Austro engines, a published cruise speed of 180 kt TAS at 85% power, and up to seven seats.",
+      "piper-m350":
+        "Pressurized single-engine Piper with a published maximum cruise speed of 213 ktas and a six-seat club cabin.",
+    },
+    faqs: [
+      {
+        question: "What is a piston aircraft?",
+        answer:
+          "A piston aircraft is a propeller aircraft powered by one or more piston engines. Piston aircraft range from single-engine four- and six-seat models to twin-engine and pressurized designs, and they are typically owner-flown.",
+      },
+      {
+        question: "What should I check before buying a used piston aircraft?",
+        answer:
+          "Review complete airframe, engine, and propeller logbooks, engine time since new or overhaul, compression results, corrosion, avionics, damage history, and airworthiness directive compliance. A pre-buy inspection at a qualified facility should confirm the records and condition.",
+      },
+      {
+        question: "When does it make sense to move from a piston aircraft to a turboprop or jet?",
+        answer:
+          "Owners often consider a turboprop or very light jet when their trips get longer, passenger numbers grow, or speed and the ability to fly above weather become more important. The decision depends on the mission, pilot experience, and operating budget.",
+      },
+      {
+        question: "Does Calder Aviation advise on piston aircraft sales and purchases?",
+        answer:
+          "Yes. Calder Aviation advises buyers and sellers across pistons, turboprops, and jets. Contact the desk at advisory@calderaviation.com to discuss a piston acquisition or sale.",
+      },
+    ],
+    related: [
+      { href: "/aircraft", label: "Aircraft model directory" },
+      { href: "/aircraft/class/very-light-jets", label: "Very light jets" },
+      { href: "/insights/how-to-sell-an-aircraft-for-maximum-value", label: "How to sell an aircraft for maximum value" },
+      { href: "/insights/aircraft-records-and-logbooks-guide", label: "Aircraft records and logbooks guide" },
+      { href: "/insights/aircraft-pre-buy-inspection-checklist-and-red-flags", label: "Aircraft pre-buy inspection checklist and red flags" },
+      { href: "/insights/aircraft-escrow-and-title-process", label: "Aircraft escrow and title process" },
+      { href: "/tools/pre-buy-checklist", label: "Pre-buy checklist" },
+      { href: "/tools/compare", label: "Compare aircraft" },
+      { href: "/tools/range-planner", label: "Range planner" },
+    ],
+    adjacent: ["very-light-jets", "light-jets"],
   },
 ];
 

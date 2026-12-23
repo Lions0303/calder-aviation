@@ -1,7 +1,7 @@
 "use client";
 
 import { FormEvent, useMemo, useState } from "react";
-import { aircraftModels, getAircraft } from "@/data/aircraft";
+import { getAircraft, hasMarketValue, valuedModels } from "@/data/aircraft";
 import { formatUsd, formatUsdCompact } from "@/lib/format";
 
 const PROGRAMS = {
@@ -29,11 +29,12 @@ export function ValuationSnapshot() {
   const [requested, setRequested] = useState(false);
   const [mailtoHref, setMailtoHref] = useState("mailto:advisory@calderaviation.com");
 
-  const model = getAircraft(slug) ?? aircraftModels[0];
+  const requestedModel = getAircraft(slug);
+  const model = requestedModel && hasMarketValue(requestedModel) ? requestedModel : valuedModels[0];
 
   const snapshot = useMemo(() => {
     const age = Math.max(0, currentYear - year);
-    const mid = (model.marketValueLow + model.marketValueHigh) / 2;
+    const mid = ((model.marketValueLow ?? 0) + (model.marketValueHigh ?? 0)) / 2;
     const ageFactor = Math.max(0.55, 1 - age * 0.035);
     const expectedHours = Math.max(400, age * 380);
     const hoursFactor = hours <= expectedHours ? 1.03 : Math.max(0.82, 1 - (hours - expectedHours) / 20000);
@@ -67,7 +68,7 @@ export function ValuationSnapshot() {
         <label className="grid gap-2 text-xs uppercase tracking-[0.14em] text-slate">
           Model
           <select className="field" value={model.slug} onChange={(event) => setSlug(event.target.value)}>
-            {aircraftModels.map((item) => (
+            {valuedModels.map((item) => (
               <option key={item.slug} value={item.slug}>
                 {item.name}
               </option>

@@ -4,7 +4,9 @@ export type AircraftCategory =
   | "Super-Midsize"
   | "Midsize"
   | "Light"
-  | "Turboprop";
+  | "Very Light"
+  | "Turboprop"
+  | "Piston";
 
 export type AircraftModel = {
   slug: string;
@@ -12,33 +14,46 @@ export type AircraftModel = {
   manufacturer: string;
   category: AircraftCategory;
   rangeNm: number;
-  cruiseKtas: number;
-  highSpeedKtas: number;
+  /** Manufacturer basis for the published range figure. Defaults to "NBAA IFR range". */
+  rangeLabel?: string;
+  cruiseKtas: number | null;
+  highSpeedKtas: number | null;
   maxMach: number | null;
-  cabinHeightFt: number;
-  cabinWidthFt: number;
-  cabinLengthFt: number;
+  cabinHeightFt: number | null;
+  cabinWidthFt: number | null;
+  cabinLengthFt: number | null;
   passengersTypical: number;
   passengersMax: number;
-  baggageCuFt: number;
+  /** Overrides the "typical · max" passenger display when the manufacturer publishes a single seating figure. */
+  seatingLabel?: string;
+  baggageCuFt: number | null;
+  /** Baggage description used when the manufacturer does not publish a cubic-foot figure. */
+  baggageNote?: string;
   engines: string;
   avionics: string;
-  fuelBurnGph: number;
-  maintenanceReservePerHour: number;
-  engineReservePerHour: number;
-  feesPerHour: number;
-  crewAnnual: number;
-  hangarAnnual: number;
-  insuranceAnnual: number;
-  managementAnnual: number;
-  trainingAnnual: number;
-  miscFixedAnnual: number;
-  marketValueLow: number;
-  marketValueHigh: number;
-  yearIntroduced: number;
+  /**
+   * Cost and market-value inputs are optional. Models without verified cost inputs
+   * are left out of the operating-cost, valuation, and cost-comparison figures
+   * rather than being given estimated numbers.
+   */
+  fuelBurnGph?: number;
+  maintenanceReservePerHour?: number;
+  engineReservePerHour?: number;
+  feesPerHour?: number;
+  crewAnnual?: number;
+  hangarAnnual?: number;
+  insuranceAnnual?: number;
+  managementAnnual?: number;
+  trainingAnnual?: number;
+  miscFixedAnnual?: number;
+  marketValueLow?: number;
+  marketValueHigh?: number;
+  yearIntroduced?: number;
   overview: string;
   cabinHighlights: string[];
   acquisitionNotes: string[];
+  /** Source note shown under the specifications on the model page. */
+  specNote?: string;
 };
 
 export type InventoryListing = {

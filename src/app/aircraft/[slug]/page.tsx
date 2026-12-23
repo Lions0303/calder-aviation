@@ -1,7 +1,15 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
-import { aircraftModels, getAircraft, hourlyDoc, typicalAnnualBudget } from "@/data/aircraft";
+import {
+  aircraftModels,
+  categoryLabel,
+  getAircraft,
+  hasCostData,
+  hasMarketValue,
+  hourlyDoc,
+  typicalAnnualBudget,
+} from "@/data/aircraft";
 import { formatFeet, formatNumber, formatUsd, formatUsdCompact } from "@/lib/format";
 import { classForCategory } from "@/data/aircraftClasses";
 import { pageMetadata } from "@/lib/seo";
@@ -17,17 +25,48 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const model = getAircraft(slug);
   if (!model) return pageMetadata("Aircraft", "Business aircraft specifications.", "/aircraft");
-  return pageMetadata(
-    model.name,
-    `${model.name} specifications: ${model.rangeNm} nm range, cabin dimensions, operating cost, and typical pre-owned value.`,
-    `/aircraft/${model.slug}`,
-  );
+  const description = hasCostData(model)
+    ? `${model.name} specifications: ${model.rangeNm} nm range, cabin dimensions, operating cost, and typical pre-owned value.`
+    : `${model.name} specifications from manufacturer publications: ${model.rangeNm} nm range, cruise speed, seating, cabin, and buyer checks.`;
+  return pageMetadata(model.name, description, `/aircraft/${model.slug}`);
 }
 
 export default async function AircraftModelPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const model = getAircraft(slug);
   if (!model) notFound();
+
+  const classHub = classForCategory(model.category);
+  const withCosts = hasCostData(model);
+  const doc = hourlyDoc(model);
+  const annual = typicalAnnualBudget(model);
+
+  const specs: { label: string; value: string }[] = [
+    { label: model.rangeLabel ?? "NBAA IFR range", value: `${formatNumber(model.rangeNm)} nm` },
+  ];
+  if (model.cruiseKtas !== null) {
+    specs.push({
+      label: model.category === "Piston" ? "Cruise speed" : "Typical cruise",
+      value: `${formatNumber(model.cruiseKtas)} kt`,
+    });
+  }
+  if (model.highSpeedKtas !== null) {
+    specs.push({
+      label: model.cruiseKtas === null || model.category === "Piston" ? "Maximum cruise" : "High-speed cruise",
+      value: `${formatNumber(model.highSpeedKtas)} kt`,
+    });
+  }
+  if (model.cabinHeightFt !== null) specs.push({ label: "Cabin height", value: formatFeet(model.cabinHeightFt) });
+  if (model.cabinWidthFt !== null) specs.push({ label: "Cabin width", value: formatFeet(model.cabinWidthFt) });
+  if (model.cabinLengthFt !== null) specs.push({ label: "Cabin length", value: formatFeet(model.cabinLengthFt) });
+  specs.push({
+    label: model.seatingLabel ? "Seating" : "Passengers",
+    value: model.seatingLabel ?? `${model.passengersTypical} typical · ${model.passengersMax} max`,
+  });
+  if (withCosts && doc !== null) specs.push({ label: "Hourly direct operating cost", value: formatUsd(doc) });
+  if (withCosts && annual !== null) specs.push({ label: "Typical annual budget, 400 hr", value: formatUsd(annual) });
+
+  const cruiseForSchema = model.cruiseKtas ?? model.highSpeedKtas;
 
   return (
     <div className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
@@ -42,16 +81,33 @@ export default async function AircraftModelPage({ params }: { params: Promise<{ 
           url: `${SITE_URL}/aircraft/${model.slug}`,
           additionalProperty: [
             { "@type": "PropertyValue", name: "Range", value: `${model.rangeNm} nm` },
-            { "@type": "PropertyValue", name: "Cruise speed", value: `${model.cruiseKtas} kt` },
+            ...(cruiseForSchema !== null
+              ? [{ "@type": "PropertyValue", name: "Cruise speed", value: `${cruiseForSchema} kt` }]
+              : []),
             { "@type": "PropertyValue", name: "Passengers", value: String(model.passengersMax) },
           ],
         }}
       />
-      <p className="kicker">
+      <nav aria-label="Breadcrumb" className="text-xs uppercase tracking-[0.16em] text-slate">
+        <Link href="/" className="hover:text-gold-bright">Home</Link>
+        <span className="px-2">/</span>
+        <Link href="/aircraft" className="hover:text-gold-bright">Aircraft</Link>
+        {classHub ? (
+          <>
+            <span className="px-2">/</span>
+            <Link href={`/aircraft/class/${classHub.slug}`} className="hover:text-gold-bright">
+              {classHub.name}
+            </Link>
+          </>
+        ) : null}
+        <span className="px-2">/</span>
+        <span className="text-gold">{model.name}</span>
+      </nav>
+      <p className="kicker mt-6">
         {model.manufacturer} ·{" "}
-        {classForCategory(model.category) ? (
-          <Link href={`/aircraft/class/${classForCategory(model.category)!.slug}`} className="hover:text-gold-bright">
-            {model.category === "Heavy" ? "Large-cabin (heavy) jets" : `${model.category} jets`}
+        {classHub ? (
+          <Link href={`/aircraft/class/${classHub.slug}`} className="hover:text-gold-bright">
+            {categoryLabel(model.category)}
           </Link>
         ) : (
           model.category
@@ -63,21 +119,21 @@ export default async function AircraftModelPage({ params }: { params: Promise<{ 
         <Link href={`/tools/compare?models=${model.slug}`} className="btn">
           Compare this model
         </Link>
-        <Link href={`/tools/operating-cost?model=${model.slug}`} className="btn-ghost btn">
-          Calculate operating cost
-        </Link>
+        {withCosts ? (
+          <Link href={`/tools/operating-cost?model=${model.slug}`} className="btn-ghost btn">
+            Calculate operating cost
+          </Link>
+        ) : (
+          <Link href="/contact" className="btn-ghost btn">
+            Ask the desk about this model
+          </Link>
+        )}
       </div>
 
       <div className="mt-10 grid gap-4 md:grid-cols-3">
-        <Spec label="NBAA IFR range" value={`${formatNumber(model.rangeNm)} nm`} />
-        <Spec label="Typical cruise" value={`${formatNumber(model.cruiseKtas)} kt`} />
-        <Spec label="High-speed cruise" value={`${formatNumber(model.highSpeedKtas)} kt`} />
-        <Spec label="Cabin height" value={formatFeet(model.cabinHeightFt)} />
-        <Spec label="Cabin width" value={formatFeet(model.cabinWidthFt)} />
-        <Spec label="Cabin length" value={formatFeet(model.cabinLengthFt)} />
-        <Spec label="Passengers" value={`${model.passengersTypical} typical · ${model.passengersMax} max`} />
-        <Spec label="Hourly direct operating cost" value={formatUsd(hourlyDoc(model))} />
-        <Spec label="Typical annual budget, 400 hr" value={formatUsd(typicalAnnualBudget(model))} />
+        {specs.map((spec) => (
+          <Spec key={spec.label} label={spec.label} value={spec.value} />
+        ))}
       </div>
 
       <div className="mt-8 grid gap-6 lg:grid-cols-2">
@@ -99,29 +155,56 @@ export default async function AircraftModelPage({ params }: { params: Promise<{ 
           <dl className="mt-6 space-y-3 text-sm">
             <div className="flex justify-between gap-4 border-b border-line/70 pb-2">
               <dt className="text-slate">Engines</dt>
-              <dd>{model.engines}</dd>
+              <dd className="text-right">{model.engines}</dd>
             </div>
             <div className="flex justify-between gap-4 border-b border-line/70 pb-2">
               <dt className="text-slate">Avionics</dt>
               <dd className="text-right">{model.avionics}</dd>
             </div>
-            <div className="flex justify-between gap-4 border-b border-line/70 pb-2">
-              <dt className="text-slate">Baggage</dt>
-              <dd>{formatNumber(model.baggageCuFt)} cu ft</dd>
-            </div>
-            <div className="flex justify-between gap-4">
-              <dt className="text-slate">Typical pre-owned value</dt>
-              <dd>
-                {formatUsdCompact(model.marketValueLow)}–{formatUsdCompact(model.marketValueHigh)}
-              </dd>
-            </div>
+            {model.baggageCuFt !== null || model.baggageNote ? (
+              <div className="flex justify-between gap-4 border-b border-line/70 pb-2">
+                <dt className="text-slate">Baggage</dt>
+                <dd className="text-right">
+                  {model.baggageCuFt !== null ? `${formatNumber(model.baggageCuFt)} cu ft` : model.baggageNote}
+                </dd>
+              </div>
+            ) : null}
+            {hasMarketValue(model) ? (
+              <div className="flex justify-between gap-4">
+                <dt className="text-slate">Typical pre-owned value</dt>
+                <dd>
+                  {formatUsdCompact(model.marketValueLow)}–{formatUsdCompact(model.marketValueHigh)}
+                </dd>
+              </div>
+            ) : (
+              <div className="flex justify-between gap-4">
+                <dt className="text-slate">Pre-owned value</dt>
+                <dd className="text-right">
+                  <Link href="/contact" className="text-gold-bright">
+                    Ask the desk for a current review
+                  </Link>
+                </dd>
+              </div>
+            )}
           </dl>
         </section>
       </div>
+      {classHub ? (
+        <p className="mt-6 text-sm leading-7 text-slate">
+          See more {classHub.name.toLowerCase()} in the{" "}
+          <Link href={`/aircraft/class/${classHub.slug}`} className="text-gold-bright">
+            {classHub.name} class guide
+          </Link>
+          , or browse the{" "}
+          <Link href="/aircraft" className="text-gold-bright">
+            aircraft model directory
+          </Link>
+          .
+        </p>
+      ) : null}
       <p className="mt-6 text-sm leading-7 text-slate">
-        Range figures follow manufacturer NBAA IFR publications where available. Operating
-        costs assume $6.75 per gallon and a managed-aircraft cost structure. Market values
-        are typical ranges for orientation, not appraisals.
+        {model.specNote ??
+          "Range figures follow manufacturer NBAA IFR publications where available. Operating costs assume $6.75 per gallon and a managed-aircraft cost structure. Market values are typical ranges for orientation, not appraisals."}
       </p>
     </div>
   );

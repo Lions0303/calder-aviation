@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
-import { aircraftModels, hourlyDoc } from "@/data/aircraft";
+import { aircraftModels, hourlyDoc, planningSpeedKtas } from "@/data/aircraft";
 import { aircraftClasses, getAircraftClass } from "@/data/aircraftClasses";
 import { formatFeet, formatNumber, formatUsd } from "@/lib/format";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
@@ -181,9 +181,11 @@ export default async function AircraftClassPage({ params }: { params: Promise<{ 
                     <p className="mt-3 text-sm leading-7 text-ivory-muted">{item.modelNotes[model.slug]}</p>
                   ) : null}
                   <p className="mt-3 text-sm text-slate">
-                    {formatNumber(model.rangeNm)} nm · {formatNumber(model.cruiseKtas)} kt ·{" "}
-                    {model.passengersTypical} typical seats · cabin {formatFeet(model.cabinHeightFt)} high ·{" "}
-                    hourly DOC {formatUsd(hourlyDoc(model))}
+                    {formatNumber(model.rangeNm)} nm
+                    {planningSpeedKtas(model) !== null ? ` · ${formatNumber(planningSpeedKtas(model)!)} kt` : ""}
+                    {model.seatingLabel ? ` · ${model.seatingLabel}` : ` · ${model.passengersTypical} typical seats`}
+                    {model.cabinHeightFt !== null ? ` · cabin ${formatFeet(model.cabinHeightFt)} high` : ""}
+                    {hourlyDoc(model) !== null ? ` · hourly DOC ${formatUsd(hourlyDoc(model)!)}` : ""}
                   </p>
                 </Link>
               ))}

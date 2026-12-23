@@ -3,6 +3,9 @@ import { getCornerstoneArticles } from "@/lib/cornerstone";
 import { insights } from "@/data/insights";
 import { pageMetadata } from "@/lib/seo";
 
+/** Older guides consolidated into cornerstone guides; kept live only as redirect pages. */
+const CONSOLIDATED_INSIGHT_SLUGS = ["how-to-buy-a-private-jet", "pre-buy-inspection-deep-dive"];
+
 export const metadata = pageMetadata(
   "Market Intelligence",
   "Pre-owned business aviation market outlook, buyer's guides, operating-cost analysis, and acquisition research from Calder Aviation.",
@@ -12,7 +15,9 @@ export const metadata = pageMetadata(
 export default function InsightsPage() {
   const report = insights[0];
   const cornerstone = getCornerstoneArticles();
-  const earlierGuides = insights.slice(1);
+  const earlierGuides = insights
+    .slice(1)
+    .filter((article) => !CONSOLIDATED_INSIGHT_SLUGS.includes(article.slug));
 
   return (
     <div className="mx-auto max-w-7xl px-5 py-14 lg:px-8">

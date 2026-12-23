@@ -6,7 +6,9 @@ export const CATEGORIES = [
   "Super-Midsize",
   "Midsize",
   "Light",
+  "Very Light",
   "Turboprop",
+  "Piston",
 ] as const;
 
 export const aircraftModels: AircraftModel[] = [
@@ -1154,6 +1156,305 @@ export const aircraftModels: AircraftModel[] = [
       "Single-pilot insurance conditions should be reviewed before purchase.",
     ],
   },
+
+  // ---------------------------------------------------------------------------
+  // Very light jets. Specifications are manufacturer-published figures only.
+  // Cost and market-value inputs are intentionally omitted (not published by Calder).
+  // ---------------------------------------------------------------------------
+  {
+    slug: "cirrus-vision-jet-sf50",
+    name: "Cirrus Vision Jet SF50",
+    manufacturer: "Cirrus Aircraft",
+    category: "Very Light",
+    rangeNm: 1275,
+    rangeLabel: "Maximum range",
+    cruiseKtas: null,
+    highSpeedKtas: 317,
+    maxMach: null,
+    cabinHeightFt: 4.1,
+    cabinWidthFt: 5.1,
+    cabinLengthFt: null,
+    passengersTypical: 7,
+    passengersMax: 7,
+    seatingLabel: "Up to 7 seats",
+    baggageCuFt: null,
+    baggageNote: "Exterior baggage compartment, up to 300 lb",
+    engines: "One Williams International FJ33-5A",
+    avionics: "Cirrus Perspective Touch+ by Garmin",
+    overview:
+      "The Vision Jet SF50 is Cirrus Aircraft's single-engine personal jet, built around the owner-pilot. Cirrus publishes a maximum range of 1,275 nm and a maximum cruise speed of 317 KTAS for the current G3 Vision Jet, with seating for up to seven and the Cirrus Airframe Parachute System (CAPS) fitted as standard. It is a natural step for pilots moving from a high-performance piston aircraft into turbine flying, and a practical choice for short regional trips with a small group.",
+    cabinHighlights: [
+      "Cabin 4.1 ft high and 5.1 ft wide, in a carbon fiber fuselage",
+      "Optional third-row bench seating allows up to seven seats",
+      "Exterior baggage compartment holds up to 300 lb, with the Cargo X-Tend option adding usable area",
+      "Single-engine Williams FJ33-5A turbofan with autothrottle",
+    ],
+    acquisitionNotes: [
+      "Identify the generation (original SF50, G2, G2+, or G3), because published range, avionics, and seating differ between them.",
+      "Confirm CAPS parachute repack status and dates, since the system has scheduled maintenance intervals.",
+      "Review Williams FJ33 engine program coverage, such as TAP Blue, and the engine's time and cycle history.",
+      "Check the pilot's type rating, training history, and insurance requirements for owner-flown operation.",
+    ],
+    specNote:
+      "Specifications are Cirrus Aircraft published figures for the G3 Vision Jet: maximum range 1,275 nm, maximum cruise speed 317 KTAS, cabin 4.1 ft high and 5.1 ft wide, and up to seven seats. Earlier SF50 generations may differ. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  {
+    slug: "embraer-phenom-100ex",
+    name: "Embraer Phenom 100EX",
+    manufacturer: "Embraer",
+    category: "Very Light",
+    rangeNm: 1178,
+    rangeLabel: "NBAA IFR range (4 occupants)",
+    cruiseKtas: null,
+    highSpeedKtas: 406,
+    maxMach: 0.7,
+    cabinHeightFt: 4.92,
+    cabinWidthFt: 5.08,
+    cabinLengthFt: null,
+    passengersTypical: 7,
+    passengersMax: 7,
+    seatingLabel: "1 crew + 7 passengers",
+    baggageCuFt: 64,
+    engines: "Two Pratt & Whitney Canada PW617F1-E",
+    avionics: "Prodigy Touch (Garmin G3000)",
+    overview:
+      "The Phenom 100EX is Embraer's entry-level twinjet and the successor to the Phenom 100EV. Embraer publishes a 1,178 nm range with four occupants and NBAA IFR reserves, a high-speed cruise of 406 kt, and an MMO of Mach 0.70. Its cabin cross-section is 4 ft 11 in high and 5 ft 1 in wide, and the seating configuration is one crew member plus seven passengers.",
+    cabinHighlights: [
+      "Cabin cross-section 4 ft 11 in high and 5 ft 1 in wide",
+      "Seating configuration of 1 crew plus 7 passengers, including a side-facing seat and a belted lavatory seat",
+      "Total baggage and stowage volume of 64 cu ft, including a 53 cu ft rear baggage compartment",
+      "Twin Pratt & Whitney Canada PW617F1-E engines",
+    ],
+    acquisitionNotes: [
+      "Confirm whether the aircraft is a Phenom 100, 100E, 100EV, or 100EX, because systems and avionics differ across the family.",
+      "Review engine program enrollment and status for the PW617F engines.",
+      "Check single-pilot insurance conditions and the pilot's training history.",
+      "Look for training or high-cycle charter use in the operating history.",
+    ],
+    specNote:
+      "Specifications are Embraer published figures from the Phenom 100EX brochure: range 1,178 nm (4 occupants, NBAA IFR reserves with 100 nm alternate), high-speed cruise 406 kt, MMO Mach 0.70, cabin 4 ft 11 in high by 5 ft 1 in wide, and 64 cu ft total baggage and stowage. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  {
+    slug: "cessna-citation-m2-gen2",
+    name: "Cessna Citation M2 Gen2",
+    manufacturer: "Textron Aviation",
+    category: "Very Light",
+    rangeNm: 1550,
+    rangeLabel: "Maximum range (ferry, NBAA IFR reserves)",
+    cruiseKtas: null,
+    highSpeedKtas: 404,
+    maxMach: null,
+    cabinHeightFt: 4.75,
+    cabinWidthFt: 4.83,
+    cabinLengthFt: 11,
+    passengersTypical: 7,
+    passengersMax: 7,
+    seatingLabel: "Up to 7 passengers",
+    baggageCuFt: null,
+    baggageNote: "Front and rear baggage, 725 lb combined",
+    engines: "Two Williams International FJ44-1AP-21",
+    avionics: "Garmin G3000",
+    overview:
+      "The Citation M2 Gen2 is Textron Aviation's entry-level Citation, certified for single-pilot operation. Textron publishes a maximum range of 1,550 nm, a maximum cruise speed of 404 ktas, and up to seven passengers. The Gen2 update brought a restyled interior, upgraded cabin technology, and the Garmin G3000 touchscreen flight deck.",
+    cabinHighlights: [
+      "Cabin 4 ft 9 in high, 4 ft 10 in wide, and 11 ft long",
+      "Club configuration with a side-facing seat, up to seven passengers",
+      "Combined front and rear baggage capacity of 725 lb",
+      "Single-pilot certified",
+    ],
+    acquisitionNotes: [
+      "Distinguish the M2 Gen2 from the original M2 and the later M2 Gen3 on interior, avionics, and equipment.",
+      "Confirm Williams engine program enrollment and status.",
+      "Review single-pilot insurance conditions and training requirements.",
+      "Check records for charter or training use and any damage history.",
+    ],
+    specNote:
+      "Specifications are Textron Aviation published figures from the Citation M2 Gen2 brochure: maximum range 1,550 nm (ferry mission at LRC with NBAA IFR reserves and a 100 nm alternate), maximum cruise speed 404 ktas, cabin 57 in high, 58 in wide, and 11 ft long, and a maximum of seven passengers. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  // ---------------------------------------------------------------------------
+  // Piston aircraft. Specifications are manufacturer-published figures only.
+  // ---------------------------------------------------------------------------
+  {
+    slug: "cirrus-sr22t",
+    name: "Cirrus SR22T",
+    manufacturer: "Cirrus Aircraft",
+    category: "Piston",
+    rangeNm: 1021,
+    rangeLabel: "Maximum range (55% power)",
+    cruiseKtas: null,
+    highSpeedKtas: 213,
+    maxMach: null,
+    cabinHeightFt: 4.17,
+    cabinWidthFt: 4.08,
+    cabinLengthFt: null,
+    passengersTypical: 5,
+    passengersMax: 5,
+    seatingLabel: "Pilot + up to 4 passengers",
+    baggageCuFt: null,
+    engines: "One Continental TSIO-550-K turbocharged, 315 hp",
+    avionics: "Cirrus Perspective Touch+ by Garmin",
+    overview:
+      "The SR22T is the turbocharged member of the Cirrus SR Series, a single-engine piston aircraft popular with owner-pilots. Cirrus publishes a maximum cruise speed of 213 KTAS, a maximum range of 1,021 nm at 55% power, and a maximum operating altitude of 25,000 ft. With seating for the pilot and up to four passengers, 60/40 FlexSeating, and the Cirrus Airframe Parachute System, it is often the aircraft pilots own before moving up to a turboprop or a very light jet.",
+    cabinHighlights: [
+      "Cabin 50 in high and 49 in wide",
+      "Performance seating for the pilot and up to four passengers",
+      "60/40 FlexSeating rear seats",
+      "Cirrus Airframe Parachute System (CAPS) fitted as standard",
+    ],
+    acquisitionNotes: [
+      "Identify the generation (such as G5, G6, G7, or G7+) and equipment, including TKS ice protection and air conditioning.",
+      "Review engine time since new or overhaul, compression results, and any cylinder work.",
+      "Confirm CAPS parachute repack status and dates.",
+      "Check logbook continuity, damage history, and any training or leaseback use.",
+    ],
+    specNote:
+      "Specifications are Cirrus Aircraft published figures for the SR22T: maximum cruise speed 213 KTAS, maximum range 1,021 nm at 55% power, cabin 50 in high and 49 in wide, and seating for the pilot and up to four passengers. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  {
+    slug: "beechcraft-bonanza-g36",
+    name: "Beechcraft Bonanza G36",
+    manufacturer: "Textron Aviation",
+    category: "Piston",
+    rangeNm: 920,
+    rangeLabel: "Maximum ferry range (VFR)",
+    cruiseKtas: null,
+    highSpeedKtas: 176,
+    maxMach: null,
+    cabinHeightFt: 4.17,
+    cabinWidthFt: 3.5,
+    cabinLengthFt: 12.58,
+    passengersTypical: 6,
+    passengersMax: 6,
+    seatingLabel: "6 seats (standard)",
+    baggageCuFt: 10,
+    engines: "One Continental IO-550-B, 300 hp",
+    avionics: "Garmin G1000 NXi",
+    overview:
+      "The Bonanza G36 is Beechcraft's six-seat, single-engine piston aircraft, known for its conventional tail and club-style cabin. Textron Aviation publishes a maximum cruise speed of 176 KTAS at 3,605 lb (174 KTAS at 3,805 lb), a maximum ferry range of 920 nm under VFR conditions, and a cabin 4 ft 2 in high, 3 ft 6 in wide, and 12 ft 7 in long.",
+    cabinHighlights: [
+      "Cabin 4 ft 2 in high, 3 ft 6 in wide, and 12 ft 7 in long from the forward bulkhead to the aft bulkhead",
+      "Six seats standard, with club seating in the third and fourth positions",
+      "Interior baggage area of 10.0 cu ft behind the rear seats",
+      "Double utility doors on the right side for loading passengers and baggage",
+    ],
+    acquisitionNotes: [
+      "Review engine time since new or overhaul, compression results, and any cylinder work on the IO-550-B.",
+      "Check Garmin G1000 NXi software loads and avionics upgrades.",
+      "Inspect for corrosion and confirm logbook continuity, including damage history.",
+      "Confirm propeller overhaul status and compliance with applicable airworthiness directives.",
+    ],
+    specNote:
+      "Specifications are Textron Aviation published figures from the Bonanza G36 Specification and Description (June 2022): maximum cruise speed 176 KTAS at 3,605 lb and 174 KTAS at 3,805 lb, maximum ferry range 920 nm (1 pilot, VFR, with a 45-minute VFR reserve), and cabin dimensions as listed. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  {
+    slug: "beechcraft-baron-g58",
+    name: "Beechcraft Baron G58",
+    manufacturer: "Textron Aviation",
+    category: "Piston",
+    rangeNm: 1480,
+    rangeLabel: "Maximum ferry range (VFR)",
+    cruiseKtas: null,
+    highSpeedKtas: 202,
+    maxMach: null,
+    cabinHeightFt: 4.17,
+    cabinWidthFt: 3.5,
+    cabinLengthFt: 12.58,
+    passengersTypical: 6,
+    passengersMax: 6,
+    seatingLabel: "6 seats (standard)",
+    baggageCuFt: 10,
+    engines: "Two Continental IO-550-C",
+    avionics: "Garmin G1000 NXi",
+    overview:
+      "The Baron G58 is Beechcraft's six-seat, twin-engine piston aircraft. Textron Aviation publishes a maximum cruise speed of 202 KTAS and a maximum ferry range of 1,480 nm under VFR conditions. The cabin matches the Bonanza's dimensions at 4 ft 2 in high, 3 ft 6 in wide, and 12 ft 7 in long, and the nose baggage compartment adds storage ahead of the cabin.",
+    cabinHighlights: [
+      "Cabin 4 ft 2 in high, 3 ft 6 in wide, and 12 ft 7 in long from the forward bulkhead to the aft bulkhead",
+      "Six seats standard, with club seating in the third and fourth positions",
+      "Interior baggage area of 10.0 cu ft, plus a nose baggage compartment",
+      "Twin Continental IO-550-C engines",
+    ],
+    acquisitionNotes: [
+      "Review time since new or overhaul on both engines, compression results, and any cylinder work.",
+      "Confirm multi-engine training, currency, and insurance requirements for the intended pilots.",
+      "Inspect for corrosion and confirm logbook continuity, including damage history.",
+      "Check Garmin G1000 NXi software loads and avionics upgrades.",
+    ],
+    specNote:
+      "Specifications are Textron Aviation published figures from the Baron G58 Specification and Description (June 2022): maximum cruise speed 202 KTAS, maximum ferry range 1,480 nm (one pilot, maximum range cruise, VFR reserves), and cabin dimensions as listed. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  {
+    slug: "diamond-da62",
+    name: "Diamond DA62",
+    manufacturer: "Diamond Aircraft",
+    category: "Piston",
+    rangeNm: 1288,
+    rangeLabel: "Maximum range (FL160, 50% power, incl. auxiliary tank)",
+    cruiseKtas: 180,
+    highSpeedKtas: 192,
+    maxMach: null,
+    cabinHeightFt: null,
+    cabinWidthFt: null,
+    cabinLengthFt: null,
+    passengersTypical: 7,
+    passengersMax: 7,
+    seatingLabel: "Up to 7 seats",
+    baggageCuFt: null,
+    baggageNote: "Rear baggage compartment in the 5-seat version; front baggage compartments",
+    engines: "Two Austro Engine AE 330 turbocharged jet-fuel engines, 180 hp each",
+    avionics: "Garmin G1000 NXi with GFC 700",
+    overview:
+      "The DA62 is Diamond Aircraft's twin-engine piston aircraft with an all-carbon composite airframe. Its two Austro Engine AE 330 engines run on jet fuel. Diamond publishes a cruise speed of 180 kt TAS at 85% power, a maximum speed of 192 kt TAS, a maximum range of 1,288 nm at FL160 and 50% power with the auxiliary tank, and seating for up to seven.",
+    cabinHighlights: [
+      "Up to seven seats, with an optional business seating arrangement in the second row",
+      "Rear baggage compartment in the five-seat version, plus front baggage compartments",
+      "Gullwing doors for the front seats",
+      "Twin Austro AE 330 jet-fuel engines with single-lever control",
+    ],
+    acquisitionNotes: [
+      "Review Austro AE 330 engine and gearbox maintenance status and time limits.",
+      "Confirm multi-engine training, currency, and insurance requirements for the intended pilots.",
+      "Check the seating configuration, because the five-seat and seven-seat layouts change baggage space.",
+      "Inspect the composite airframe records and confirm logbook continuity and damage history.",
+    ],
+    specNote:
+      "Specifications are Diamond Aircraft published figures: cruise speed 180 kt TAS at 85% (12,000 ft), maximum speed 192 kt TAS (14,000 ft, MCP), maximum range 1,288 nm including the auxiliary tank (FL160, 50% power, including climb, no reserves), and up to seven seats. Diamond notes that its data are approximate and may change. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  {
+    slug: "piper-m350",
+    name: "Piper M350",
+    manufacturer: "Piper Aircraft",
+    category: "Piston",
+    rangeNm: 1343,
+    rangeLabel: "Maximum range (ISA, no wind)",
+    cruiseKtas: null,
+    highSpeedKtas: 213,
+    maxMach: null,
+    cabinHeightFt: null,
+    cabinWidthFt: 4.1,
+    cabinLengthFt: 12.3,
+    passengersTypical: 6,
+    passengersMax: 6,
+    seatingLabel: "6 seats",
+    baggageCuFt: null,
+    engines: "One turbocharged Lycoming TIO-540-AE2A, 350 hp",
+    avionics: "Garmin G1000 NXi",
+    overview:
+      "The M350 is Piper's pressurized, single-engine piston aircraft. Piper publishes a maximum cruise speed of 213 ktas, a maximum range of 1,343 nm, and a maximum approved altitude of 25,000 ft, with a six-seat club cabin entered through an air-stair door. Pressurization lets it cruise at higher altitudes without supplemental oxygen.",
+    cabinHighlights: [
+      "Pressurized cabin, 4.1 ft wide and 12.3 ft long, with 165 cu ft of cabin volume",
+      "Six-seat configuration with club seating",
+      "Air-stair door, built-in work table, and power outlets at every seat",
+      "Integrated digital cabin pressurization",
+    ],
+    acquisitionNotes: [
+      "Have the pressurization system, door seals, and pressure vessel inspected carefully during the pre-buy.",
+      "Review engine time since new or overhaul, compression results, and any cylinder work on the TIO-540-AE2A.",
+      "Confirm Garmin G1000 NXi software loads and avionics upgrades.",
+      "Check logbook continuity, corrosion, and damage history.",
+    ],
+    specNote:
+      "Specifications are Piper Aircraft published figures from the M350 brochure: maximum cruise speed 213 ktas, maximum range 1,343 nm (ISA, no wind), cabin 4.1 ft wide and 12.3 ft long, and a six-seat configuration. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
 ];
 
 export function getAircraft(slug: string): AircraftModel | undefined {
@@ -1164,28 +1465,84 @@ export function aircraftLabel(model: AircraftModel): string {
   return model.name;
 }
 
-export function typicalAnnualBudget(model: AircraftModel, hours = 400): number {
+function isNum(value: number | undefined | null): value is number {
+  return typeof value === "number" && Number.isFinite(value);
+}
+
+/** True when the model has verified operating-cost inputs for the cost tools. */
+export function hasCostData(model: AircraftModel): boolean {
+  return (
+    isNum(model.fuelBurnGph) &&
+    isNum(model.maintenanceReservePerHour) &&
+    isNum(model.engineReservePerHour) &&
+    isNum(model.feesPerHour) &&
+    isNum(model.crewAnnual) &&
+    isNum(model.hangarAnnual) &&
+    isNum(model.insuranceAnnual) &&
+    isNum(model.managementAnnual) &&
+    isNum(model.trainingAnnual) &&
+    isNum(model.miscFixedAnnual)
+  );
+}
+
+/** True when the model has a typical pre-owned market-value range. */
+export function hasMarketValue(
+  model: AircraftModel,
+): model is AircraftModel & { marketValueLow: number; marketValueHigh: number } {
+  return isNum(model.marketValueLow) && isNum(model.marketValueHigh);
+}
+
+/** Models with verified cost inputs, used by the operating-cost calculator. */
+export const costModels: AircraftModel[] = aircraftModels.filter(hasCostData);
+
+/** Models with a market-value range, used by the valuation snapshot. */
+export const valuedModels: AircraftModel[] = aircraftModels.filter(hasMarketValue);
+
+/** Planning cruise speed: typical cruise when published, otherwise maximum cruise. */
+export function planningSpeedKtas(model: AircraftModel): number | null {
+  return model.cruiseKtas ?? model.highSpeedKtas;
+}
+
+/** Category label for display, avoiding "Turboprop jets" or "Piston jets". */
+export function categoryLabel(category: AircraftModel["category"]): string {
+  switch (category) {
+    case "Heavy":
+      return "Large-cabin (heavy) jets";
+    case "Turboprop":
+      return "Turboprops";
+    case "Piston":
+      return "Piston aircraft";
+    case "Very Light":
+      return "Very light jets";
+    default:
+      return `${category} jets`;
+  }
+}
+
+export function typicalAnnualBudget(model: AircraftModel, hours = 400): number | null {
+  if (!hasCostData(model)) return null;
   const variable =
-    (model.fuelBurnGph * 6.75 +
-      model.maintenanceReservePerHour +
-      model.engineReservePerHour +
-      model.feesPerHour) *
+    (model.fuelBurnGph! * 6.75 +
+      model.maintenanceReservePerHour! +
+      model.engineReservePerHour! +
+      model.feesPerHour!) *
     hours;
   const fixed =
-    model.crewAnnual +
-    model.hangarAnnual +
-    model.insuranceAnnual +
-    model.managementAnnual +
-    model.trainingAnnual +
-    model.miscFixedAnnual;
+    model.crewAnnual! +
+    model.hangarAnnual! +
+    model.insuranceAnnual! +
+    model.managementAnnual! +
+    model.trainingAnnual! +
+    model.miscFixedAnnual!;
   return variable + fixed;
 }
 
-export function hourlyDoc(model: AircraftModel, fuelPrice = 6.75): number {
+export function hourlyDoc(model: AircraftModel, fuelPrice = 6.75): number | null {
+  if (!hasCostData(model)) return null;
   return (
-    model.fuelBurnGph * fuelPrice +
-    model.maintenanceReservePerHour +
-    model.engineReservePerHour +
-    model.feesPerHour
+    model.fuelBurnGph! * fuelPrice +
+    model.maintenanceReservePerHour! +
+    model.engineReservePerHour! +
+    model.feesPerHour!
   );
 }

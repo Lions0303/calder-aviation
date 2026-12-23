@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
-import { aircraftModels } from "@/data/aircraft";
+import { aircraftModels, planningSpeedKtas } from "@/data/aircraft";
 import { airports, getAirport } from "@/data/airports";
 import { formatHoursMinutes, formatNumber } from "@/lib/format";
 import { greatCircleNm } from "@/lib/geo";
@@ -23,7 +23,8 @@ export function RangePlanner() {
     const capable = aircraftModels
       .map((model) => {
         const margin = model.rangeNm - distance;
-        const flightHours = distance / model.cruiseKtas + 0.35;
+        const speed = planningSpeedKtas(model);
+        const flightHours = speed ? distance / speed + 0.35 : null;
         return { model, margin, flightHours, capable: model.rangeNm >= distance };
       })
       .filter((row) => row.capable)
@@ -72,14 +73,15 @@ export function RangePlanner() {
             />
             <Stat
               label="Planning basis"
-              value="NBAA IFR published range"
+              value="Published range"
             />
           </div>
           <p className="text-sm leading-7 text-slate">
             Distance is the great-circle track between {result.from.code} and {result.to.code}.
-            An aircraft is listed when its published range, which already includes NBAA IFR
-            reserves, is at least that distance. Winds, routing, payload, and runway limits
-            can reduce usable range. Flight time uses typical cruise plus 20 minutes for
+            An aircraft is listed when its published range is at least that distance. Jet
+            ranges generally follow NBAA IFR publications, while piston and some very light jet
+            ranges follow the manufacturer&apos;s stated basis, which may not include the same reserves. Check the basis on each model page. Winds, routing, payload, and runway limits
+            can reduce usable range. Flight time uses the published cruise speed (maximum cruise where typical cruise is not published) plus 20 minutes for
             climb and descent.
           </p>
           <p className="text-xs uppercase tracking-[0.14em] text-slate md:hidden">Scroll sideways for margin and flight time</p>
@@ -110,7 +112,7 @@ export function RangePlanner() {
                         <span className="ml-2 text-xs uppercase tracking-[0.12em] text-gold">Tight</span>
                       ) : null}
                     </td>
-                    <td className="px-4 py-3">{formatHoursMinutes(row.flightHours)}</td>
+                    <td className="px-4 py-3">{row.flightHours === null ? "Not published" : formatHoursMinutes(row.flightHours)}</td>
                   </tr>
                 ))}
               </tbody>
@@ -118,7 +120,7 @@ export function RangePlanner() {
           </div>
           {result.capable.length === 0 ? (
             <p className="text-slate">
-              No aircraft in the directory covers this sector nonstop on published NBAA IFR range.
+              No aircraft in the directory covers this sector nonstop on published range.
               A fuel stop would be required.
             </p>
           ) : null}

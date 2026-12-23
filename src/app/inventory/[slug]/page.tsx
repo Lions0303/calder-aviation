@@ -80,8 +80,9 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
             ))}
           </ul>
           <p className="mt-4 text-sm text-slate">
-            Cabin {formatFeet(model.cabinHeightFt)} high, {formatFeet(model.cabinWidthFt)} wide,{" "}
-            {formatFeet(model.cabinLengthFt)} long.
+            {model.cabinHeightFt !== null && model.cabinWidthFt !== null && model.cabinLengthFt !== null
+              ? `Cabin ${formatFeet(model.cabinHeightFt)} high, ${formatFeet(model.cabinWidthFt)} wide, ${formatFeet(model.cabinLengthFt)} long.`
+              : null}
           </p>
         </section>
         <section className="panel p-6">

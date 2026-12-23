@@ -1,12 +1,20 @@
 import Link from "next/link";
-import { aircraftModels, CATEGORIES, hourlyDoc, typicalAnnualBudget } from "@/data/aircraft";
+import { aircraftModels, CATEGORIES, hasMarketValue, hourlyDoc, planningSpeedKtas, typicalAnnualBudget } from "@/data/aircraft";
 import { formatNumber, formatUsd, formatUsdCompact } from "@/lib/format";
 import { aircraftClasses, classForCategory } from "@/data/aircraftClasses";
 import { pageMetadata } from "@/lib/seo";
+import type { AircraftCategory } from "@/lib/types";
+
+function directoryHeading(category: AircraftCategory): string {
+  if (category === "Very Light") return "Very Light Jets";
+  if (category === "Piston") return "Piston Aircraft";
+  if (category === "Turboprop") return "Turboprops";
+  return category;
+}
 
 export const metadata = pageMetadata(
   "Aircraft Model Directory",
-  "Specifications for 26 business jets and turboprops, including range, cabin dimensions, operating cost, and typical pre-owned market value.",
+  "Specifications for business jets, turboprops, very light jets, and piston aircraft, including range, cabin dimensions, and published performance.",
   "/aircraft",
 );
 
@@ -17,7 +25,7 @@ export default function AircraftDirectoryPage() {
       <h1 className="mt-3 font-serif text-5xl text-ivory">Business aircraft models</h1>
       <p className="mt-4 max-w-3xl text-sm leading-7 text-slate">
         Manufacturer-published typical performance, with illustrative operating cost and
-        pre-owned value ranges. Actual aircraft vary by completion, weight, and condition.
+        pre-owned value ranges where available. Actual aircraft vary by completion, weight, and condition.
       </p>
       <section className="panel mt-10 p-6" aria-labelledby="browse-by-class">
         <h2 id="browse-by-class" className="font-serif text-3xl text-ivory">Browse by aircraft class</h2>
@@ -43,7 +51,7 @@ export default function AircraftDirectoryPage() {
           return (
           <section key={category}>
             <div className="flex flex-wrap items-baseline justify-between gap-3">
-              <h2 className="font-serif text-3xl text-ivory">{category}</h2>
+              <h2 className="font-serif text-3xl text-ivory">{directoryHeading(category)}</h2>
               {classHub ? (
                 <Link href={`/aircraft/class/${classHub.slug}`} className="text-sm text-gold-bright">
                   {classHub.name} class guide
@@ -58,13 +66,19 @@ export default function AircraftDirectoryPage() {
                     <p className="text-xs uppercase tracking-[0.16em] text-gold">{model.manufacturer}</p>
                     <h3 className="mt-2 font-serif text-3xl text-ivory">{model.name}</h3>
                     <p className="mt-3 text-sm text-slate">
-                      {formatNumber(model.rangeNm)} nm · {formatNumber(model.cruiseKtas)} kt ·{" "}
-                      {model.passengersTypical} seats · DOC {formatUsd(hourlyDoc(model))}/hr
+                      {formatNumber(model.rangeNm)} nm
+                      {planningSpeedKtas(model) !== null ? ` · ${formatNumber(planningSpeedKtas(model)!)} kt` : ""}
+                      {model.seatingLabel ? ` · ${model.seatingLabel}` : ` · ${model.passengersTypical} seats`}
+                      {hourlyDoc(model) !== null ? ` · DOC ${formatUsd(hourlyDoc(model)!)}/hr` : ""}
                     </p>
-                    <p className="mt-2 text-sm text-gold-bright">
-                      {formatUsdCompact(model.marketValueLow)}–{formatUsdCompact(model.marketValueHigh)} · annual{" "}
-                      {formatUsdCompact(typicalAnnualBudget(model))}
-                    </p>
+                    {hasMarketValue(model) && typicalAnnualBudget(model) !== null ? (
+                      <p className="mt-2 text-sm text-gold-bright">
+                        {formatUsdCompact(model.marketValueLow)}–{formatUsdCompact(model.marketValueHigh)} · annual{" "}
+                        {formatUsdCompact(typicalAnnualBudget(model)!)}
+                      </p>
+                    ) : (
+                      <p className="mt-2 text-sm text-gold-bright">Manufacturer-published specifications</p>
+                    )}
                   </Link>
                 ))}
             </div>

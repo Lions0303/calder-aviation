@@ -7,6 +7,23 @@ import { getCornerstone, getCornerstoneArticles } from "@/lib/cornerstone";
 import { pageMetadata } from "@/lib/seo";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
+/**
+ * Older guides consolidated into newer cornerstone guides.
+ * GitHub Pages cannot issue server redirects, so each old URL renders a
+ * noindex, follow page whose canonical points to the replacement guide,
+ * with an immediate meta refresh and a visible fallback link.
+ */
+const CONSOLIDATED_GUIDES: Record<string, { target: string; targetTitle: string }> = {
+  "how-to-buy-a-private-jet": {
+    target: "how-to-buy-a-private-jet-complete-guide",
+    targetTitle: "How to Buy a Private Jet: Complete Guide",
+  },
+  "pre-buy-inspection-deep-dive": {
+    target: "aircraft-pre-buy-inspection-checklist-and-red-flags",
+    targetTitle: "Aircraft Pre-Buy Inspection Checklist and Red Flags",
+  },
+};
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -18,6 +35,16 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const consolidated = CONSOLIDATED_GUIDES[slug];
+  if (consolidated) {
+    const targetPath = `/insights/${consolidated.target}/`;
+    return {
+      title: { absolute: `${consolidated.targetTitle} · ${SITE_NAME}` },
+      description: `This guide has moved to ${consolidated.targetTitle}.`,
+      alternates: { canonical: targetPath },
+      robots: { index: false, follow: true },
+    };
+  }
   const cornerstone = getCornerstone(slug);
   if (cornerstone) {
     return {
@@ -46,6 +73,28 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function InsightArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const consolidated = CONSOLIDATED_GUIDES[slug];
+  if (consolidated) {
+    const targetPath = `/insights/${consolidated.target}/`;
+    return (
+      <div className="mx-auto max-w-3xl px-5 py-14 lg:px-8">
+        <meta httpEquiv="refresh" content={`0; url=${targetPath}`} />
+        <p className="kicker">Guide moved</p>
+        <h1 className="mt-4 font-serif text-5xl leading-tight text-ivory">This guide has moved</h1>
+        <p className="mt-5 text-lg leading-8 text-ivory-muted">
+          This article has been consolidated into our current guide. You will be redirected automatically.
+        </p>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link href={targetPath} className="btn">
+            Continue to {consolidated.targetTitle}
+          </Link>
+          <Link href="/insights" className="btn-ghost btn">
+            All insights
+          </Link>
+        </div>
+      </div>
+    );
+  }
   const cornerstone = getCornerstone(slug);
   if (cornerstone) {
     return (

@@ -7,6 +7,9 @@ import { inventory } from "@/data/inventory";
 import { tools } from "@/data/tools";
 import { SITE_URL } from "@/lib/site";
 
+/** Older guides consolidated into cornerstone guides (noindex redirect pages). */
+const CONSOLIDATED_INSIGHT_SLUGS = ["how-to-buy-a-private-jet", "pre-buy-inspection-deep-dive"];
+
 export const dynamic = "force-static";
 
 function absoluteUrl(path: string): string {
@@ -56,7 +59,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
-    ...insights.map((article) => ({
+    ...insights
+      .filter((article) => !CONSOLIDATED_INSIGHT_SLUGS.includes(article.slug))
+      .map((article) => ({
       url: absoluteUrl(`/insights/${article.slug}`),
       lastModified: new Date(article.date),
       changeFrequency: "monthly" as const,
