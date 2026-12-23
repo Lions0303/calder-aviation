@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { aircraftModels, getAircraft, hourlyDoc, typicalAnnualBudget } from "@/data/aircraft";
 import { formatFeet, formatNumber, formatUsd, formatUsdCompact } from "@/lib/format";
+import { classForCategory } from "@/data/aircraftClasses";
 import { pageMetadata } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 
@@ -46,7 +47,16 @@ export default async function AircraftModelPage({ params }: { params: Promise<{ 
           ],
         }}
       />
-      <p className="kicker">{model.manufacturer} · {model.category}</p>
+      <p className="kicker">
+        {model.manufacturer} ·{" "}
+        {classForCategory(model.category) ? (
+          <Link href={`/aircraft/class/${classForCategory(model.category)!.slug}`} className="hover:text-gold-bright">
+            {model.category === "Heavy" ? "Large-cabin (heavy) jets" : `${model.category} jets`}
+          </Link>
+        ) : (
+          model.category
+        )}
+      </p>
       <h1 className="mt-3 font-serif text-5xl text-ivory">{model.name}</h1>
       <p className="mt-5 max-w-3xl text-base leading-8 text-ivory-muted">{model.overview}</p>
       <div className="mt-8 flex flex-wrap gap-3">

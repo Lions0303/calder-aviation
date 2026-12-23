@@ -42,13 +42,6 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
           brand: model.manufacturer,
           category: model.category,
           url: `${SITE_URL}/inventory/${listing.slug}`,
-          offers: {
-            "@type": "Offer",
-            priceCurrency: "USD",
-            price: listing.askingPrice ?? undefined,
-            availability: "https://schema.org/LimitedAvailability",
-            url: `${SITE_URL}/inventory/${listing.slug}`,
-          },
         }}
       />
       <p className="text-xs uppercase tracking-[0.16em] text-gold">

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { aircraftModels } from "@/data/aircraft";
+import { aircraftClasses } from "@/data/aircraftClasses";
 import { insights } from "@/data/insights";
 import { cornerstoneCatalog } from "@/lib/cornerstone";
 import { inventory } from "@/data/inventory";
@@ -35,6 +36,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: absoluteUrl(`/inventory/${listing.slug}`),
       lastModified: new Date("2026-12-23"),
       changeFrequency: "weekly" as const,
+      priority: 0.7,
+    })),
+    ...aircraftClasses.map((item) => ({
+      url: absoluteUrl(`/aircraft/class/${item.slug}`),
+      lastModified: new Date("2026-12-23"),
+      changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
     ...aircraftModels.map((model) => ({

@@ -65,6 +65,20 @@ export default async function InsightArticlePage({ params }: { params: Promise<{
             },
             {
               "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+                { "@type": "ListItem", position: 2, name: "Insights", item: `${SITE_URL}/insights/` },
+                {
+                  "@type": "ListItem",
+                  position: 3,
+                  name: cornerstone.title,
+                  item: `${SITE_URL}/insights/${cornerstone.slug}/`,
+                },
+              ],
+            },
+            {
+              "@context": "https://schema.org",
               "@type": "FAQPage",
               mainEntity: cornerstone.faqs.map((faq) => ({
                 "@type": "Question",

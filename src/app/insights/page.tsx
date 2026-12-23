@@ -19,7 +19,7 @@ export default function InsightsPage() {
       <p className="kicker">Insights</p>
       <h1 className="mt-3 font-serif text-5xl text-ivory">Market intelligence</h1>
       <p className="mt-4 max-w-3xl text-sm leading-7 text-slate">
-        Research for principals and flight departments: the 2027 pre-owned outlook, and six
+        Research for principals and flight departments: the 2027 pre-owned outlook, and
         cornerstone guides on acquisition, cost, ownership structure, inspection, and tax.
       </p>
 

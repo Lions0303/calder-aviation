@@ -100,6 +100,27 @@ export const cornerstoneCatalog: CornerstoneMeta[] = [
     toolHref: "/tools/compare?models=cessna-citation-latitude,embraer-praetor-500",
     toolLabel: "Compare these aircraft",
   },
+  {
+    slug: "how-to-choose-an-aircraft-broker",
+    file: "how-to-choose-an-aircraft-broker.md",
+    category: "Advisory",
+    toolHref: "/tools/valuation",
+    toolLabel: "Aircraft valuation",
+  },
+  {
+    slug: "aircraft-records-and-logbooks-guide",
+    file: "aircraft-records-and-logbooks-guide.md",
+    category: "Records",
+    toolHref: "/tools/pre-buy-checklist",
+    toolLabel: "Pre-buy checklist",
+  },
+  {
+    slug: "aircraft-escrow-and-title-process",
+    file: "aircraft-escrow-and-title-process.md",
+    category: "Transaction",
+    toolHref: "/tools/pre-buy-checklist",
+    toolLabel: "Pre-buy checklist",
+  },
 ];
 
 function frontmatterValue(block: string, key: string): string {

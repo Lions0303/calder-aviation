@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { aircraftModels, CATEGORIES, hourlyDoc, typicalAnnualBudget } from "@/data/aircraft";
 import { formatNumber, formatUsd, formatUsdCompact } from "@/lib/format";
+import { aircraftClasses, classForCategory } from "@/data/aircraftClasses";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
@@ -18,10 +19,37 @@ export default function AircraftDirectoryPage() {
         Manufacturer-published typical performance, with illustrative operating cost and
         pre-owned value ranges. Actual aircraft vary by completion, weight, and condition.
       </p>
+      <section className="panel mt-10 p-6" aria-labelledby="browse-by-class">
+        <h2 id="browse-by-class" className="font-serif text-3xl text-ivory">Browse by aircraft class</h2>
+        <p className="mt-3 max-w-3xl text-sm leading-7 text-slate">
+          Compare mission profiles, tradeoffs, and the models in each jet class before narrowing to a specific aircraft.
+        </p>
+        <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {aircraftClasses.map((item) => (
+            <Link
+              key={item.slug}
+              href={`/aircraft/class/${item.slug}`}
+              className="border border-line p-4 hover:border-gold"
+            >
+              <span className="font-serif text-2xl text-ivory">{item.name}</span>
+              <span className="mt-1 block text-xs uppercase tracking-[0.14em] text-gold">Class guide</span>
+            </Link>
+          ))}
+        </div>
+      </section>
       <div className="mt-10 grid gap-10">
-        {CATEGORIES.map((category) => (
+        {CATEGORIES.map((category) => {
+          const classHub = classForCategory(category);
+          return (
           <section key={category}>
-            <h2 className="font-serif text-3xl text-ivory">{category}</h2>
+            <div className="flex flex-wrap items-baseline justify-between gap-3">
+              <h2 className="font-serif text-3xl text-ivory">{category}</h2>
+              {classHub ? (
+                <Link href={`/aircraft/class/${classHub.slug}`} className="text-sm text-gold-bright">
+                  {classHub.name} class guide
+                </Link>
+              ) : null}
+            </div>
             <div className="mt-4 grid gap-4 md:grid-cols-2">
               {aircraftModels
                 .filter((model) => model.category === category)
@@ -41,7 +69,8 @@ export default function AircraftDirectoryPage() {
                 ))}
             </div>
           </section>
-        ))}
+          );
+        })}
       </div>
     </div>
   );
