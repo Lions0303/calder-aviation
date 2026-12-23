@@ -65,6 +65,41 @@ export const cornerstoneCatalog: CornerstoneMeta[] = [
     toolHref: "/tools/compare?models=gulfstream-g650er,bombardier-global-7500",
     toolLabel: "Compare these aircraft",
   },
+  {
+    slug: "how-to-sell-an-aircraft-for-maximum-value",
+    file: "how-to-sell-an-aircraft-for-maximum-value.md",
+    category: "Selling",
+    toolHref: "/tools/valuation",
+    toolLabel: "Aircraft valuation",
+  },
+  {
+    slug: "how-much-does-a-private-jet-cost",
+    file: "how-much-does-a-private-jet-cost.md",
+    category: "Costs",
+    toolHref: "/tools/valuation",
+    toolLabel: "Aircraft valuation",
+  },
+  {
+    slug: "pilatus-pc-12-ngx-vs-beechcraft-king-air-360",
+    file: "pilatus-pc-12-ngx-vs-beechcraft-king-air-360.md",
+    category: "Comparison",
+    toolHref: "/tools/compare?models=pilatus-pc-12-ngx,beechcraft-king-air-360",
+    toolLabel: "Compare these aircraft",
+  },
+  {
+    slug: "embraer-phenom-300e-vs-cessna-citation-cj4-gen2",
+    file: "embraer-phenom-300e-vs-cessna-citation-cj4-gen2.md",
+    category: "Comparison",
+    toolHref: "/tools/compare?models=embraer-phenom-300e,cessna-citation-cj4-gen2",
+    toolLabel: "Compare these aircraft",
+  },
+  {
+    slug: "cessna-citation-latitude-vs-embraer-praetor-500",
+    file: "cessna-citation-latitude-vs-embraer-praetor-500.md",
+    category: "Comparison",
+    toolHref: "/tools/compare?models=cessna-citation-latitude,embraer-praetor-500",
+    toolLabel: "Compare these aircraft",
+  },
 ];
 
 function frontmatterValue(block: string, key: string): string {
