@@ -1,0 +1,223 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { JsonLd } from "@/components/JsonLd";
+import { MarkdownArticle } from "@/components/MarkdownArticle";
+import { getInsight, insights, marketTable } from "@/data/insights";
+import { getCornerstone, getCornerstoneArticles } from "@/lib/cornerstone";
+import { pageMetadata } from "@/lib/seo";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [
+    ...insights.map((article) => ({ slug: article.slug })),
+    ...getCornerstoneArticles().map((article) => ({ slug: article.slug })),
+  ];
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const cornerstone = getCornerstone(slug);
+  if (cornerstone) {
+    return {
+      title: { absolute: cornerstone.titleTag },
+      description: cornerstone.metaDescription,
+      alternates: { canonical: `/insights/${cornerstone.slug}` },
+      openGraph: {
+        title: cornerstone.titleTag,
+        description: cornerstone.metaDescription,
+        url: `/insights/${cornerstone.slug}`,
+        siteName: SITE_NAME,
+        type: "article",
+        locale: "en_US",
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: cornerstone.titleTag,
+        description: cornerstone.metaDescription,
+      },
+    };
+  }
+  const article = getInsight(slug);
+  if (!article) return pageMetadata("Insight", "Market intelligence.", "/insights");
+  return pageMetadata(article.title, article.dek, `/insights/${article.slug}`);
+}
+
+export default async function InsightArticlePage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const cornerstone = getCornerstone(slug);
+  if (cornerstone) {
+    return (
+      <article className="mx-auto min-w-0 max-w-6xl px-5 py-14 lg:px-8">
+        <JsonLd
+          data={[
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              headline: cornerstone.title,
+              description: cornerstone.metaDescription,
+              datePublished: "2026-12-01",
+              dateModified: "2026-12-23",
+              author: { "@type": "Organization", name: SITE_NAME },
+              publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+              mainEntityOfPage: `${SITE_URL}/insights/${cornerstone.slug}`,
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: cornerstone.faqs.map((faq) => ({
+                "@type": "Question",
+                name: faq.question,
+                acceptedAnswer: { "@type": "Answer", text: faq.answer },
+              })),
+            },
+          ]}
+        />
+        <p className="kicker">
+          {cornerstone.category} · Updated {cornerstone.updated} · {cornerstone.readTime}
+        </p>
+        <h1 className="mt-4 max-w-4xl font-serif text-5xl leading-tight text-ivory">{cornerstone.title}</h1>
+        <p className="mt-5 max-w-3xl text-lg leading-8 text-ivory-muted">{cornerstone.metaDescription}</p>
+
+        <div className="mt-10 grid min-w-0 gap-10 lg:grid-cols-[220px_minmax(0,1fr)]">
+          <nav aria-label="Table of contents" className="panel h-fit min-w-0 p-5 lg:sticky lg:top-24">
+            <p className="kicker">Contents</p>
+            <ol className="mt-4 space-y-2 text-sm leading-6 text-ivory-muted">
+              {cornerstone.headings.map((heading) => (
+                <li key={heading.id}>
+                  <a href={`#${heading.id}`} className="hover:text-gold-bright">
+                    {heading.text}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+          <div className="min-w-0">
+            <MarkdownArticle markdown={cornerstone.body} />
+            {cornerstone.slug === "private-jet-operating-costs-by-class-2027" ? (
+              <p className="mt-6 text-sm leading-7 text-slate">
+                The lettered cells in the annual budget table are placeholders for the arithmetic.
+                They are not sourced market figures. Use the operating cost calculator for model-level planning numbers.
+              </p>
+            ) : null}
+            {cornerstone.slug === "business-aviation-bonus-depreciation-tax-guide" ? (
+              <p className="mt-6 text-sm leading-7 text-slate">
+                This tax guide is informational only. It is not tax advice, a tax opinion, or a substitute for a qualified aviation tax advisor.
+              </p>
+            ) : null}
+            {cornerstone.slug === "gulfstream-g650er-vs-bombardier-global-7500-buyers-comparison" ? (
+              <p className="mt-6 text-sm leading-7 text-slate">
+                Cabin dimensions in this comparison follow commonly cited published figures, which can differ by measurement basis.
+                The Calder aircraft directory uses Gulfstream finished-cabin dimensions for the G650ER: 6 ft 3 in high and 8 ft 2 in wide.
+                See the{" "}
+                <Link href="/aircraft/gulfstream-g650er" className="text-gold-bright">
+                  G650ER
+                </Link>{" "}
+                and{" "}
+                <Link href="/aircraft/bombardier-global-7500" className="text-gold-bright">
+                  Global 7500
+                </Link>{" "}
+                model pages, and current representative listings in{" "}
+                <Link href="/inventory" className="text-gold-bright">
+                  inventory
+                </Link>
+                .
+              </p>
+            ) : null}
+            <aside className="panel mt-10 p-6">
+              <p className="kicker">Calder Aviation Advisory</p>
+              <h2 className="mt-3 font-serif text-3xl text-ivory">Take the next step with the desk.</h2>
+              <p className="mt-3 text-sm leading-7 text-slate">
+                Use the related planning tool, then speak with Calder Aviation if the decision needs a confidential review.
+              </p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <Link href={cornerstone.toolHref} className="btn">
+                  {cornerstone.toolLabel}
+                </Link>
+                <Link href="/contact" className="btn-ghost btn">
+                  Contact the desk
+                </Link>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </article>
+    );
+  }
+
+  const article = getInsight(slug);
+  if (!article) notFound();
+
+  return (
+    <article className="mx-auto max-w-3xl px-5 py-14 lg:px-8">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Article",
+          headline: article.title,
+          description: article.dek,
+          datePublished: article.date,
+          author: { "@type": "Organization", name: SITE_NAME },
+          publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+          mainEntityOfPage: `${SITE_URL}/insights/${article.slug}`,
+        }}
+      />
+      <p className="kicker">
+        {article.kind === "report" ? "Market report" : "Guide"} · {article.date} · {article.readTime}
+      </p>
+      <h1 className="mt-4 font-serif text-5xl leading-tight text-ivory">{article.title}</h1>
+      <p className="mt-5 text-lg leading-8 text-ivory-muted">{article.dek}</p>
+      <div className="prose-calder mt-10">
+        {article.sections.map((section, index) => (
+          <section key={`${article.slug}-${index}`}>
+            {section.heading ? <h2>{section.heading}</h2> : null}
+            {section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            {section.bullets ? (
+              <ul>
+                {section.bullets.map((bullet) => (
+                  <li key={bullet}>{bullet}</li>
+                ))}
+              </ul>
+            ) : null}
+            {article.kind === "report" && section.heading === "Indicative conditions by category" ? (
+              <>
+                <p className="text-xs uppercase tracking-[0.14em] text-slate md:hidden">Scroll sideways for days on market and notes</p>
+                <div className="my-6 overflow-x-auto panel">
+                  <table className="w-full min-w-[640px] text-left text-sm">
+                    <thead className="border-b border-line text-xs uppercase tracking-[0.14em] text-gold">
+                      <tr>
+                        <th className="px-4 py-3 font-medium">Category</th>
+                        <th className="px-4 py-3 font-medium">Pricing tone</th>
+                        <th className="px-4 py-3 font-medium">Days on market</th>
+                        <th className="px-4 py-3 font-medium">Note</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {marketTable.map((row) => (
+                        <tr key={row.category} className="border-b border-line/70">
+                          <td className="px-4 py-3 text-ivory">{row.category}</td>
+                          <td className="px-4 py-3 text-slate">{row.tone}</td>
+                          <td className="px-4 py-3 text-slate">{row.days}</td>
+                          <td className="px-4 py-3 text-slate">{row.note}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </>
+            ) : null}
+          </section>
+        ))}
+      </div>
+      <div className="mt-10 flex flex-wrap gap-3">
+        <Link href="/insights" className="btn-ghost btn">
+          All insights
+        </Link>
+        <Link href="/contact" className="btn">
+          Discuss with the desk
+        </Link>
+      </div>
+    </article>
+  );
+}

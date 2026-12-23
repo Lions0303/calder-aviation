@@ -1,0 +1,47 @@
+import Link from "next/link";
+import { NAV, SECONDARY_DOMAIN, SITE_NAME } from "@/lib/site";
+
+export function SiteFooter() {
+  return (
+    <footer className="mt-auto border-t border-line bg-navy">
+      <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 lg:grid-cols-4 lg:px-8">
+        <div className="lg:col-span-2">
+          <p className="font-serif text-3xl text-ivory">{SITE_NAME}</p>
+          <p className="mt-3 max-w-md text-sm leading-7 text-slate">
+            Global aircraft acquisitions, sales, and advisory. Specifications, inventory,
+            valuations, and tax illustrations on this site are for orientation. They are
+            not an offer, an appraisal, or tax advice.
+          </p>
+          <p className="mt-4 text-xs uppercase tracking-[0.16em] text-gold">
+            calderaviation.com · {SECONDARY_DOMAIN}
+          </p>
+        </div>
+        <div>
+          <p className="kicker">Navigate</p>
+          <ul className="mt-4 space-y-2 text-sm text-ivory-muted">
+            {NAV.map((item) => (
+              <li key={item.href}>
+                <Link href={item.href} className="hover:text-gold-bright">
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <p className="kicker">Desk</p>
+          <p className="mt-4 text-sm leading-7 text-slate">
+            Confidential inquiries are reviewed by the advisory desk. Representative
+            brokerage inventory is labeled as such and is not a live MLS feed.
+          </p>
+          <Link href="/tools" className="mt-4 inline-block text-sm text-gold-bright">
+            Open the tools suite
+          </Link>
+        </div>
+      </div>
+      <div className="border-t border-line px-5 py-4 text-center text-xs tracking-wide text-slate-dim">
+        © 2026 Calder Aviation. All rights reserved.
+      </div>
+    </footer>
+  );
+}

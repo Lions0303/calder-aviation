@@ -1,0 +1,108 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import { aircraftModels, getAircraft, hourlyDoc, typicalAnnualBudget } from "@/data/aircraft";
+import { formatFeet, formatNumber, formatUsd, formatUsdCompact } from "@/lib/format";
+import type { AircraftModel } from "@/lib/types";
+
+const METRICS: {
+  key: string;
+  label: string;
+  value: (model: AircraftModel) => number;
+  display: (model: AircraftModel) => string;
+  higherIsMore?: boolean;
+}[] = [
+  { key: "range", label: "Range", value: (m) => m.rangeNm, display: (m) => `${formatNumber(m.rangeNm)} nm` },
+  { key: "speed", label: "Cruise speed", value: (m) => m.cruiseKtas, display: (m) => `${formatNumber(m.cruiseKtas)} kt` },
+  { key: "height", label: "Cabin height", value: (m) => m.cabinHeightFt, display: (m) => formatFeet(m.cabinHeightFt) },
+  { key: "width", label: "Cabin width", value: (m) => m.cabinWidthFt, display: (m) => formatFeet(m.cabinWidthFt) },
+  { key: "length", label: "Cabin length", value: (m) => m.cabinLengthFt, display: (m) => formatFeet(m.cabinLengthFt) },
+  { key: "seats", label: "Typical seats", value: (m) => m.passengersTypical, display: (m) => String(m.passengersTypical) },
+  { key: "doc", label: "Hourly DOC", value: (m) => hourlyDoc(m), display: (m) => formatUsd(hourlyDoc(m)), higherIsMore: false },
+  { key: "budget", label: "Annual budget, 400 hr", value: (m) => typicalAnnualBudget(m), display: (m) => formatUsdCompact(typicalAnnualBudget(m)) },
+  {
+    key: "value",
+    label: "Typical market value",
+    value: (m) => (m.marketValueLow + m.marketValueHigh) / 2,
+    display: (m) => `${formatUsdCompact(m.marketValueLow)}–${formatUsdCompact(m.marketValueHigh)}`,
+  },
+];
+
+export function CompareAircraft({ initial = ["gulfstream-g650er", "bombardier-global-7500"] }: { initial?: string[] }) {
+  const [selected, setSelected] = useState<string[]>(initial.slice(0, 3));
+
+  const models = useMemo(
+    () => selected.map((slug) => getAircraft(slug)).filter((model): model is AircraftModel => Boolean(model)),
+    [selected],
+  );
+
+  function update(index: number, slug: string) {
+    setSelected((current) => {
+      const next = [...current];
+      next[index] = slug;
+      return next;
+    });
+  }
+
+  function addSlot() {
+    if (selected.length >= 3) return;
+    const unused = aircraftModels.find((model) => !selected.includes(model.slug));
+    if (unused) setSelected((current) => [...current, unused.slug]);
+  }
+
+  return (
+    <div className="grid gap-8">
+      <div className="grid gap-4 md:grid-cols-3">
+        {selected.map((slug, index) => (
+          <label key={`${slug}-${index}`} className="grid gap-2 text-xs uppercase tracking-[0.14em] text-slate">
+            Aircraft {index + 1}
+            <select className="field" value={slug} onChange={(event) => update(index, event.target.value)}>
+              {aircraftModels.map((model) => (
+                <option key={model.slug} value={model.slug}>
+                  {model.name}
+                </option>
+              ))}
+            </select>
+          </label>
+        ))}
+      </div>
+      {selected.length < 3 ? (
+        <button type="button" className="btn-ghost btn justify-self-start" onClick={addSlot}>
+          Add a third aircraft
+        </button>
+      ) : null}
+
+      <div className="grid gap-6">
+        {METRICS.map((metric) => {
+          const max = Math.max(...models.map((model) => metric.value(model)), 1);
+          return (
+            <div key={metric.key} className="panel p-5">
+              <p className="kicker">{metric.label}</p>
+              <div className="mt-4 grid gap-3">
+                {models.map((model) => {
+                  const width = Math.max(6, (metric.value(model) / max) * 100);
+                  return (
+                    <div key={model.slug}>
+                      <div className="mb-1 flex justify-between gap-4 text-sm">
+                        <span>{model.name}</span>
+                        <span className="text-gold-bright">{metric.display(model)}</span>
+                      </div>
+                      <div className="h-1.5 bg-navy-soft">
+                        <div className="h-1.5 bg-gold" style={{ width: `${width}%` }} />
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+      <p className="text-sm leading-7 text-slate">
+        Bars compare magnitude within the selected set. Hourly DOC and annual budget are
+        illustrative planning figures at $6.75 per gallon and a managed-aircraft cost tier.
+        Market values are typical pre-owned ranges, not appraisals.
+      </p>
+    </div>
+  );
+}

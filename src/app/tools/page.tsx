@@ -1,0 +1,31 @@
+import Link from "next/link";
+import { tools } from "@/data/tools";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata(
+  "Interactive Tools",
+  "Private aviation planning tools for range, operating cost, comparison, ownership break-even, tax depreciation, pre-buy inspection, and valuation.",
+  "/tools",
+);
+
+export default function ToolsPage() {
+  return (
+    <div className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
+      <p className="kicker">Tools</p>
+      <h1 className="mt-3 font-serif text-5xl text-ivory">Planning instruments</h1>
+      <p className="mt-4 max-w-3xl text-sm leading-7 text-slate">
+        Each tool runs in the browser. Results are planning illustrations for discussion
+        with the advisory desk, not operational releases, appraisals, or tax advice.
+      </p>
+      <div className="mt-10 grid gap-4 md:grid-cols-2">
+        {tools.map((tool, index) => (
+          <Link key={tool.href} href={tool.href} className="panel block p-6 hover:border-gold">
+            <p className="text-xs tracking-[0.18em] text-gold">0{index + 1}</p>
+            <h2 className="mt-3 font-serif text-3xl text-ivory">{tool.name}</h2>
+            <p className="mt-3 text-sm leading-7 text-slate">{tool.summary}</p>
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+}
