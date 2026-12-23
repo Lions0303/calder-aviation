@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://calderaviation.com
+Sitemap: https://calderaviation.com/sitemap.xml
