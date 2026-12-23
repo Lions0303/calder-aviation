@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/2gt5rxh00ctp5.css","style"]
+:HL["/_next/static/chunks/3qt4h3k06b_td.css","style"]
 :HL["/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":{"n":"slug","t":"d","k":"cessna-citation-longitude","s":[]},"h":131168,"c":"$Q3"}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"cessna-citation-longitude","s":["class"]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"aircraft","h":262240,"c":"$Q2"}]]
-0:{"b":"y4DFSMZD-tMIu6ZrM0gRI","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"9FsXxJZUyfrd7P-mGp4P0","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
