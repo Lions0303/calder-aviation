@@ -26,7 +26,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const model = getAircraft(slug);
   if (!model) return pageMetadata("Aircraft", "Business aircraft specifications.", "/aircraft");
-  const description = hasCostData(model)
+  const description = model.inDevelopment
+    ? `${model.name} specifications from manufacturer publications: ${model.rangeNm} nm range, cabin, speed and seating. In development and not yet in service.`
+    : hasCostData(model)
     ? `${model.name} specifications: ${model.rangeNm} nm range, cabin dimensions, operating cost, and typical pre-owned value.`
     : `${model.name} specifications from manufacturer publications: ${model.rangeNm} nm range, cruise speed, seating, cabin, and buyer checks.`;
   return pageMetadata(model.name, description, `/aircraft/${model.slug}`);
@@ -150,6 +152,22 @@ export default async function AircraftModelPage({ params }: { params: Promise<{ 
         )}
       </p>
       <h1 className="mt-3 font-serif text-5xl text-ivory">{model.name}</h1>
+      {model.inDevelopment ? (
+        <aside
+          role="note"
+          aria-label="Development status"
+          className="mt-6 max-w-3xl rounded-sm border border-gold/70 bg-gold/10 px-5 py-4"
+        >
+          <p className="text-xs font-medium uppercase tracking-[0.16em] text-gold-bright">
+            In development — not yet in service
+          </p>
+          <p className="mt-2 text-sm leading-7 text-ivory-muted">
+            The {model.name} is still in development and has not entered service. It is not available as an
+            in-service pre-owned aircraft. Published figures remain subject to certification and completion; contact
+            the desk to discuss delivery positions or in-service alternatives.
+          </p>
+        </aside>
+      ) : null}
       <p className="mt-5 max-w-3xl text-base leading-8 text-ivory-muted">{model.overview}</p>
       <div className="mt-8 flex flex-wrap gap-3">
         <Link href={`/tools/compare?models=${model.slug}`} className="btn">
@@ -205,7 +223,12 @@ export default async function AircraftModelPage({ params }: { params: Promise<{ 
                 </dd>
               </div>
             ) : null}
-            {hasMarketValue(model) ? (
+            {model.inDevelopment ? (
+              <div className="flex justify-between gap-4">
+                <dt className="text-slate">Pre-owned value</dt>
+                <dd className="text-right">Not yet in service</dd>
+              </div>
+            ) : hasMarketValue(model) ? (
               <div className="flex justify-between gap-4">
                 <dt className="text-slate">Typical pre-owned value</dt>
                 <dd>

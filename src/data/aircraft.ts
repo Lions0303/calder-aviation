@@ -526,8 +526,9 @@ export const aircraftModels: AircraftModel[] = [
     marketValueLow: 75000000,
     marketValueHigh: 88000000,
     yearIntroduced: 2027,
+    inDevelopment: true,
     overview:
-      "The Falcon 10X is Dassault’s ultra-long-range flagship, published at 7,500 nm with the largest cabin cross-section in purpose-built business aviation: 6 ft 8 in high and 9 ft 1 in wide. Availability depends on the delivery schedule, and figures below follow Dassault’s published specifications.",
+      "The Falcon 10X is Dassault’s ultra-long-range flagship, published at 7,500 nm with the largest cabin cross-section in purpose-built business aviation: 6 ft 8 in high and 9 ft 1 in wide. The aircraft is in development and not yet in service, so it is not available as an in-service pre-owned aircraft. Figures below follow Dassault’s published specifications and remain subject to certification and completion.",
     cabinHighlights: [
       "Widest and tallest cabin in the ultra-long-range peer set",
       "Cabin length of 53 ft 10 in with modular living zones",

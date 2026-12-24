@@ -50,7 +50,18 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-line px-5 py-4 text-center text-xs tracking-wide text-slate-dim">
-        © 2026 Calder Aviation. All rights reserved.
+        <p>© 2026 Calder Aviation. All rights reserved.</p>
+        <nav aria-label="Legal" className="mt-2 flex flex-wrap justify-center gap-x-5 gap-y-1">
+          <Link href="/privacy" className="hover:text-gold-bright">
+            Privacy Policy
+          </Link>
+          <Link href="/terms" className="hover:text-gold-bright">
+            Terms of Use
+          </Link>
+          <Link href="/disclosure" className="hover:text-gold-bright">
+            Advisory Disclosure
+          </Link>
+        </nav>
       </div>
     </footer>
   );

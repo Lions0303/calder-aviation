@@ -54,6 +54,8 @@ export type AircraftModel = {
   acquisitionNotes: string[];
   /** Source note shown under the specifications on the model page. */
   specNote?: string;
+  /** True when the model is still in development and not yet in service (no in-service pre-owned aircraft). */
+  inDevelopment?: boolean;
 };
 
 export type InventoryListing = {

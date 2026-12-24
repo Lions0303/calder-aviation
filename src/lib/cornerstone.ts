@@ -121,6 +121,34 @@ export const cornerstoneCatalog: CornerstoneMeta[] = [
     toolHref: "/tools/pre-buy-checklist",
     toolLabel: "Pre-buy checklist",
   },
+  {
+    slug: "private-jet-financing-guide",
+    file: "private-jet-financing-guide.md",
+    category: "Financing",
+    toolHref: "/tools/valuation",
+    toolLabel: "Aircraft valuation",
+  },
+  {
+    slug: "aircraft-management-vs-in-house-flight-department",
+    file: "aircraft-management-vs-in-house-flight-department.md",
+    category: "Ownership",
+    toolHref: "/tools/ownership-breakeven",
+    toolLabel: "Ownership break-even",
+  },
+  {
+    slug: "aircraft-sales-and-use-tax-by-state",
+    file: "aircraft-sales-and-use-tax-by-state.md",
+    category: "Tax",
+    toolHref: "/tools/tax-depreciation",
+    toolLabel: "Tax depreciation estimator",
+  },
+  {
+    slug: "private-jet-range-explained",
+    file: "private-jet-range-explained.md",
+    category: "Aircraft research",
+    toolHref: "/tools/range-planner",
+    toolLabel: "Range planner",
+  },
 ];
 
 function frontmatterValue(block: string, key: string): string {

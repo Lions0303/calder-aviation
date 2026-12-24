@@ -141,6 +141,52 @@ export function modelFaqs(model: AircraftModel): ModelFaq[] {
   const hubName = hub ? hub.name.toLowerCase() : noun + "s";
   const speed = speedSentence(model);
 
+  if (model.inDevelopment) {
+    return [
+      {
+        question: "Is the " + model.name + " in service?",
+        answer:
+          "No. The " +
+          short +
+          " is in development and not yet in service, so it is not available as an in-service pre-owned aircraft. Published figures remain subject to certification and completion. Buyers who need an aircraft sooner can compare in-service " +
+          hubName +
+          ", and the desk can discuss delivery positions.",
+      },
+      {
+        question: "What is the published range of the " + model.name + "?",
+        answer:
+          "The " +
+          short +
+          " has a published " +
+          rangeBasis(model) +
+          " of " +
+          fmt(model.rangeNm) +
+          " nm, based on the manufacturer's published specifications, which remain subject to certification. Actual nonstop reach depends on payload, winds, routing, and reserves. Use the Calder range planner to test a specific city pair.",
+      },
+      {
+        question: "How fast is the " + model.name + ", and how many passengers does it carry?",
+        answer:
+          (speed ? "The " + short + " is published with " + speed + ". " : "") +
+          seatingSentence(model) +
+          cabinSentence(model) +
+          " Engines: " +
+          model.engines +
+          ". Avionics: " +
+          model.avionics +
+          ".",
+      },
+      {
+        question: "How can I evaluate the " + short + " before it enters service?",
+        answer:
+          "Treat any " +
+          short +
+          " discussion as a delivery-position and specification review. " +
+          model.acquisitionNotes.join(" ") +
+          " Compare it with in-service alternatives in the same class, and contact the desk at advisory@calderaviation.com for a current review.",
+      },
+    ];
+  }
+
   const faqs: ModelFaq[] = [
     {
       question: "What is the published range of the " + model.name + "?",

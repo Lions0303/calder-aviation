@@ -30,6 +30,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/compare",
     "/advisory",
     "/contact",
+    "/privacy",
+    "/terms",
+    "/disclosure",
   ].map((path) => ({
     url: absoluteUrl(path),
     lastModified: new Date("2026-12-23"),

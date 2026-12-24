@@ -65,13 +65,18 @@ export default function AircraftDirectoryPage() {
                   <Link key={model.slug} href={`/aircraft/${model.slug}`} className="panel block p-5 hover:border-gold">
                     <p className="text-xs uppercase tracking-[0.16em] text-gold">{model.manufacturer}</p>
                     <h3 className="mt-2 font-serif text-3xl text-ivory">{model.name}</h3>
+                    {model.inDevelopment ? (
+                      <p className="mt-2 text-xs uppercase tracking-[0.14em] text-gold-bright">In development</p>
+                    ) : null}
                     <p className="mt-3 text-sm text-slate">
                       {formatNumber(model.rangeNm)} nm
                       {planningSpeedKtas(model) !== null ? ` · ${formatNumber(planningSpeedKtas(model)!)} kt` : ""}
                       {model.seatingLabel ? ` · ${model.seatingLabel}` : ` · ${model.passengersTypical} seats`}
                       {hourlyDoc(model) !== null ? ` · DOC ${formatUsd(hourlyDoc(model)!)}/hr` : ""}
                     </p>
-                    {hasMarketValue(model) && typicalAnnualBudget(model) !== null ? (
+                    {model.inDevelopment ? (
+                      <p className="mt-2 text-sm text-slate">Not yet in service</p>
+                    ) : hasMarketValue(model) && typicalAnnualBudget(model) !== null ? (
                       <p className="mt-2 text-sm text-gold-bright">
                         {formatUsdCompact(model.marketValueLow)}–{formatUsdCompact(model.marketValueHigh)} · annual{" "}
                         {formatUsdCompact(typicalAnnualBudget(model)!)}

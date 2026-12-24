@@ -175,6 +175,9 @@ export default async function RoutePage({ params }: { params: Promise<{ slug: st
                   <Link key={row.model.slug} href={`/aircraft/${row.model.slug}`} className="panel block p-5 hover:border-gold">
                     <p className="text-xs uppercase tracking-[0.16em] text-gold">{row.model.manufacturer}</p>
                     <h4 className="mt-2 font-serif text-2xl text-ivory">{row.model.name}</h4>
+                    {row.model.inDevelopment ? (
+                      <p className="mt-1 text-xs uppercase tracking-[0.14em] text-gold-bright">In development</p>
+                    ) : null}
                     <p className="mt-3 text-sm text-slate">
                       {rangeBasis(row.model)}: {formatNumber(row.model.rangeNm)} nm
                     </p>
@@ -201,7 +204,8 @@ export default async function RoutePage({ params }: { params: Promise<{ slug: st
               {shorter.map((model, index) => (
                 <span key={model.slug}>
                   {index > 0 ? ", " : ""}
-                  <Link href={`/aircraft/${model.slug}`} className="text-gold-bright">{model.name}</Link> ({formatNumber(model.rangeNm)} nm)
+                  <Link href={`/aircraft/${model.slug}`} className="text-gold-bright">{model.name}</Link>
+                  {model.inDevelopment ? <span className="ml-1 text-xs uppercase tracking-[0.12em] text-gold-bright">(In development)</span> : null} ({formatNumber(model.rangeNm)} nm)
                 </span>
               ))}
               .

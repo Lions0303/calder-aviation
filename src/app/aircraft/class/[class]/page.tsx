@@ -177,6 +177,9 @@ export default async function AircraftClassPage({ params }: { params: Promise<{ 
                 >
                   <p className="text-xs uppercase tracking-[0.16em] text-gold">{model.manufacturer}</p>
                   <h3 className="mt-2 font-serif text-3xl text-ivory">{model.name}</h3>
+                  {model.inDevelopment ? (
+                    <p className="mt-2 text-xs uppercase tracking-[0.14em] text-gold-bright">In development</p>
+                  ) : null}
                   {item.modelNotes[model.slug] ? (
                     <p className="mt-3 text-sm leading-7 text-ivory-muted">{item.modelNotes[model.slug]}</p>
                   ) : null}
