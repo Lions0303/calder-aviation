@@ -26,6 +26,16 @@ export function SiteFooter() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/routes" className="hover:text-gold-bright">
+                Routes
+              </Link>
+            </li>
+            <li>
+              <Link href="/compare" className="hover:text-gold-bright">
+                Comparisons
+              </Link>
+            </li>
           </ul>
         </div>
         <div>

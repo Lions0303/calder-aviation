@@ -5,6 +5,8 @@ import { insights } from "@/data/insights";
 import { cornerstoneCatalog } from "@/lib/cornerstone";
 import { inventory } from "@/data/inventory";
 import { tools } from "@/data/tools";
+import { routes } from "@/data/routes";
+import { comparisons } from "@/data/comparisons";
 import { SITE_URL } from "@/lib/site";
 
 /** Older guides consolidated into cornerstone guides (noindex redirect pages). */
@@ -24,6 +26,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/aircraft",
     "/tools",
     "/insights",
+    "/routes",
+    "/compare",
     "/advisory",
     "/contact",
   ].map((path) => ({
@@ -49,6 +53,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...aircraftModels.map((model) => ({
       url: absoluteUrl(`/aircraft/${model.slug}`),
+      lastModified: new Date("2026-12-23"),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+    ...routes.map((route) => ({
+      url: absoluteUrl(`/routes/${route.slug}`),
+      lastModified: new Date("2026-12-23"),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+    ...comparisons.map((item) => ({
+      url: absoluteUrl(`/compare/${item.slug}`),
       lastModified: new Date("2026-12-23"),
       changeFrequency: "monthly" as const,
       priority: 0.7,

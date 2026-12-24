@@ -86,6 +86,16 @@ export default function AircraftDirectoryPage() {
           );
         })}
       </div>
+      <section className="panel mt-14 p-6" aria-labelledby="routes-and-comparisons">
+        <h2 id="routes-and-comparisons" className="font-serif text-3xl text-ivory">Routes and comparisons</h2>
+        <p className="mt-3 max-w-3xl text-sm leading-7 text-slate">
+          See which aircraft can fly popular city pairs nonstop, and compare shortlisted models head to head.
+        </p>
+        <div className="mt-5 flex flex-wrap gap-3">
+          <Link href="/routes" className="btn">Private jet route guides</Link>
+          <Link href="/compare" className="btn-ghost btn">Aircraft comparisons</Link>
+        </div>
+      </section>
     </div>
   );
 }

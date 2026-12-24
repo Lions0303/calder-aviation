@@ -1,6 +1,8 @@
 import { formatFeet } from "@/lib/format";
 import { classForCategory } from "@/data/aircraftClasses";
 import { cornerstoneCatalog } from "@/lib/cornerstone";
+import { comparisons as comparePages } from "@/data/comparisons";
+import { getAircraft } from "@/data/aircraft";
 import type { AircraftCategory, AircraftModel } from "@/lib/types";
 
 export type ModelFaq = { question: string; answer: string };
@@ -251,8 +253,16 @@ export function relatedGuides(model: AircraftModel): RelatedLink[] {
     label: c.label,
   }));
   const hub = classForCategory(model.category);
+  const newComparisons = comparePages
+    .filter((c) => c.aSlug === model.slug || c.bSlug === model.slug)
+    .map((c) => {
+      const a = getAircraft(c.aSlug);
+      const b = getAircraft(c.bSlug);
+      return { href: "/compare/" + c.slug, label: (a?.name ?? c.aSlug) + " vs " + (b?.name ?? c.bSlug) };
+    });
   const links: RelatedLink[] = [
     ...comparisons,
+    ...newComparisons,
     ...CORE_GUIDES.filter((g) => live.has(g.href.replace("/insights/", ""))),
     ...(CLASS_GUIDES[model.category] ?? []),
   ];
