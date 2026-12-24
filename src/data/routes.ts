@@ -87,6 +87,7 @@ export const routes: RoutePage[] = [
       "new-york-to-paris-private-jet",
       "new-york-to-geneva-private-jet",
       "london-to-dubai-private-jet",
+      "london-to-new-york-private-jet",
     ],
     faqs: [
       {
@@ -230,6 +231,7 @@ export const routes: RoutePage[] = [
       "new-york-to-london-private-jet",
       "new-york-to-paris-private-jet",
       "london-to-dubai-private-jet",
+      "zurich-to-new-york-private-jet",
     ],
     faqs: [
       {
@@ -427,6 +429,7 @@ export const routes: RoutePage[] = [
       "new-york-to-los-angeles-private-jet",
       "los-angeles-to-new-york-private-jet",
       "new-york-to-london-private-jet",
+      "miami-to-sao-paulo-private-jet",
     ],
     faqs: [
       {
@@ -561,6 +564,7 @@ export const routes: RoutePage[] = [
       "new-york-to-aspen-private-jet",
       "miami-to-new-york-private-jet",
       "new-york-to-los-angeles-private-jet",
+      "chicago-to-los-angeles-private-jet",
     ],
     faqs: [
       {
@@ -632,6 +636,8 @@ export const routes: RoutePage[] = [
       "new-york-to-los-angeles-private-jet",
       "london-to-dubai-private-jet",
       "los-angeles-to-new-york-private-jet",
+      "los-angeles-to-honolulu-private-jet",
+      "san-francisco-to-hong-kong-private-jet",
     ],
     faqs: [
       {
@@ -697,6 +703,8 @@ export const routes: RoutePage[] = [
       "new-york-to-paris-private-jet",
       "new-york-to-geneva-private-jet",
       "new-york-to-london-private-jet",
+      "geneva-to-dubai-private-jet",
+      "dubai-to-singapore-private-jet",
     ],
     faqs: [
       {
@@ -713,6 +721,693 @@ export const routes: RoutePage[] = [
         question: "Can a super-midsize jet fly London to Dubai nonstop?",
         answer:
           "Some super-midsize jets have a published range that covers this sector. Whether a nonstop is practical depends on the margin, winds, payload, and reserves, so review the model cards on this page.",
+      },
+      {
+        question: "Can Calder Aviation help with an international aircraft purchase?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "los-angeles-to-honolulu-private-jet",
+    originCity: "Los Angeles",
+    destinationCity: "Honolulu",
+    originCode: "VNY",
+    destinationCode: "HNL",
+    group: "Ultra-long-range and long-haul international",
+    titleTag: "Los Angeles to Honolulu by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "Los Angeles to Honolulu private jet mission guide: great-circle distance from Van Nuys (KVNY) to Daniel K. Inouye International (PHNL), nonstop-capable aircraft, Pacific winds, and overwater planning notes.",
+    summary: "Overwater Pacific sector from Van Nuys to Honolulu.",
+    intro: [
+      "Los Angeles to Honolulu is a long overwater sector across the eastern Pacific. This guide measures Van Nuys (KVNY) to Daniel K. Inouye International (PHNL) in Honolulu and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "Because there is no land between the California coast and Hawaii, buyers should look beyond the headline distance: usable range with reserves, winds, payload, and overwater equipment and planning all matter.",
+    ],
+    winds: [
+      "The westbound flight to Honolulu often faces headwinds from the prevailing Pacific westerlies, while the eastbound return usually benefits from tailwinds. The westbound direction is generally the more demanding one for fuel planning.",
+      "Seasonal weather systems over the Pacific can change routing, so allow margin beyond the great-circle distance.",
+    ],
+    airports: [
+      {
+        heading: "Departure: Van Nuys (KVNY)",
+        paragraphs: [
+          "Van Nuys is a busy general and business aviation airport in Los Angeles. John Wayne (KSNA) in Orange County is another Southern California option in the Calder range planner.",
+        ],
+      },
+      {
+        heading: "Arrival: Daniel K. Inouye International (PHNL)",
+        paragraphs: [
+          "Honolulu is served by Daniel K. Inouye International Airport, which handles airline and general aviation traffic. Flights from the mainland United States are domestic, so no customs clearance is required on arrival from Los Angeles.",
+          "Handling and parking should be arranged in advance, particularly during busy holiday periods.",
+        ],
+      },
+      {
+        heading: "Overwater operations",
+        paragraphs: [
+          "The sector is flown almost entirely over open ocean. Operators plan for extended overwater operations, including suitable equipment, survival gear, and diversion planning, and confirm that the aircraft and crew meet the applicable requirements.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "Aircraft whose usable range, after winds and reserves, does not cover the sector cannot simply stop along the way, because there are no airports between the mainland and Hawaii. Such aircraft are not practical for this mission without a different routing.",
+    ownership:
+      "Travelers who fly between the West Coast and Hawaii regularly can compare midsize, super-midsize, and larger aircraft, and use the ownership breakeven tool to compare charter, fractional, and whole ownership.",
+    relatedRoutes: [
+      "los-angeles-to-tokyo-private-jet",
+      "san-francisco-to-hong-kong-private-jet",
+      "los-angeles-to-new-york-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is Los Angeles to Honolulu by private jet?",
+        answer:
+          "The great-circle distance from Van Nuys (KVNY) to Daniel K. Inouye International (PHNL) is about {distance} nm ({km} km). Flown distance depends on routing and weather.",
+      },
+      {
+        question: "Which aircraft can fly Los Angeles to Honolulu nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector. Because the flight is over open ocean, check each model's margin for westbound headwinds, payload, and reserves.",
+      },
+      {
+        question: "Can a light jet fly to Hawaii from Los Angeles?",
+        answer:
+          "Some light jets and turboprops have a published range near or above this distance, but the margin may be thin once headwinds, payload, and reserves are considered. Review the model cards on this page and test the mission in the range planner.",
+      },
+      {
+        question: "Can Calder Aviation help me choose an aircraft for Hawaii trips?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "san-francisco-to-hong-kong-private-jet",
+    originCity: "San Francisco",
+    destinationCity: "Hong Kong",
+    originCode: "SFO",
+    destinationCode: "HKG",
+    group: "Ultra-long-range and long-haul international",
+    titleTag: "San Francisco to Hong Kong by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "San Francisco to Hong Kong private jet mission guide: great-circle distance from San Francisco International (KSFO) to Hong Kong International (VHHH), nonstop-capable aircraft, Pacific winds, and airport notes.",
+    summary: "Transpacific ultra-long-range mission from San Francisco to Hong Kong.",
+    intro: [
+      "San Francisco to Hong Kong is a long transpacific mission that calls for ultra-long-range aircraft. This guide measures San Francisco International (KSFO) to Hong Kong International (VHHH) and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "For buyers, this city pair is a useful test of whether an aircraft can reliably connect the US West Coast with East Asia nonstop, especially westbound against the prevailing winds.",
+    ],
+    winds: [
+      "Westbound Pacific flights often face headwinds from the prevailing westerlies, which vary with the season. Eastbound flights usually benefit from tailwinds, so the westbound direction is generally the more demanding one.",
+      "Pacific crossings follow oceanic tracks and procedures, and the flown route can differ from the great-circle line. Allow margin for routing, step climbs, and alternates.",
+    ],
+    airports: [
+      {
+        heading: "Departure: San Francisco International (KSFO)",
+        paragraphs: [
+          "San Francisco International handles airline and business-aviation traffic for the Bay Area. San Jose Mineta International (KSJC) and Oakland San Francisco Bay (KOAK) are other Bay Area airports in the Calder range planner.",
+        ],
+      },
+      {
+        heading: "Arrival: Hong Kong International (VHHH)",
+        paragraphs: [
+          "Hong Kong International handles international business-aviation arrivals, which clear customs and immigration. Slot and handling arrangements should be confirmed well in advance.",
+        ],
+      },
+      {
+        heading: "Oceanic operations",
+        paragraphs: [
+          "Long overwater flights require suitable communication and navigation equipment, oceanic procedures, and diversion planning. Confirm the aircraft's equipment and approvals for the planned route.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "Aircraft that cannot cover the sector nonstop with reserves may plan technical stops, for example in Alaska, the Aleutians, or northern Japan, depending on routing, weather, services, and customs.",
+    ownership:
+      "For regular transpacific travel, compare ultra-long-range aircraft on range margin and cabin comfort, and use the ownership breakeven tool to compare charter, fractional, and whole ownership.",
+    relatedRoutes: [
+      "los-angeles-to-tokyo-private-jet",
+      "los-angeles-to-honolulu-private-jet",
+      "dubai-to-singapore-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is San Francisco to Hong Kong by private jet?",
+        answer:
+          "The great-circle distance from San Francisco International (KSFO) to Hong Kong International (VHHH) is about {distance} nm ({km} km). Flown distance depends on oceanic routing and weather.",
+      },
+      {
+        question: "Which private jets can fly San Francisco to Hong Kong nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector, mainly ultra-long-range models. Westbound headwinds and payload can reduce usable range, so check each model's margin.",
+      },
+      {
+        question: "Which Bay Area airports can business aircraft use?",
+        answer:
+          "San Francisco International, San Jose Mineta International (KSJC), and Oakland San Francisco Bay (KOAK) all serve the Bay Area and are included in the Calder range planner.",
+      },
+      {
+        question: "Can Calder Aviation help with an ultra-long-range aircraft search?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "london-to-new-york-private-jet",
+    originCity: "London",
+    destinationCity: "New York",
+    originCode: "FAB",
+    destinationCode: "TEB",
+    group: "Transatlantic and Europe",
+    titleTag: "London to New York by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "London to New York private jet mission guide: great-circle distance from Farnborough (EGLF) to Teterboro (KTEB), nonstop-capable aircraft, westbound headwinds, and airport notes.",
+    summary: "Westbound transatlantic sector from Farnborough to Teterboro.",
+    intro: [
+      "London to New York is the westbound half of the core transatlantic city pair. This guide measures Farnborough (EGLF) to Teterboro (KTEB) and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "The great-circle distance is the same as New York to London, but the westbound flight often faces headwinds. Buyers should size an aircraft for this harder direction rather than the easier eastbound leg.",
+    ],
+    winds: [
+      "Westbound North Atlantic flights often face headwinds from the prevailing westerlies, which are typically stronger in winter. A sector that is comfortable eastbound can become tight westbound.",
+      "North Atlantic traffic follows organized track structures that change with the wind patterns, so the flown route is rarely the exact great-circle line.",
+    ],
+    airports: [
+      {
+        heading: "Departure: Farnborough (EGLF)",
+        paragraphs: [
+          "Farnborough is a business-aviation airport southwest of London. London Luton (EGGW) is another London area option in the Calder range planner.",
+        ],
+      },
+      {
+        heading: "Arrival: Teterboro (KTEB)",
+        paragraphs: [
+          "Teterboro is a dedicated general and business aviation airport in northern New Jersey, close to Manhattan. International arrivals clear US customs, and customs availability and hours should be confirmed in advance. Westchester County (KHPN) and Republic (KFRG) are other New York area airports in the Calder range planner.",
+        ],
+      },
+      {
+        heading: "Oceanic operations",
+        paragraphs: [
+          "North Atlantic crossings involve oceanic procedures, specific communication and navigation equipment requirements, and diversion planning.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "If usable range after headwinds and reserves falls short, planning stops for westbound North Atlantic crossings commonly include airports in Iceland, Greenland, or eastern Canada, chosen for weather, services, and customs.",
+    ownership:
+      "Buyers who fly London to New York regularly should test the westbound sector with typical passenger loads in the range planner and compare ownership models with the ownership breakeven tool.",
+    relatedRoutes: [
+      "new-york-to-london-private-jet",
+      "zurich-to-new-york-private-jet",
+      "toronto-to-london-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is London to New York by private jet?",
+        answer:
+          "The great-circle distance from Farnborough (EGLF) to Teterboro (KTEB) is about {distance} nm ({km} km). The flown distance is usually longer because of oceanic tracks, routing, and weather.",
+      },
+      {
+        question: "Which private jets can fly London to New York nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector. Because published range assumes stated conditions, westbound headwinds can mean an aircraft needs more margin than the table alone suggests.",
+      },
+      {
+        question: "Why is the westbound flight harder than the eastbound flight?",
+        answer:
+          "Westbound North Atlantic flights often face headwinds from the prevailing westerlies, so they can take longer and use more fuel than the eastbound sector over the same distance.",
+      },
+      {
+        question: "Can Calder Aviation help me choose an aircraft for transatlantic trips?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "dallas-to-london-private-jet",
+    originCity: "Dallas",
+    destinationCity: "London",
+    originCode: "DAL",
+    destinationCode: "FAB",
+    group: "Transatlantic and Europe",
+    titleTag: "Dallas to London by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "Dallas to London private jet mission guide: great-circle distance from Dallas Love Field (KDAL) to Farnborough (EGLF), nonstop-capable aircraft, winds, and airport notes.",
+    summary: "Long transatlantic sector from Dallas Love Field to Farnborough.",
+    intro: [
+      "Dallas to London is a long transatlantic sector from the south-central United States. This guide measures Dallas Love Field (KDAL) to Farnborough (EGLF) and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "Because Dallas is well inland, this sector is longer than New York to London, and it is a useful test for large-cabin and ultra-long-range aircraft.",
+    ],
+    winds: [
+      "Eastbound flights usually benefit from the prevailing westerly winds aloft, while the westbound return often faces headwinds. Seasonal changes in the jet stream can shift the balance.",
+      "The route crosses the North Atlantic track system, so the flown route can differ from the great-circle line.",
+    ],
+    airports: [
+      {
+        heading: "Departure: Dallas Love Field (KDAL)",
+        paragraphs: [
+          "Dallas Love Field is a major business-aviation airport in Dallas. Addison (KADS) is another Dallas option in the Calder range planner.",
+        ],
+      },
+      {
+        heading: "Arrival: Farnborough (EGLF)",
+        paragraphs: [
+          "Farnborough is a business-aviation airport southwest of London. London Luton (EGGW) is another London area option in the Calder range planner. International arrivals require customs and immigration clearance.",
+        ],
+      },
+      {
+        heading: "Oceanic operations",
+        paragraphs: [
+          "North Atlantic crossings involve oceanic procedures, communication and navigation equipment requirements, and diversion planning.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "If usable range after winds and reserves falls short, planning stops commonly include airports on the US East Coast or in eastern Canada, Greenland, or Iceland.",
+    ownership:
+      "Buyers based in Texas who travel to Europe regularly should test both directions and compare large-cabin and ultra-long-range aircraft, using the ownership breakeven tool to compare charter, fractional, and whole ownership.",
+    relatedRoutes: [
+      "new-york-to-london-private-jet",
+      "london-to-new-york-private-jet",
+      "toronto-to-london-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is Dallas to London by private jet?",
+        answer:
+          "The great-circle distance from Dallas Love Field (KDAL) to Farnborough (EGLF) is about {distance} nm ({km} km). Flown distance depends on oceanic tracks, routing, and weather.",
+      },
+      {
+        question: "Which private jets can fly Dallas to London nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector. Check each model's margin, and test the westbound return separately because of headwinds.",
+      },
+      {
+        question: "Is Dallas to London longer than New York to London?",
+        answer:
+          "Yes. Dallas Love Field to Farnborough is a longer great-circle sector than Teterboro to Farnborough, so aircraft with a thin margin from New York deserve a separate check from Dallas.",
+      },
+      {
+        question: "Can Calder Aviation help with a transatlantic aircraft search?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "chicago-to-los-angeles-private-jet",
+    originCity: "Chicago",
+    destinationCity: "Los Angeles",
+    originCode: "PWK",
+    destinationCode: "VNY",
+    group: "Domestic transcontinental and regional",
+    titleTag: "Chicago to Los Angeles by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "Chicago to Los Angeles private jet mission guide: great-circle distance from Chicago Executive (KPWK) to Van Nuys (KVNY), nonstop-capable aircraft, headwinds, and airport notes.",
+    summary: "Westbound domestic sector from Chicago Executive to Van Nuys.",
+    intro: [
+      "Chicago to Los Angeles is a long domestic sector across the western United States. This guide measures Chicago Executive (KPWK) to Van Nuys (KVNY) and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "The sector is within reach of many midsize and larger jets, and some light jets and turboprops on published range, so buyers often compare classes on cabin comfort and range margin.",
+    ],
+    winds: [
+      "The flight runs westbound, so headwinds from the prevailing westerlies are common, particularly in winter. Aircraft with a thin range margin should plan for this.",
+      "Weather systems and air traffic routing can add distance beyond the great-circle figure.",
+    ],
+    airports: [
+      {
+        heading: "Departure: Chicago Executive (KPWK)",
+        paragraphs: [
+          "Chicago Executive is a general and business aviation airport north of Chicago. Chicago Midway (KMDW) is another Chicago option in the Calder range planner.",
+        ],
+      },
+      {
+        heading: "Arrival: Van Nuys (KVNY)",
+        paragraphs: [
+          "Van Nuys is a busy general and business aviation airport in Los Angeles. John Wayne (KSNA) in Orange County is another Southern California option in the Calder range planner.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "Aircraft with shorter published range, such as some piston aircraft and very light jets, may need a fuel stop at an airport in the central or western United States, depending on payload, winds, and reserves.",
+    ownership:
+      "For frequent domestic trips, compare charter, jet cards, fractional programs, and whole ownership with the ownership breakeven tool.",
+    relatedRoutes: [
+      "los-angeles-to-new-york-private-jet",
+      "new-york-to-los-angeles-private-jet",
+      "chicago-to-aspen-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is Chicago to Los Angeles by private jet?",
+        answer:
+          "The great-circle distance from Chicago Executive (KPWK) to Van Nuys (KVNY) is about {distance} nm ({km} km). Flown distance depends on routing and weather.",
+      },
+      {
+        question: "Which aircraft can fly Chicago to Los Angeles nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector. Check the range basis for piston aircraft, which may differ from NBAA IFR ranges.",
+      },
+      {
+        question: "Can a light jet fly Chicago to Los Angeles nonstop?",
+        answer:
+          "Some light jets have a published range that covers this sector. Whether a nonstop is practical depends on the margin, westbound headwinds, payload, and reserves.",
+      },
+      {
+        question: "Can Calder Aviation help me buy an aircraft for domestic travel?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "toronto-to-london-private-jet",
+    originCity: "Toronto",
+    destinationCity: "London",
+    originCode: "YYZ",
+    destinationCode: "FAB",
+    group: "Transatlantic and Europe",
+    titleTag: "Toronto to London by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "Toronto to London private jet mission guide: great-circle distance from Toronto Pearson (CYYZ) to Farnborough (EGLF), nonstop-capable aircraft, winds, and airport notes.",
+    summary: "Transatlantic sector from Toronto Pearson to Farnborough.",
+    intro: [
+      "Toronto to London is a core transatlantic city pair linking Canada with the United Kingdom. This guide measures Toronto Pearson (CYYZ) to Farnborough (EGLF) and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "Toronto sits farther north than New York, and the sector length is similar to New York to London, so many of the same large-cabin and ultra-long-range aircraft are candidates.",
+    ],
+    winds: [
+      "Eastbound flights usually benefit from prevailing westerly winds, while westbound flights often face headwinds. Allow margin for the westbound return.",
+      "North Atlantic track routing means the flown route can differ from the great-circle line.",
+    ],
+    airports: [
+      {
+        heading: "Departure: Toronto Pearson (CYYZ)",
+        paragraphs: [
+          "Toronto Pearson is the main international airport serving Toronto and handles business aviation alongside airline traffic. International departures complete Canadian customs and immigration formalities before leaving.",
+        ],
+      },
+      {
+        heading: "Arrival: Farnborough (EGLF)",
+        paragraphs: [
+          "Farnborough is a business-aviation airport southwest of London. London Luton (EGGW) is another London area option in the Calder range planner. International arrivals require customs and immigration clearance.",
+        ],
+      },
+      {
+        heading: "Oceanic operations",
+        paragraphs: [
+          "North Atlantic crossings involve oceanic procedures, equipment requirements, and diversion planning.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "If usable range after winds and reserves falls short, planning stops commonly include airports in eastern Canada, Greenland, or Iceland.",
+    ownership:
+      "Buyers who fly between Canada and Europe regularly can compare charter, fractional, and whole ownership with the ownership breakeven tool.",
+    relatedRoutes: [
+      "new-york-to-london-private-jet",
+      "london-to-new-york-private-jet",
+      "dallas-to-london-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is Toronto to London by private jet?",
+        answer:
+          "The great-circle distance from Toronto Pearson (CYYZ) to Farnborough (EGLF) is about {distance} nm ({km} km). Flown distance depends on oceanic tracks, routing, and weather.",
+      },
+      {
+        question: "Which private jets can fly Toronto to London nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector. Check each model's margin for winds, payload, and reserves.",
+      },
+      {
+        question: "Does the westbound return need more range?",
+        answer:
+          "Often yes. Westbound North Atlantic flights often face headwinds, so plan the return with more margin than the eastbound sector.",
+      },
+      {
+        question: "Can Calder Aviation help with an international aircraft purchase?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "zurich-to-new-york-private-jet",
+    originCity: "Zurich",
+    destinationCity: "New York",
+    originCode: "ZRH",
+    destinationCode: "TEB",
+    group: "Transatlantic and Europe",
+    titleTag: "Zurich to New York by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "Zurich to New York private jet mission guide: great-circle distance from Zurich (LSZH) to Teterboro (KTEB), nonstop-capable aircraft, westbound headwinds, and airport notes.",
+    summary: "Westbound transatlantic sector from Zurich to Teterboro.",
+    intro: [
+      "Zurich to New York is a westbound transatlantic sector from central Europe. This guide measures Zurich Airport (LSZH) to Teterboro (KTEB) and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "Zurich is farther east than London, so the sector is longer than London to New York, and the westbound direction often adds headwinds. It is a good stress test for large-cabin and ultra-long-range aircraft.",
+    ],
+    winds: [
+      "Westbound North Atlantic flights often face headwinds from the prevailing westerlies, which are typically stronger in winter. The longer sector from central Europe leaves less margin for those headwinds.",
+      "European airway routing and North Atlantic tracks mean the flown route can differ from the great-circle line.",
+    ],
+    airports: [
+      {
+        heading: "Departure: Zurich (LSZH)",
+        paragraphs: [
+          "Zurich Airport handles business aviation alongside airline traffic. Switzerland is in the Schengen Area, so departure formalities apply before leaving for the United States.",
+        ],
+      },
+      {
+        heading: "Arrival: Teterboro (KTEB)",
+        paragraphs: [
+          "Teterboro is the main business-aviation airport for New York. International arrivals clear US customs, and customs availability should be confirmed in advance. Westchester County (KHPN) and Republic (KFRG) are alternatives in the Calder range planner.",
+        ],
+      },
+      {
+        heading: "Oceanic operations",
+        paragraphs: [
+          "North Atlantic crossings require oceanic procedures, suitable equipment, and diversion planning.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "If usable range after headwinds and reserves is not enough, planning stops commonly include airports in western Europe, Iceland, Greenland, or eastern Canada.",
+    ownership:
+      "Buyers who combine Switzerland with US travel can compare large-cabin and ultra-long-range aircraft and use the ownership breakeven tool to compare charter, fractional, and whole ownership.",
+    relatedRoutes: [
+      "new-york-to-geneva-private-jet",
+      "london-to-new-york-private-jet",
+      "new-york-to-london-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is Zurich to New York by private jet?",
+        answer:
+          "The great-circle distance from Zurich (LSZH) to Teterboro (KTEB) is about {distance} nm ({km} km). Flown distance is usually longer because of routing, tracks, and weather.",
+      },
+      {
+        question: "Which private jets can fly Zurich to New York nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector. Check each model's margin and consider westbound headwinds before treating a nonstop as reliable.",
+      },
+      {
+        question: "Is Zurich to New York longer than London to New York?",
+        answer:
+          "Yes. Zurich to Teterboro is a longer great-circle sector than Farnborough to Teterboro, so check each aircraft separately for Zurich.",
+      },
+      {
+        question: "Can Calder Aviation help with a transatlantic aircraft search?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "geneva-to-dubai-private-jet",
+    originCity: "Geneva",
+    destinationCity: "Dubai",
+    originCode: "GVA",
+    destinationCode: "DXB",
+    group: "Ultra-long-range and long-haul international",
+    titleTag: "Geneva to Dubai by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "Geneva to Dubai private jet mission guide: great-circle distance from Geneva (LSGG) to Dubai International (OMDB), nonstop-capable aircraft, and airport notes.",
+    summary: "Long-haul international sector from Geneva to Dubai.",
+    intro: [
+      "Geneva to Dubai links Switzerland with the Gulf and is a common international business-aviation sector. This guide measures Geneva Airport (LSGG) to Dubai International (OMDB) and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "The sector is within reach of many large-cabin, ultra-long-range, and some super-midsize aircraft, so buyers often compare classes on cabin comfort and range margin.",
+    ],
+    winds: [
+      "Winds aloft over Europe and the Middle East vary by season and route. Allow margin for headwinds, airway routing, and any airspace restrictions along the way.",
+      "Hot conditions in Dubai can affect departure performance for the return flight, which matters for payload and fuel planning.",
+    ],
+    airports: [
+      {
+        heading: "Departure: Geneva (LSGG)",
+        paragraphs: [
+          "Geneva Airport handles business aviation alongside airline traffic, with dedicated business-aviation handling. During major events and peak ski-season periods, parking and slot availability can be limited.",
+        ],
+      },
+      {
+        heading: "Arrival: Dubai International (OMDB)",
+        paragraphs: [
+          "Dubai International handles business aviation alongside heavy airline traffic. International arrivals clear customs and immigration, and handling and slot arrangements should be confirmed in advance. Abu Dhabi International (OMAA) is another UAE option in the Calder range planner.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "Aircraft with shorter range may plan a fuel stop in southeastern Europe or the eastern Mediterranean, chosen for weather, services, and handling.",
+    ownership:
+      "Travelers flying between Europe and the Gulf regularly can compare charter, fractional, and whole ownership with the ownership breakeven tool.",
+    relatedRoutes: [
+      "london-to-dubai-private-jet",
+      "dubai-to-singapore-private-jet",
+      "new-york-to-geneva-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is Geneva to Dubai by private jet?",
+        answer:
+          "The great-circle distance from Geneva (LSGG) to Dubai International (OMDB) is about {distance} nm ({km} km). Flown distance depends on airway routing and airspace.",
+      },
+      {
+        question: "Which private jets can fly Geneva to Dubai nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector. Check each model's margin for winds, payload, and reserves.",
+      },
+      {
+        question: "Can a super-midsize jet fly Geneva to Dubai nonstop?",
+        answer:
+          "Some super-midsize jets have a published range that covers this sector. Whether a nonstop is practical depends on the margin, winds, payload, and reserves, so review the model cards on this page.",
+      },
+      {
+        question: "Can Calder Aviation help with an international aircraft purchase?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "miami-to-sao-paulo-private-jet",
+    originCity: "Miami",
+    destinationCity: "São Paulo",
+    originCode: "OPF",
+    destinationCode: "GRU",
+    group: "Ultra-long-range and long-haul international",
+    titleTag: "Miami to São Paulo by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "Miami to São Paulo private jet mission guide: great-circle distance from Miami-Opa Locka Executive (KOPF) to São Paulo/Guarulhos (SBGR), nonstop-capable aircraft, and airport notes.",
+    summary: "Long international sector from Miami to São Paulo.",
+    intro: [
+      "Miami to São Paulo is a major business-aviation link between the United States and Brazil. This guide measures Miami-Opa Locka Executive (KOPF) to São Paulo/Guarulhos (SBGR) and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "The route crosses the Caribbean and South America, so buyers should consider range margin, international permits, and handling arrangements as well as the distance itself.",
+    ],
+    winds: [
+      "Winds over the Caribbean and South America vary by season and route. Allow margin for headwinds and for routing around weather, including tropical systems in season.",
+      "The flown route depends on airways and overflight permissions, so it can differ from the great-circle line.",
+    ],
+    airports: [
+      {
+        heading: "Departure: Miami-Opa Locka Executive (KOPF)",
+        paragraphs: [
+          "Miami-Opa Locka Executive is a business and general aviation airport in Miami. International departures complete US customs formalities, and Fort Lauderdale Executive (KFXE) and Palm Beach International (KPBI) are other South Florida airports in the Calder range planner.",
+        ],
+      },
+      {
+        heading: "Arrival: São Paulo/Guarulhos (SBGR)",
+        paragraphs: [
+          "São Paulo/Guarulhos is the main international airport serving São Paulo. International arrivals clear Brazilian customs and immigration, and handling, permits, and any slot arrangements should be confirmed in advance.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "Aircraft with shorter range may plan a fuel stop in the Caribbean or northern South America, chosen for weather, services, permits, and customs.",
+    ownership:
+      "Travelers flying between Florida and Brazil regularly can compare large-cabin and ultra-long-range aircraft and use the ownership breakeven tool to compare charter, fractional, and whole ownership.",
+    relatedRoutes: [
+      "miami-to-new-york-private-jet",
+      "dubai-to-singapore-private-jet",
+      "geneva-to-dubai-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is Miami to São Paulo by private jet?",
+        answer:
+          "The great-circle distance from Miami-Opa Locka Executive (KOPF) to São Paulo/Guarulhos (SBGR) is about {distance} nm ({km} km). Flown distance depends on airway routing, permits, and weather.",
+      },
+      {
+        question: "Which private jets can fly Miami to São Paulo nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector. Check each model's margin for winds, payload, and reserves.",
+      },
+      {
+        question: "Are permits needed for a private flight to Brazil?",
+        answer:
+          "International private flights can require overflight and landing permits depending on the countries involved. Operators and handlers confirm current requirements before departure.",
+      },
+      {
+        question: "Can Calder Aviation help with an international aircraft purchase?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "dubai-to-singapore-private-jet",
+    originCity: "Dubai",
+    destinationCity: "Singapore",
+    originCode: "DXB",
+    destinationCode: "SIN",
+    group: "Ultra-long-range and long-haul international",
+    titleTag: "Dubai to Singapore by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "Dubai to Singapore private jet mission guide: great-circle distance from Dubai International (OMDB) to Singapore Changi (WSSS), nonstop-capable aircraft, and airport notes.",
+    summary: "Long-haul international sector from Dubai to Singapore.",
+    intro: [
+      "Dubai to Singapore is a long-haul international sector linking the Gulf with Southeast Asia. This guide measures Dubai International (OMDB) to Singapore Changi (WSSS) and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "The sector is within reach of many large-cabin and ultra-long-range aircraft, so buyers often compare range margin and cabin comfort for long flights.",
+    ],
+    winds: [
+      "Winds over the Arabian Sea and the Indian Ocean vary with the seasonal monsoon patterns. Allow margin for headwinds and weather deviations.",
+      "Hot conditions at departure can affect takeoff performance, payload, and fuel planning.",
+    ],
+    airports: [
+      {
+        heading: "Departure: Dubai International (OMDB)",
+        paragraphs: [
+          "Dubai International handles business aviation alongside heavy airline traffic. Handling and slot arrangements should be confirmed in advance. Abu Dhabi International (OMAA) is another UAE option in the Calder range planner.",
+        ],
+      },
+      {
+        heading: "Arrival: Singapore Changi (WSSS)",
+        paragraphs: [
+          "Singapore Changi handles international business-aviation arrivals, which clear customs and immigration. Seletar (WSSL) is a Singapore airport focused on general and business aviation and is included in the Calder range planner.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "Aircraft with shorter range may plan a fuel stop in South Asia or Southeast Asia, chosen for weather, services, permits, and handling.",
+    ownership:
+      "Travelers flying between the Gulf and Asia regularly can compare large-cabin and ultra-long-range aircraft and use the ownership breakeven tool to compare charter, fractional, and whole ownership.",
+    relatedRoutes: [
+      "london-to-dubai-private-jet",
+      "geneva-to-dubai-private-jet",
+      "miami-to-sao-paulo-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is Dubai to Singapore by private jet?",
+        answer:
+          "The great-circle distance from Dubai International (OMDB) to Singapore Changi (WSSS) is about {distance} nm ({km} km). Flown distance depends on airway routing and weather.",
+      },
+      {
+        question: "Which private jets can fly Dubai to Singapore nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector. Check each model's margin for winds, payload, and reserves.",
+      },
+      {
+        question: "Can business aircraft use Seletar instead of Changi?",
+        answer:
+          "Seletar (WSSL) is a Singapore airport focused on general and business aviation. Availability and procedures should be confirmed with the handler.",
       },
       {
         question: "Can Calder Aviation help with an international aircraft purchase?",

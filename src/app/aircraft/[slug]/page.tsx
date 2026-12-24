@@ -40,7 +40,8 @@ export default async function AircraftModelPage({ params }: { params: Promise<{ 
   if (!model) notFound();
 
   const classHub = classForCategory(model.category);
-  const withCosts = hasCostData(model);
+  // In-development models are not yet in service, so planning cost figures are not shown.
+  const withCosts = hasCostData(model) && !model.inDevelopment;
   const doc = hourlyDoc(model);
   const annual = typicalAnnualBudget(model);
 

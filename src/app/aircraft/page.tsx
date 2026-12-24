@@ -72,7 +72,7 @@ export default function AircraftDirectoryPage() {
                       {formatNumber(model.rangeNm)} nm
                       {planningSpeedKtas(model) !== null ? ` · ${formatNumber(planningSpeedKtas(model)!)} kt` : ""}
                       {model.seatingLabel ? ` · ${model.seatingLabel}` : ` · ${model.passengersTypical} seats`}
-                      {hourlyDoc(model) !== null ? ` · DOC ${formatUsd(hourlyDoc(model)!)}/hr` : ""}
+                      {!model.inDevelopment && hourlyDoc(model) !== null ? ` · DOC ${formatUsd(hourlyDoc(model)!)}/hr` : ""}
                     </p>
                     {model.inDevelopment ? (
                       <p className="mt-2 text-sm text-slate">Not yet in service</p>

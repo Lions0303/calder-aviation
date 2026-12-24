@@ -188,7 +188,7 @@ export default async function AircraftClassPage({ params }: { params: Promise<{ 
                     {planningSpeedKtas(model) !== null ? ` · ${formatNumber(planningSpeedKtas(model)!)} kt` : ""}
                     {model.seatingLabel ? ` · ${model.seatingLabel}` : ` · ${model.passengersTypical} typical seats`}
                     {model.cabinHeightFt !== null ? ` · cabin ${formatFeet(model.cabinHeightFt)} high` : ""}
-                    {hourlyDoc(model) !== null ? ` · hourly DOC ${formatUsd(hourlyDoc(model)!)}` : ""}
+                    {!model.inDevelopment && hourlyDoc(model) !== null ? ` · hourly DOC ${formatUsd(hourlyDoc(model)!)}` : ""}
                   </p>
                 </Link>
               ))}

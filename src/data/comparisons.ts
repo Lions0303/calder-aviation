@@ -341,6 +341,330 @@ export const comparisons: ComparisonPage[] = [
       },
     ],
   },
+  {
+    slug: "gulfstream-g600-vs-dassault-falcon-6x",
+    aSlug: "gulfstream-g600",
+    bSlug: "dassault-falcon-6x",
+    titleTag: "Gulfstream G600 vs Dassault Falcon 6X: Buyer's Comparison",
+    metaDescription:
+      "Gulfstream G600 vs Dassault Falcon 6X: side-by-side published range, speed, cabin, and seating, with mission fit and pre-buy considerations for large-cabin buyers.",
+    summary: "A long-range Gulfstream and a large-cabin Dassault compared on published specifications.",
+    intro: [
+      "The Gulfstream G600 and Dassault Falcon 6X are often shortlisted together by buyers who want a modern large-cabin jet for transatlantic and long domestic missions. This comparison places their manufacturer-published specifications from the Calder aircraft directory side by side.",
+      "The G600 is listed in the ultra-long-range class and the Falcon 6X in the large-cabin class, so the comparison is mainly about range margin, cabin cross-section, and manufacturer support.",
+    ],
+    aFits: [
+      "Buyers who need more published range: the G600 is listed at 6,600 nm, compared with 5,500 nm for the Falcon 6X.",
+      "Buyers who value speed: the G600 is listed with a typical cruise of 488 kt and a maximum operating Mach number of 0.925.",
+      "Operators who want the Symmetry Flight Deck and a cabin listed at 45 ft 2 in long with 175 cu ft of baggage.",
+    ],
+    bFits: [
+      "Buyers who prioritize cabin cross-section: the Falcon 6X cabin is listed at 6 ft 6 in high and 8 ft 6 in wide, compared with 6 ft 2 in by 7 ft 7 in for the G600.",
+      "Missions where a published 5,500 nm range covers the longest regular sector with margin.",
+      "Operators who prefer Dassault design features such as the EASy III flight deck and the published galley skylight.",
+    ],
+    preBuy: [
+      "For the G600, confirm PW815GA engine program status, Symmetry software loads, and cabin management and connectivity options.",
+      "For the Falcon 6X, review early-production service bulletin embodiment, PW812D program terms, and cabin completion quality.",
+      "For both, review inspection status, logbook continuity, damage history, and registry or import records, with a pre-buy inspection at a qualified facility.",
+    ],
+    resale: [
+      "Program enrollment, inspection status, and a well-documented cabin completion support resale for both models.",
+      "Keep connectivity and avionics upgrades documented, since buyers compare equipment closely in this segment.",
+    ],
+    faqs: [
+      {
+        question: "Which has more range, the G600 or the Falcon 6X?",
+        answer:
+          "In the Calder directory, the G600 is listed with a published range of 6,600 nm and the Falcon 6X with 5,500 nm. Actual nonstop reach depends on payload, winds, routing, and reserves.",
+      },
+      {
+        question: "Which has the larger cabin?",
+        answer:
+          "The Falcon 6X cabin is listed at 6 ft 6 in high and 8 ft 6 in wide, with a length of 40 ft 4 in. The G600 cabin is listed at 6 ft 2 in high, 7 ft 7 in wide, and 45 ft 2 in long.",
+      },
+      {
+        question: "Which is faster, the G600 or the Falcon 6X?",
+        answer:
+          "The G600 is listed with a typical cruise of 488 kt and a high-speed cruise of 516 kt. The Falcon 6X is listed with a typical cruise of 459 kt and a high-speed cruise of 488 kt.",
+      },
+      {
+        question: "Can Calder Aviation help me compare these aircraft?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "gulfstream-g500-vs-bombardier-challenger-650",
+    aSlug: "gulfstream-g500",
+    bSlug: "bombardier-challenger-650",
+    titleTag: "Gulfstream G500 vs Bombardier Challenger 650: Buyer's Comparison",
+    metaDescription:
+      "Gulfstream G500 vs Bombardier Challenger 650: side-by-side published range, speed, cabin, and seating, with mission fit and pre-buy considerations for large-cabin buyers.",
+    summary: "Two large-cabin jets compared on published range, cabin, and buyer considerations.",
+    intro: [
+      "The Gulfstream G500 and Bombardier Challenger 650 are both large-cabin jets, but they serve different missions. This comparison sets out their manufacturer-published specifications from the Calder aircraft directory.",
+      "The main differences are published range, speed, cabin length, and cabin width, so the right choice depends on the buyer's longest regular sectors and how the cabin will be used.",
+    ],
+    aFits: [
+      "Buyers who need longer nonstop sectors: the G500 is listed at 5,300 nm, compared with 4,000 nm for the Challenger 650.",
+      "Buyers who value speed: the G500 is listed with a typical cruise of 488 kt and a maximum operating Mach number of 0.925.",
+      "Operators who want a longer cabin, listed at 41 ft 6 in with three living areas, and the Symmetry Flight Deck.",
+    ],
+    bFits: [
+      "Buyers who prioritize cabin width: the Challenger 650 cabin is listed at 7 ft 11 in wide, compared with 7 ft 7 in for the G500.",
+      "Regional, domestic, and shorter international missions where a published 4,000 nm range is enough.",
+      "Corporate shuttle operators who value a flat floor and typical layouts seating 10 to 12.",
+    ],
+    preBuy: [
+      "For the G500, confirm PW814GA program enrollment, software currency, and mission range against the owner's longest sector with reserves and typical winds.",
+      "For the Challenger 650, review CF34 program enrollment and hot-section history, Pro Line 21 upgrade status, and corrosion and records on older Challenger airframes.",
+      "For both, review inspection status, logbook continuity, and damage history, and close through escrow after a pre-buy inspection.",
+    ],
+    resale: [
+      "Engine program status and complete records support resale for both models.",
+      "Document avionics, connectivity, and interior upgrades clearly.",
+    ],
+    faqs: [
+      {
+        question: "Which has more range, the G500 or the Challenger 650?",
+        answer:
+          "In the Calder directory, the G500 is listed with a published range of 5,300 nm and the Challenger 650 with 4,000 nm.",
+      },
+      {
+        question: "Which has the wider cabin?",
+        answer:
+          "The Challenger 650 cabin is listed at 7 ft 11 in wide and the G500 cabin at 7 ft 7 in wide. The G500 cabin is listed as longer, at 41 ft 6 in compared with 25 ft 7 in.",
+      },
+      {
+        question: "Which is faster?",
+        answer:
+          "The G500 is listed with a typical cruise of 488 kt and the Challenger 650 with 447 kt.",
+      },
+      {
+        question: "Can Calder Aviation help me compare these aircraft?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "dassault-falcon-8x-vs-bombardier-global-6500",
+    aSlug: "dassault-falcon-8x",
+    bSlug: "bombardier-global-6500",
+    titleTag: "Dassault Falcon 8X vs Bombardier Global 6500: Buyer's Comparison",
+    metaDescription:
+      "Dassault Falcon 8X vs Bombardier Global 6500: side-by-side published range, speed, cabin, and seating, with mission fit and pre-buy considerations for ultra-long-range buyers.",
+    summary: "A three-engine Falcon and a twin-engine Global compared on published specifications.",
+    intro: [
+      "The Dassault Falcon 8X and Bombardier Global 6500 are ultra-long-range jets with similar published range. This comparison places their manufacturer-published specifications from the Calder aircraft directory side by side.",
+      "The Falcon 8X is a tri-jet, while the Global 6500 has two engines, so maintenance planning, cabin preferences, and mission profile all play a part in the decision.",
+    ],
+    aFits: [
+      "Buyers who value the Falcon 8X's three-engine layout and the short-field performance that Dassault owners often cite.",
+      "Operators who want a cabin listed at 42 ft 8 in long with up to three lounges plus a crew rest.",
+      "Buyers who prefer the EASy III flight deck and Dassault support.",
+    ],
+    bFits: [
+      "Buyers who want slightly more published range: the Global 6500 is listed at 6,600 nm, compared with 6,450 nm for the Falcon 8X.",
+      "Buyers who value cruise speed: the Global 6500 is listed with a typical cruise of 488 kt, compared with 459 kt for the Falcon 8X.",
+      "Operators who prefer a twin-engine layout, the Vision flight deck, and a baggage compartment listed at 195 cu ft.",
+    ],
+    preBuy: [
+      "For the Falcon 8X, model three-engine maintenance planning explicitly, and inventory EASy III software, options, and connectivity. Verify actual completion weight if short-field performance matters.",
+      "For the Global 6500, distinguish it from earlier Global 6000 airframes, and confirm Pearl 15 program status and Vision flight deck software in writing.",
+      "For both, review inspection status, program transfer terms, logbook continuity, and damage history.",
+    ],
+    resale: [
+      "Program enrollment, inspection status, and complete records support resale for both models.",
+      "Document paint, interior, and connectivity refreshes, which are common on mid-life aircraft.",
+    ],
+    faqs: [
+      {
+        question: "Which has more range, the Falcon 8X or the Global 6500?",
+        answer:
+          "In the Calder directory, the Global 6500 is listed with a published range of 6,600 nm and the Falcon 8X with 6,450 nm. Actual nonstop reach depends on payload, winds, routing, and reserves.",
+      },
+      {
+        question: "How many engines does each aircraft have?",
+        answer:
+          "The Falcon 8X is listed with three Pratt & Whitney Canada PW307D engines. The Global 6500 is listed with two Rolls-Royce Pearl 15 engines.",
+      },
+      {
+        question: "How do the cabins compare?",
+        answer:
+          "The Falcon 8X cabin is listed at 6 ft 2 in high, 7 ft 8 in wide, and 42 ft 8 in long. The Global 6500 cabin is listed at 6 ft 2 in high, 7 ft 11 in wide, and 43 ft 3 in long.",
+      },
+      {
+        question: "Can Calder Aviation help me compare these aircraft?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "hondajet-elite-ii-vs-cessna-citation-m2-gen2",
+    aSlug: "hondajet-elite-ii",
+    bSlug: "cessna-citation-m2-gen2",
+    titleTag: "HondaJet Elite II vs Cessna Citation M2 Gen2: Buyer's Comparison",
+    metaDescription:
+      "HondaJet Elite II vs Cessna Citation M2 Gen2: side-by-side published range, speed, cabin, and seating, with mission fit and pre-buy considerations for light and very light jet buyers.",
+    summary: "Two compact jets compared on published specifications.",
+    intro: [
+      "The HondaJet Elite II and Cessna Citation M2 Gen2 are compact jets with similar published range, and both use the Garmin G3000 flight deck. This comparison sets out their manufacturer-published specifications from the Calder aircraft directory.",
+      "The HondaJet Elite II is listed in the light jet class and the Citation M2 Gen2 in the very light jet class. Published range bases differ, so compare range figures with care.",
+    ],
+    aFits: [
+      "Buyers who value speed: the HondaJet Elite II is listed with a typical cruise of 400 kt and a maximum cruise of 422 kt.",
+      "Buyers who want the over-the-wing engine mount, which Honda designed to reduce cabin noise, and a cabin listed at 17 ft 10 in long.",
+      "Operators who value an enclosed lavatory with a belted seat.",
+    ],
+    bFits: [
+      "Buyers considering a first jet: the M2 Gen2 is Textron Aviation's entry-level Citation and is certified for single-pilot operation.",
+      "Buyers who may carry more passengers: the M2 Gen2 is listed with up to seven passengers, in a club configuration with a side-facing seat.",
+      "Operators who like the Garmin G3000 touchscreen flight deck and the Gen2 restyled interior.",
+    ],
+    preBuy: [
+      "For the HondaJet Elite II, confirm HF120 program status and Honda Aircraft service history, and distinguish Elite II aircraft from earlier Elite and classic HondaJet models.",
+      "For the Citation M2 Gen2, distinguish it from the original M2 and the later M2 Gen3, and confirm Williams engine program enrollment.",
+      "For both, review single-pilot insurance conditions and training requirements, records of charter or training use, and damage history.",
+    ],
+    resale: [
+      "Engine program status, avionics currency, and complete records support resale for both models.",
+      "Document interior and equipment upgrades clearly.",
+    ],
+    faqs: [
+      {
+        question: "Which has more range, the HondaJet Elite II or the Citation M2 Gen2?",
+        answer:
+          "The HondaJet Elite II is listed with a published range of 1,547 nm. The Citation M2 Gen2 is listed with a maximum range of 1,550 nm, a ferry figure with NBAA IFR reserves. Because the bases can differ, compare them with care.",
+      },
+      {
+        question: "Which is faster?",
+        answer:
+          "The HondaJet Elite II is listed with a maximum cruise of 422 kt. The Citation M2 Gen2 is listed with a maximum cruise speed of 404 ktas.",
+      },
+      {
+        question: "Which seats more passengers?",
+        answer:
+          "The Citation M2 Gen2 is listed with up to seven passengers. The HondaJet Elite II is listed with five typical and six maximum passengers.",
+      },
+      {
+        question: "Can Calder Aviation help me buy a light or very light jet?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "beechcraft-baron-g58-vs-diamond-da62",
+    aSlug: "beechcraft-baron-g58",
+    bSlug: "diamond-da62",
+    titleTag: "Beechcraft Baron G58 vs Diamond DA62: Buyer's Comparison",
+    metaDescription:
+      "Beechcraft Baron G58 vs Diamond DA62: side-by-side published range, cruise speed, engines, and seating, with mission fit and pre-buy considerations for twin-piston buyers.",
+    summary: "Two twin-engine piston aircraft compared on published specifications.",
+    intro: [
+      "The Beechcraft Baron G58 and Diamond DA62 are twin-engine piston aircraft that owner-pilots often compare. This comparison places their manufacturer-published specifications from the Calder aircraft directory side by side.",
+      "The two aircraft use different engines and different published range bases, so compare range and speed figures with care and test your own trips in the range planner.",
+    ],
+    aFits: [
+      "Buyers who value speed: the Baron G58 is listed with a maximum cruise speed of 202 KTAS.",
+      "Buyers who want six seats standard, with club seating in the third and fourth positions, and a nose baggage compartment.",
+      "Pilots who prefer the Continental IO-550-C engines and the Garmin G1000 NXi flight deck.",
+    ],
+    bFits: [
+      "Buyers who want engines that run on jet fuel: the DA62 is listed with two Austro Engine AE 330 turbocharged jet-fuel engines.",
+      "Buyers who may need more seats: the DA62 is listed with up to seven seats.",
+      "Operators who prefer an all-carbon composite airframe and single-lever engine control.",
+    ],
+    preBuy: [
+      "For the Baron G58, review time since new or overhaul on both engines, compression results, cylinder work, and corrosion.",
+      "For the DA62, review Austro AE 330 engine and gearbox maintenance status and time limits, and check whether the aircraft has the five-seat or seven-seat layout.",
+      "For both, confirm multi-engine training, currency, and insurance requirements, and check logbook continuity and damage history.",
+    ],
+    resale: [
+      "Engine time, maintenance status, and complete logbooks strongly influence buyer interest in twin-piston aircraft.",
+      "Document avionics upgrades, inspections, and any damage repairs clearly.",
+    ],
+    faqs: [
+      {
+        question: "Which is faster, the Baron G58 or the DA62?",
+        answer:
+          "The Baron G58 is listed with a maximum cruise speed of 202 KTAS. The DA62 is listed with a cruise speed of 180 kt TAS at 85% power and a maximum speed of 192 kt TAS.",
+      },
+      {
+        question: "Which has more range?",
+        answer:
+          "The Baron G58 is listed with a maximum ferry range of 1,480 nm under VFR conditions. The DA62 is listed with a maximum range of 1,288 nm at FL160 and 50% power, including the auxiliary tank and with no reserves. The bases differ, so compare them with care.",
+      },
+      {
+        question: "What fuel does the DA62 use?",
+        answer:
+          "The DA62 is listed with two Austro Engine AE 330 turbocharged engines that run on jet fuel.",
+      },
+      {
+        question: "Can Calder Aviation help me buy a piston aircraft?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "piper-m350-vs-cirrus-sr22t",
+    aSlug: "piper-m350",
+    bSlug: "cirrus-sr22t",
+    titleTag: "Piper M350 vs Cirrus SR22T: Buyer's Comparison",
+    metaDescription:
+      "Piper M350 vs Cirrus SR22T: side-by-side published range, cruise speed, engine, pressurization, and seating, with mission fit and pre-buy considerations for piston buyers.",
+    summary: "Two turbocharged single-engine piston aircraft compared on published specifications.",
+    intro: [
+      "The Piper M350 and Cirrus SR22T are turbocharged single-engine piston aircraft popular with owner-pilots. This comparison sets out their manufacturer-published specifications from the Calder aircraft directory.",
+      "Both are listed with a maximum cruise speed of 213 kt, so the decision often comes down to pressurization, cabin layout, seating, and safety features.",
+    ],
+    aFits: [
+      "Buyers who want a pressurized cabin, which lets the M350 cruise at higher altitudes without supplemental oxygen. Piper lists a maximum approved altitude of 25,000 ft.",
+      "Buyers who want a six-seat club cabin entered through an air-stair door.",
+      "Pilots who prefer the Garmin G1000 NXi flight deck.",
+    ],
+    bFits: [
+      "Buyers who value the Cirrus Airframe Parachute System (CAPS), fitted as standard.",
+      "Buyers who want the Cirrus Perspective Touch+ by Garmin flight deck and 60/40 FlexSeating.",
+      "Pilots who fly missions suited to seating for the pilot and up to four passengers.",
+    ],
+    preBuy: [
+      "For the M350, have the pressurization system, door seals, and pressure vessel inspected carefully, and review engine time, compression results, and cylinder work on the TIO-540-AE2A.",
+      "For the SR22T, identify the generation and equipment, including TKS ice protection and air conditioning, and confirm CAPS repack status.",
+      "For both, review logbook continuity, corrosion, damage history, and any training or leaseback use.",
+    ],
+    resale: [
+      "Engine time, avionics equipment, and complete logbooks strongly influence buyer interest in piston aircraft.",
+      "Document pressurization maintenance, parachute repacks, upgrades, and inspections clearly.",
+    ],
+    faqs: [
+      {
+        question: "Is the Piper M350 pressurized?",
+        answer:
+          "Yes. The M350 is Piper's pressurized, single-engine piston aircraft, with a maximum approved altitude of 25,000 ft.",
+      },
+      {
+        question: "Which is faster, the M350 or the SR22T?",
+        answer:
+          "Both are listed with a maximum cruise speed of 213 kt.",
+      },
+      {
+        question: "Which has more range?",
+        answer:
+          "The M350 is listed with a maximum range of 1,343 nm (ISA, no wind). The SR22T is listed with a maximum range of 1,021 nm at 55% power. The bases differ, so compare them with care.",
+      },
+      {
+        question: "Can Calder Aviation help me buy a piston aircraft?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
 ];
 
 export const existingInsightComparisons = [
