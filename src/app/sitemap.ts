@@ -9,6 +9,12 @@ import { routes } from "@/data/routes";
 import { comparisons } from "@/data/comparisons";
 import { SITE_URL } from "@/lib/site";
 
+/** Tool pages with later content updates than the rest of the tools. */
+const TOOLS_UPDATED_2026_12_25: string[] = ["/tools/range-planner", "/tools/operating-cost", "/tools/compare"];
+
+/** Model pages with corrected cabin dimensions. */
+const MODELS_UPDATED_2026_12_25 = ["gulfstream-g280", "gulfstream-g550"];
+
 /** Older guides consolidated into cornerstone guides (noindex redirect pages). */
 const CONSOLIDATED_INSIGHT_SLUGS = ["how-to-buy-a-private-jet", "pre-buy-inspection-deep-dive"];
 
@@ -56,7 +62,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...aircraftModels.map((model) => ({
       url: absoluteUrl(`/aircraft/${model.slug}`),
-      lastModified: new Date("2026-12-23"),
+      lastModified: new Date(MODELS_UPDATED_2026_12_25.includes(model.slug) ? "2026-12-25" : "2026-12-23"),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
@@ -74,7 +80,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...tools.map((tool) => ({
       url: absoluteUrl(tool.href),
-      lastModified: new Date("2026-12-23"),
+      lastModified: new Date(TOOLS_UPDATED_2026_12_25.includes(tool.href) ? "2026-12-25" : "2026-12-23"),
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),

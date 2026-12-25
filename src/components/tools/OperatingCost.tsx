@@ -49,7 +49,7 @@ export function OperatingCost({ initialSlug = "gulfstream-g650er" }: { initialSl
           <select className="field" value={model.slug} onChange={(event) => setSlug(event.target.value)}>
             {costModels.map((item) => (
               <option key={item.slug} value={item.slug}>
-                {item.name}
+                {item.name}{item.inDevelopment ? " (in development, not yet in service)" : ""}
               </option>
             ))}
           </select>

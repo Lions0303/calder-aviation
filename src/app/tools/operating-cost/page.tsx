@@ -1,6 +1,10 @@
+import Link from "next/link";
+import { ToolGuide } from "@/components/ToolGuide";
 import { ToolJsonLd } from "@/components/ToolJsonLd";
 import { Suspense } from "react";
 import { OperatingCostFromQuery } from "@/components/tools/OperatingCostFromQuery";
+import { costModels } from "@/data/aircraft";
+import { operatingCostGuide } from "@/data/toolGuides";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
@@ -25,6 +29,23 @@ export default function OperatingCostPage() {
           <OperatingCostFromQuery />
         </Suspense>
       </div>
+      <ToolGuide guide={operatingCostGuide}>
+        <section className="mt-14">
+          <h2 className="font-serif text-3xl text-ivory">Aircraft covered by the calculator</h2>
+          <ul className="mt-6 grid gap-2 text-sm sm:grid-cols-2 lg:grid-cols-3">
+            {costModels.map((model) => (
+              <li key={model.slug}>
+                <Link href={`/aircraft/${model.slug}`} className="text-ivory-muted hover:text-gold-bright">
+                  {model.name}
+                </Link>
+                {model.inDevelopment ? (
+                  <span className="text-slate"> (In development — not yet in service)</span>
+                ) : null}
+              </li>
+            ))}
+          </ul>
+        </section>
+      </ToolGuide>
     </div>
   );
 }

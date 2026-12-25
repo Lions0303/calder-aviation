@@ -93,7 +93,7 @@ export function CompareAircraft({ initial = ["gulfstream-g650er", "bombardier-gl
             <select className="field" value={slug} onChange={(event) => update(index, event.target.value)}>
               {aircraftModels.map((model) => (
                 <option key={model.slug} value={model.slug}>
-                  {model.name}
+                  {model.name}{model.inDevelopment ? " (in development, not yet in service)" : ""}
                 </option>
               ))}
             </select>
@@ -119,7 +119,7 @@ export function CompareAircraft({ initial = ["gulfstream-g650er", "bombardier-gl
                   return (
                     <div key={model.slug}>
                       <div className="mb-1 flex justify-between gap-4 text-sm">
-                        <span>{model.name}</span>
+                        <span>{model.name}{model.inDevelopment ? " (in development)" : ""}</span>
                         <span className="text-gold-bright">{metric.display(model)}</span>
                       </div>
                       <div className="h-1.5 bg-navy-soft">

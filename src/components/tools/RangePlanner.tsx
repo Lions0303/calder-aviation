@@ -103,6 +103,9 @@ export function RangePlanner() {
                       <Link href={`/aircraft/${row.model.slug}`} className="text-ivory hover:text-gold-bright">
                         {row.model.name}
                       </Link>
+                      {row.model.inDevelopment ? (
+                        <span className="block text-xs text-gold">In development — not yet in service</span>
+                      ) : null}
                     </td>
                     <td className="px-4 py-3 text-slate">{row.model.category}</td>
                     <td className="px-4 py-3">{formatNumber(row.model.rangeNm)} nm</td>

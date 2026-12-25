@@ -155,7 +155,7 @@ export const aircraftModels: AircraftModel[] = [
     maxMach: 0.885,
     cabinHeightFt: 6.17,
     cabinWidthFt: 7.33,
-    cabinLengthFt: 50.08,
+    cabinLengthFt: 43.92,
     passengersTypical: 14,
     passengersMax: 19,
     baggageCuFt: 170,
@@ -177,7 +177,7 @@ export const aircraftModels: AircraftModel[] = [
     overview:
       "The G550 is the long-range workhorse of the previous generation. With 6,750 nm of range and a long cabin, it still covers most intercontinental missions at a capital cost well below current-production flagships.",
     cabinHighlights: [
-      "Cabin length of 50 ft 1 in supports four living zones on many completions",
+      "Cabin length of 43 ft 11 in excluding baggage (50 ft 1 in total interior length) supports four living zones on many completions",
       "Height 6 ft 2 in and width 7 ft 4 in",
       "Forward galley and crew rest are common on corporate aircraft",
       "Large baggage volume relative to newer clean-sheet cabins of similar range",
@@ -241,8 +241,8 @@ export const aircraftModels: AircraftModel[] = [
     cruiseKtas: 459,
     highSpeedKtas: 482,
     maxMach: 0.85,
-    cabinHeightFt: 6.25,
-    cabinWidthFt: 7.17,
+    cabinHeightFt: 6.08,
+    cabinWidthFt: 6.92,
     cabinLengthFt: 25.83,
     passengersTypical: 8,
     passengersMax: 10,
@@ -265,8 +265,8 @@ export const aircraftModels: AircraftModel[] = [
     overview:
       "The G280 is a super-midsize aircraft with a Gulfstream cabin and 3,600 nm of range. It is frequently selected by owners who want stand-up comfort and coast-to-coast capability without a heavy-jet cost structure.",
     cabinHighlights: [
-      "Cabin height of 6 ft 3 in is unusual in the super-midsize class",
-      "Width 7 ft 2 in and length 25 ft 10 in",
+      "Finished cabin height of 6 ft 1 in",
+      "Finished cabin 6 ft 11 in wide and 25 ft 10 in long, excluding baggage",
       "Typically eight to ten seats with an aft lavatory",
       "In-flight accessible baggage on most aircraft",
     ],
