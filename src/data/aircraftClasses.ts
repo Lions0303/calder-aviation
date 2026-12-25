@@ -168,6 +168,7 @@ export const aircraftClasses: AircraftClass[] = [
       "gulfstream-g500": "Shorter-range sibling of the G600 with the Symmetry flight deck and a published 5,300 nm range.",
       "dassault-falcon-6x": "Contemporary twin-engine heavy jet with a wide cabin and a published 5,500 nm range.",
       "bombardier-challenger-650": "Heavy jet with a wide cabin and a published 4,000 nm range, often used for corporate shuttles.",
+      "gulfstream-g400": "Large-cabin Gulfstream in development and not yet in service, with a published 4,200 nm range that remains preliminary.",
       "dassault-falcon-2000lxs": "Large-cabin twin with a published 4,000 nm range and Dassault short-field performance.",
       "bombardier-global-5500": "Global cabin with Pearl 15 engines and a published maximum range of 5,900 nm, the shorter-range sibling of the Global 6500.",
     },
@@ -180,7 +181,7 @@ export const aircraftClasses: AircraftClass[] = [
       {
         question: "Which large-cabin jets are in the Calder aircraft directory?",
         answer:
-          "The directory lists the Bombardier Global 5500, Gulfstream G500, Dassault Falcon 6X, Bombardier Challenger 650, and Dassault Falcon 2000LXS in the heavy category that this hub covers.",
+          "The directory lists the Bombardier Global 5500, Gulfstream G500, Dassault Falcon 6X, Gulfstream G400, Bombardier Challenger 650, and Dassault Falcon 2000LXS in the heavy category that this hub covers. The G400 is in development and not yet in service.",
       },
       {
         question: "Can a large-cabin jet fly across the Atlantic nonstop?",
@@ -337,6 +338,8 @@ export const aircraftClasses: AircraftClass[] = [
       "embraer-praetor-500": "Midsize jet with fly-by-wire controls, the Fusion flight deck, and a published 3,340 nm range.",
       "cessna-citation-latitude": "Stand-up, flat-floor midsize Citation with a published 2,700 nm range.",
       "cessna-citation-xls-plus": "Light-midsize Citation with a large installed base and a published 2,100 nm range.",
+      "cessna-citation-sovereign-plus": "Winglet-equipped midsize Citation with Garmin G5000 avionics and a published 3,200 nm maximum range.",
+      "hawker-900xp": "Out-of-production midsize jet with a wide cabin and a published 2,818 nm range with four passengers.",
     },
     faqs: [
       {
@@ -347,7 +350,7 @@ export const aircraftClasses: AircraftClass[] = [
       {
         question: "Which midsize jets are in the Calder aircraft directory?",
         answer:
-          "The directory lists the Embraer Praetor 500, Cessna Citation Latitude, and Cessna Citation XLS+ as midsize jets.",
+          "The directory lists the Embraer Praetor 500, Cessna Citation Sovereign+, Hawker 900XP, Cessna Citation Latitude, and Cessna Citation XLS+ as midsize jets.",
       },
       {
         question: "Do all midsize jets have stand-up cabins?",

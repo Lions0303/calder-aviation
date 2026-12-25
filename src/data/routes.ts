@@ -298,7 +298,8 @@ export const routes: RoutePage[] = [
       "los-angeles-to-new-york-private-jet",
       "miami-to-new-york-private-jet",
       "chicago-to-aspen-private-jet",
-    ],
+          "new-york-to-palm-beach-private-jet",
+],
     faqs: [
       {
         question: "How far is New York to Los Angeles by private jet?",
@@ -364,7 +365,9 @@ export const routes: RoutePage[] = [
       "new-york-to-los-angeles-private-jet",
       "miami-to-new-york-private-jet",
       "los-angeles-to-tokyo-private-jet",
-    ],
+          "los-angeles-to-las-vegas-private-jet",
+      "san-francisco-to-los-angeles-private-jet",
+],
     faqs: [
       {
         question: "How far is Los Angeles to New York by private jet?",
@@ -411,7 +414,7 @@ export const routes: RoutePage[] = [
       {
         heading: "Departure: Miami-Opa Locka Executive (KOPF)",
         paragraphs: [
-          "Opa Locka Executive is a business and general aviation airport in Miami-Dade County. Fort Lauderdale Executive (KFXE) and Palm Beach International (KPBI) are other South Florida options in the Calder range planner.",
+          "Opa Locka Executive is a business and general aviation airport in Miami-Dade County. Fort Lauderdale Executive (KFXE) and President Donald J. Trump International in West Palm Beach (KDJT, formerly Palm Beach International, KPBI) are other South Florida options in the Calder range planner.",
         ],
       },
       {
@@ -430,7 +433,8 @@ export const routes: RoutePage[] = [
       "los-angeles-to-new-york-private-jet",
       "new-york-to-london-private-jet",
       "miami-to-sao-paulo-private-jet",
-    ],
+          "new-york-to-palm-beach-private-jet",
+],
     faqs: [
       {
         question: "How far is Miami to New York by private jet?",
@@ -777,7 +781,8 @@ export const routes: RoutePage[] = [
       "los-angeles-to-tokyo-private-jet",
       "san-francisco-to-hong-kong-private-jet",
       "los-angeles-to-new-york-private-jet",
-    ],
+          "los-angeles-to-las-vegas-private-jet",
+],
     faqs: [
       {
         question: "How far is Los Angeles to Honolulu by private jet?",
@@ -848,7 +853,8 @@ export const routes: RoutePage[] = [
       "los-angeles-to-tokyo-private-jet",
       "los-angeles-to-honolulu-private-jet",
       "dubai-to-singapore-private-jet",
-    ],
+          "san-francisco-to-los-angeles-private-jet",
+],
     faqs: [
       {
         question: "How far is San Francisco to Hong Kong by private jet?",
@@ -1055,7 +1061,9 @@ export const routes: RoutePage[] = [
       "los-angeles-to-new-york-private-jet",
       "new-york-to-los-angeles-private-jet",
       "chicago-to-aspen-private-jet",
-    ],
+          "los-angeles-to-las-vegas-private-jet",
+      "san-francisco-to-los-angeles-private-jet",
+],
     faqs: [
       {
         question: "How far is Chicago to Los Angeles by private jet?",
@@ -1309,7 +1317,7 @@ export const routes: RoutePage[] = [
       {
         heading: "Departure: Miami-Opa Locka Executive (KOPF)",
         paragraphs: [
-          "Miami-Opa Locka Executive is a business and general aviation airport in Miami. International departures complete US customs formalities, and Fort Lauderdale Executive (KFXE) and Palm Beach International (KPBI) are other South Florida airports in the Calder range planner.",
+          "Miami-Opa Locka Executive is a business and general aviation airport in Miami. International departures complete US customs formalities, and Fort Lauderdale Executive (KFXE) and President Donald J. Trump International in West Palm Beach (KDJT, formerly Palm Beach International, KPBI) are other South Florida airports in the Calder range planner.",
         ],
       },
       {
@@ -1411,6 +1419,203 @@ export const routes: RoutePage[] = [
       },
       {
         question: "Can Calder Aviation help with an international aircraft purchase?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "new-york-to-palm-beach-private-jet",
+    originCity: "New York",
+    destinationCity: "Palm Beach",
+    originCode: "TEB",
+    destinationCode: "PBI",
+    group: "Domestic transcontinental and regional",
+    titleTag: "New York to Palm Beach by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "New York to Palm Beach private jet mission guide: great-circle distance from Teterboro (KTEB) to West Palm Beach (KDJT, formerly KPBI), nonstop-capable aircraft, and airport notes.",
+    summary: "Southbound East Coast sector from Teterboro to West Palm Beach.",
+    intro: [
+      "New York to Palm Beach is a busy East Coast business-aviation city pair, popular for seasonal travel between the Northeast and South Florida. This guide measures Teterboro (KTEB) to the West Palm Beach airport, President Donald J. Trump International (KDJT, formerly Palm Beach International, KPBI), and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "The sector is within reach of many light jets, turboprops, and larger aircraft on published range, so buyers often compare classes on cabin comfort, passenger count, and baggage rather than range alone.",
+    ],
+    winds: [
+      "The route runs roughly north-south along the East Coast, so the strong west-to-east jet stream has less direct effect than on transcontinental flights. Winter storms in the Northeast and tropical weather or summer thunderstorms in Florida can still change routing and fuel needs.",
+      "Busy Northeast departure airspace and South Florida arrival traffic can add time through routing or holding.",
+    ],
+    airports: [
+      {
+        heading: "Departure: Teterboro (KTEB)",
+        paragraphs: [
+          "Teterboro is the main business-aviation airport for New York. Westchester County (KHPN) and Republic (KFRG) are alternatives in the Calder range planner.",
+        ],
+      },
+      {
+        heading: "Arrival: President Donald J. Trump International, West Palm Beach (KDJT)",
+        paragraphs: [
+          "The West Palm Beach airport, formerly Palm Beach International, was renamed President Donald J. Trump International Airport in July 2026, and its ICAO identifier changed from KPBI to KDJT. Boca Raton Airport (KBCT) is another Palm Beach County option in the Calder range planner.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "Aircraft with shorter published range, such as some piston aircraft, may need a fuel stop depending on payload, winds, and reserves. East Coast airports along the route offer many planning options.",
+    ownership:
+      "For frequent East Coast trips, compare charter, jet cards, fractional programs, and whole ownership with the ownership breakeven tool.",
+    relatedRoutes: [
+      "miami-to-new-york-private-jet",
+      "new-york-to-los-angeles-private-jet",
+      "miami-to-sao-paulo-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is New York to Palm Beach by private jet?",
+        answer:
+          "The great-circle distance from Teterboro (KTEB) to West Palm Beach (KDJT, formerly KPBI) is about {distance} nm ({km} km). Flown distance depends on routing and weather.",
+      },
+      {
+        question: "Which aircraft can fly New York to Palm Beach nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector, including many light jets, turboprops, and larger aircraft. Check the range basis for piston aircraft, which may differ from NBAA IFR ranges.",
+      },
+      {
+        question: "Did the Palm Beach airport code change?",
+        answer:
+          "Yes. Palm Beach International Airport was renamed President Donald J. Trump International Airport effective July 9, 2026, and its ICAO identifier changed from KPBI to KDJT. Boca Raton Airport (KBCT) is another Palm Beach County option.",
+      },
+      {
+        question: "Can Calder Aviation help me buy an aircraft for East Coast travel?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "los-angeles-to-las-vegas-private-jet",
+    originCity: "Los Angeles",
+    destinationCity: "Las Vegas",
+    originCode: "VNY",
+    destinationCode: "LAS",
+    group: "Mountain and short-haul",
+    titleTag: "Los Angeles to Las Vegas by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "Los Angeles to Las Vegas private jet mission guide: great-circle distance from Van Nuys (KVNY) to Harry Reid International (KLAS), nonstop-capable aircraft, and airport notes.",
+    summary: "Short desert sector from Van Nuys to Las Vegas.",
+    intro: [
+      "Los Angeles to Las Vegas is a short sector across the Mojave Desert and one of the most frequently flown private aviation trips in the western United States. This guide measures Van Nuys (KVNY) to Harry Reid International (KLAS) and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "Because the sector is short, nearly every aircraft in the directory covers it on published range. The choice often turns on passenger count, baggage, cabin comfort, and how often the trip is flown rather than range.",
+    ],
+    winds: [
+      "The short distance means winds usually have a limited effect on fuel planning, but strong winds and turbulence over desert and mountain terrain can still affect comfort and routing.",
+      "Hot summer temperatures in the desert Southwest can affect takeoff performance, particularly for departures from Las Vegas.",
+    ],
+    airports: [
+      {
+        heading: "Departure: Van Nuys (KVNY)",
+        paragraphs: [
+          "Van Nuys is a busy general and business aviation airport in Los Angeles. John Wayne (KSNA) in Orange County is another Southern California option in the Calder range planner.",
+        ],
+      },
+      {
+        heading: "Arrival: Harry Reid International (KLAS)",
+        paragraphs: [
+          "Harry Reid International handles airline and business aviation traffic in Las Vegas. Henderson Executive (KHND) and North Las Vegas (KVGT) are Las Vegas area airports focused on general and business aviation and are included in the Calder range planner.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "A fuel stop is rarely needed on this short sector, although fuel planning should still account for reserves, alternate airports, and any additional legs.",
+    ownership:
+      "For frequent short trips, compare charter, jet cards, fractional programs, and whole ownership with the ownership breakeven tool. Turboprops, very light jets, and piston aircraft are often considered for short sectors.",
+    relatedRoutes: [
+      "san-francisco-to-los-angeles-private-jet",
+      "los-angeles-to-new-york-private-jet",
+      "los-angeles-to-honolulu-private-jet",
+      "chicago-to-los-angeles-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is Los Angeles to Las Vegas by private jet?",
+        answer:
+          "The great-circle distance from Van Nuys (KVNY) to Harry Reid International (KLAS) is about {distance} nm ({km} km). Flown distance depends on routing and weather.",
+      },
+      {
+        question: "Which aircraft can fly Los Angeles to Las Vegas nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector. Check the range basis for piston aircraft, which may differ from NBAA IFR ranges.",
+      },
+      {
+        question: "Can business aircraft use Henderson Executive or North Las Vegas instead of Harry Reid?",
+        answer:
+          "Henderson Executive (KHND) and North Las Vegas (KVGT) are Las Vegas area airports focused on general and business aviation. Availability and procedures should be confirmed with the airport or handler.",
+      },
+      {
+        question: "Can Calder Aviation help me choose an aircraft for short trips?",
+        answer:
+          "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
+      },
+    ],
+  },
+  {
+    slug: "san-francisco-to-los-angeles-private-jet",
+    originCity: "San Francisco",
+    destinationCity: "Los Angeles",
+    originCode: "SFO",
+    destinationCode: "VNY",
+    group: "Mountain and short-haul",
+    titleTag: "San Francisco to Los Angeles by Private Jet: Distance and Nonstop Aircraft",
+    metaDescription:
+      "San Francisco to Los Angeles private jet mission guide: great-circle distance from San Francisco International (KSFO) to Van Nuys (KVNY), nonstop-capable aircraft, and airport notes.",
+    summary: "Short California corridor sector from San Francisco to Van Nuys.",
+    intro: [
+      "San Francisco to Los Angeles is a short corridor linking Northern and Southern California. This guide measures San Francisco International (KSFO) to Van Nuys (KVNY) and lists the aircraft in the Calder directory whose published range covers the sector.",
+      "Because the sector is short, nearly every aircraft in the directory covers it on published range. Buyers often compare turboprops, very light jets, light jets, and larger aircraft on cabin comfort, passenger count, and trip frequency.",
+    ],
+    winds: [
+      "The route runs roughly southbound along California. Coastal weather, including low clouds and fog around the Bay Area, can affect departures, and winds usually have a limited effect on fuel planning over this short distance.",
+      "Busy Bay Area and Los Angeles airspace can add time through routing or holding.",
+    ],
+    airports: [
+      {
+        heading: "Departure: San Francisco International (KSFO)",
+        paragraphs: [
+          "San Francisco International handles airline and business aviation traffic. Oakland (KOAK) and San Jose Mineta (KSJC) are other Bay Area options in the Calder range planner.",
+        ],
+      },
+      {
+        heading: "Arrival: Van Nuys (KVNY)",
+        paragraphs: [
+          "Van Nuys is a busy general and business aviation airport in Los Angeles. John Wayne (KSNA) in Orange County is another Southern California option in the Calder range planner.",
+        ],
+      },
+    ],
+    fuelStopNote:
+      "A fuel stop is rarely needed on this short sector, although fuel planning should still account for reserves, alternate airports, and any additional legs.",
+    ownership:
+      "For frequent trips within California, compare charter, jet cards, fractional programs, and whole ownership with the ownership breakeven tool.",
+    relatedRoutes: [
+      "los-angeles-to-las-vegas-private-jet",
+      "san-francisco-to-hong-kong-private-jet",
+      "los-angeles-to-new-york-private-jet",
+      "chicago-to-los-angeles-private-jet",
+    ],
+    faqs: [
+      {
+        question: "How far is San Francisco to Los Angeles by private jet?",
+        answer:
+          "The great-circle distance from San Francisco International (KSFO) to Van Nuys (KVNY) is about {distance} nm ({km} km). Flown distance depends on routing and weather.",
+      },
+      {
+        question: "Which aircraft can fly San Francisco to Los Angeles nonstop?",
+        answer:
+          "On published range, {capableCount} of the {totalCount} aircraft in the Calder directory cover the {distance} nm sector. Check the range basis for piston aircraft, which may differ from NBAA IFR ranges.",
+      },
+      {
+        question: "Which Bay Area airports can business aircraft use?",
+        answer:
+          "San Francisco International (KSFO), Oakland (KOAK), and San Jose Mineta (KSJC) are Bay Area airports in the Calder range planner. The distance for a specific airport pair can be checked in the range planner.",
+      },
+      {
+        question: "Can Calder Aviation help me choose an aircraft for regional trips?",
         answer:
           "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
       },

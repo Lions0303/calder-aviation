@@ -20,6 +20,7 @@ const SHORT_NAMES: Record<string, string> = {
   "beechcraft-bonanza-g36": "Bonanza G36",
   "beechcraft-baron-g58": "Baron G58",
   "hondajet-elite-ii": "HondaJet Elite II",
+  "cessna-citation-sovereign-plus": "Citation Sovereign+",
 };
 
 /** "Gulfstream G700" -> "G700"; keeps the full name when it has no separate model part. */

@@ -1570,6 +1570,120 @@ export const aircraftModels: AircraftModel[] = [
     specNote:
       "Specifications are Bombardier published figures from the Global 5500 factsheet: maximum range 5,900 nm (theoretical range with NBAA IFR reserves, ISA, Mach 0.85, 8 passengers and 3 crew), top speed Mach 0.90, high-speed cruise Mach 0.88, typical cruise Mach 0.85, cabin 6 ft 2 in high, 7 ft 11 in wide, and 40 ft 9 in long, and up to 16 passengers. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
   },
+  // ---------------------------------------------------------------------------
+  // Large-cabin and midsize additions (December 2026).
+  // Specifications are manufacturer-published figures only.
+  // Cost and market-value inputs are intentionally omitted (not published by Calder).
+  // ---------------------------------------------------------------------------
+  {
+    slug: "gulfstream-g400",
+    name: "Gulfstream G400",
+    manufacturer: "Gulfstream",
+    category: "Heavy",
+    rangeNm: 4200,
+    rangeLabel: "Maximum range (NBAA IFR, Mach 0.85, 8 passengers, 3 crew)",
+    cruiseKtas: null,
+    highSpeedKtas: null,
+    maxMach: 0.9,
+    cabinHeightFt: 6.17,
+    cabinWidthFt: 7.58,
+    cabinLengthFt: 36.33,
+    passengersTypical: 9,
+    passengersMax: 12,
+    seatingLabel: "Up to 12 passengers",
+    baggageCuFt: 175,
+    engines: "Two Pratt & Whitney PW812GA",
+    avionics: "Gulfstream Symmetry Flight Deck",
+    inDevelopment: true,
+    overview:
+      "The G400 is Gulfstream's large-cabin jet positioned below the G500, sharing the Symmetry Flight Deck and Pratt & Whitney PW812GA engines. Gulfstream publishes a maximum range of 4,200 nm, an NBAA IFR theoretical range at Mach 0.85 with eight passengers, three crew, and NBAA IFR reserves, a high-speed cruise of Mach 0.88, and seating for up to 12 passengers. As of December 2026 the G400 is in development and not yet in service, so it is not available as an in-service pre-owned aircraft. Gulfstream states that G400 performance figures are preliminary and subject to change.",
+    cabinHighlights: [
+      "Finished cabin 6 ft 2 in high, 7 ft 7 in wide, and 36 ft 4 in long excluding baggage",
+      "Up to 2.5 living areas, seating for up to 12 passengers, and berthing for up to 5",
+      "Ten Gulfstream panoramic oval windows",
+      "Forward galley with an aft vacuum lavatory and an optional forward lavatory",
+      "Baggage compartment volume of 175 cu ft",
+    ],
+    acquisitionNotes: [
+      "Any G400 transaction today concerns a delivery position and specification, because the aircraft is not yet certified or in service.",
+      "Published G400 performance is preliminary and remains subject to certification and completion weight.",
+      "Compare cabin size, range, and delivery timing against in-service large-cabin aircraft such as the G500, Challenger 650, and Falcon 2000LXS.",
+    ],
+    specNote:
+      "Specifications are Gulfstream published figures from the G400 product page, which Gulfstream describes as preliminary and subject to change: maximum range 4,200 nm (NBAA IFR theoretical range at Mach 0.85 with 8 passengers, 3 crew, and NBAA IFR reserves), long-range cruise Mach 0.85, high-speed cruise Mach 0.88 with a 3,950 nm high-speed cruise range, maximum operating Mach 0.90, takeoff distance 5,000 ft (sea level, ISA, MTOW), maximum cruise altitude 51,000 ft, finished cabin 6 ft 2 in high, 7 ft 7 in wide, and 36 ft 4 in long excluding baggage, up to 12 seats, and 175 cu ft of baggage. The G400 is in development and not yet in service. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  {
+    slug: "cessna-citation-sovereign-plus",
+    name: "Cessna Citation Sovereign+",
+    manufacturer: "Textron Aviation",
+    category: "Midsize",
+    rangeNm: 3200,
+    rangeLabel: "Maximum range",
+    cruiseKtas: null,
+    highSpeedKtas: 460,
+    maxMach: 0.8,
+    cabinHeightFt: 5.67,
+    cabinWidthFt: 5.5,
+    cabinLengthFt: 25.25,
+    passengersTypical: 9,
+    passengersMax: 12,
+    seatingLabel: "Up to 12 occupants",
+    baggageCuFt: 135,
+    engines: "Two Pratt & Whitney Canada PW306D",
+    avionics: "Garmin G5000",
+    overview:
+      "The Citation Sovereign+ is the winglet-equipped development of the Citation Sovereign, a midsize Citation with a long cabin, Pratt & Whitney Canada PW306D engines, and the Garmin G5000 flight deck. Textron Aviation publishes a maximum range of 3,200 nm, a maximum cruise speed of 460 ktas, a takeoff field length of 3,530 ft, and maximum occupancy of 12. Its combination of range, runway performance, and cabin length makes it a frequent pre-owned comparison with other midsize and super-midsize jets.",
+    cabinHighlights: [
+      "Cabin 68 in high, 66 in wide, and 25 ft 3 in long",
+      "Double-club cabin seating for up to 12 occupants, with options such as executive tables and a couch",
+      "Baggage capacity of 135 cu ft (1,435 lb)",
+      "Range-enhancing winglets and a published takeoff field length of 3,530 ft",
+    ],
+    acquisitionNotes: [
+      "Distinguish the Sovereign+ from the earlier Citation Sovereign on winglets, engines, avionics, and published performance.",
+      "Confirm PW306D engine program enrollment and status, and review engine hours and cycles.",
+      "Check Garmin G5000 software loads, autothrottle status, and installed cabin options such as connectivity.",
+      "Review inspection status, logbook continuity, and any damage history before the pre-buy.",
+    ],
+    specNote:
+      "Specifications are Textron Aviation published figures from the Citation Sovereign+ product page: maximum range 3,200 nm, maximum cruise speed 460 ktas, maximum limit speed Mach 0.80, takeoff field length 3,530 ft, maximum operating altitude 47,000 ft, cabin 68 in high, 66 in wide, and 25 ft 3 in long, maximum occupants 12, and baggage capacity 135 cu ft. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  {
+    slug: "hawker-900xp",
+    name: "Hawker 900XP",
+    manufacturer: "Hawker Beechcraft",
+    category: "Midsize",
+    rangeNm: 2818,
+    rangeLabel: "Range (4 passengers)",
+    cruiseKtas: null,
+    highSpeedKtas: 465,
+    maxMach: null,
+    cabinHeightFt: 5.75,
+    cabinWidthFt: 6.0,
+    cabinLengthFt: 21.33,
+    passengersTypical: 8,
+    passengersMax: 9,
+    seatingLabel: "2 crew + 9 passengers",
+    baggageCuFt: 49.5,
+    engines: "Two Honeywell TFE731-50R",
+    avionics: "Collins Pro Line 21",
+    overview:
+      "The Hawker 900XP is a midsize jet developed from the Hawker 800-series, fitted with Honeywell TFE731-50R engines and the Collins Pro Line 21 flight deck. Hawker Beechcraft published a range of 2,818 nm with four passengers, 2,729 nm with full fuel and available payload, a maximum cruise speed of 465 kt, and a standard seating configuration of two crew plus nine passengers. The 900XP is out of production, so it is available only as a pre-owned aircraft, often compared with other midsize jets on cabin width, range, and operating profile.",
+    cabinHighlights: [
+      "Cabin 5 ft 9 in high, 6 ft 0 in wide, and 21 ft 4 in long",
+      "Standard seating configuration of 2 crew plus 9 passengers",
+      "Baggage capacity of 49.5 cu ft (395 lb maximum baggage weight)",
+      "Two Honeywell TFE731-50R engines rated at 4,660 lb of thrust each",
+    ],
+    acquisitionNotes: [
+      "Distinguish the 900XP from the earlier Hawker 800XP and 850XP and from the Hawker 750 on engines, winglets, and published performance.",
+      "Review Honeywell TFE731-50R engine program status, engine hours and cycles, and APU condition.",
+      "Check Collins Pro Line 21 avionics updates and any compliance upgrades for current airspace requirements.",
+      "Because the fleet is older, review inspection status, corrosion, logbook continuity, and damage history carefully.",
+    ],
+    specNote:
+      "Specifications are Hawker Beechcraft published figures from the Hawker 900XP specifications page: range 2,818 nm with 4 passengers (2,729 nm full fuel with available payload, 2,600 nm at maximum payload, 2,900 nm ferry), maximum cruise speed 465 kt, maximum operating altitude 41,000 ft, takeoff field length 4,965 ft (MTOW), cabin 5 ft 9 in high, 6 ft 0 in wide, and 21 ft 4 in long, seating 2 crew + 9 passengers, and baggage capacity 49.5 cu ft. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
 ];
 
 export function getAircraft(slug: string): AircraftModel | undefined {
