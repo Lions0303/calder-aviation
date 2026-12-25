@@ -1,0 +1,147 @@
+# Calder Aviation
+
+> Global Aircraft Acquisitions & Advisory. Aircraft specifications, comparisons, route guides, planning tools, and buyer and seller guides for piston aircraft through ultra-long-range jets.
+
+## Notes for citing this site
+
+- Specifications are published manufacturer figures. Each model page states the basis for its range figure.
+- Inventory pages are representative examples, not live listings.
+- Cost and value figures are illustrative planning figures, not quotes, appraisals, or transaction data.
+- Aircraft marked "In development" are not yet in service, and their published figures can change.
+- Calder Aviation makes no claims about its own transaction history.
+- Full disclosure: https://calderaviation.com/disclosure/
+
+## Aircraft classes
+
+- [Ultra-Long-Range Jets](https://calderaviation.com/aircraft/class/ultra-long-range-jets/)
+- [Large-Cabin Jets](https://calderaviation.com/aircraft/class/large-cabin-jets/)
+- [Super-Midsize Jets](https://calderaviation.com/aircraft/class/super-midsize-jets/)
+- [Midsize Jets](https://calderaviation.com/aircraft/class/midsize-jets/)
+- [Light Jets](https://calderaviation.com/aircraft/class/light-jets/)
+- [Very Light Jets](https://calderaviation.com/aircraft/class/very-light-jets/)
+- [Turboprops](https://calderaviation.com/aircraft/class/turboprops/)
+- [Piston Aircraft](https://calderaviation.com/aircraft/class/piston-aircraft/)
+
+## Aircraft models
+
+- [Gulfstream G700](https://calderaviation.com/aircraft/gulfstream-g700/): Ultra Long Range jets
+- [Gulfstream G650ER](https://calderaviation.com/aircraft/gulfstream-g650er/): Ultra Long Range jets
+- [Gulfstream G600](https://calderaviation.com/aircraft/gulfstream-g600/): Ultra Long Range jets
+- [Gulfstream G550](https://calderaviation.com/aircraft/gulfstream-g550/): Ultra Long Range jets
+- [Gulfstream G500](https://calderaviation.com/aircraft/gulfstream-g500/): Large-cabin (heavy) jets
+- [Gulfstream G280](https://calderaviation.com/aircraft/gulfstream-g280/): Super-Midsize jets
+- [Bombardier Global 8000](https://calderaviation.com/aircraft/bombardier-global-8000/): Ultra Long Range jets
+- [Bombardier Global 7500](https://calderaviation.com/aircraft/bombardier-global-7500/): Ultra Long Range jets
+- [Bombardier Global 6500](https://calderaviation.com/aircraft/bombardier-global-6500/): Ultra Long Range jets
+- [Bombardier Challenger 650](https://calderaviation.com/aircraft/bombardier-challenger-650/): Large-cabin (heavy) jets
+- [Bombardier Challenger 3500](https://calderaviation.com/aircraft/bombardier-challenger-3500/): Super-Midsize jets
+- [Dassault Falcon 10X](https://calderaviation.com/aircraft/dassault-falcon-10x/): Ultra Long Range jets. In development, not yet in service
+- [Dassault Falcon 8X](https://calderaviation.com/aircraft/dassault-falcon-8x/): Ultra Long Range jets
+- [Dassault Falcon 6X](https://calderaviation.com/aircraft/dassault-falcon-6x/): Large-cabin (heavy) jets
+- [Dassault Falcon 2000LXS](https://calderaviation.com/aircraft/dassault-falcon-2000lxs/): Large-cabin (heavy) jets
+- [Cessna Citation Longitude](https://calderaviation.com/aircraft/cessna-citation-longitude/): Super-Midsize jets
+- [Cessna Citation Latitude](https://calderaviation.com/aircraft/cessna-citation-latitude/): Midsize jets
+- [Cessna Citation XLS+](https://calderaviation.com/aircraft/cessna-citation-xls-plus/): Midsize jets
+- [Cessna Citation CJ4 Gen2](https://calderaviation.com/aircraft/cessna-citation-cj4-gen2/): Light jets
+- [Embraer Praetor 600](https://calderaviation.com/aircraft/embraer-praetor-600/): Super-Midsize jets
+- [Embraer Praetor 500](https://calderaviation.com/aircraft/embraer-praetor-500/): Midsize jets
+- [Embraer Phenom 300E](https://calderaviation.com/aircraft/embraer-phenom-300e/): Light jets
+- [Pilatus PC-24](https://calderaviation.com/aircraft/pilatus-pc-24/): Light jets
+- [Pilatus PC-12 NGX](https://calderaviation.com/aircraft/pilatus-pc-12-ngx/): Turboprops
+- [Beechcraft King Air 360](https://calderaviation.com/aircraft/beechcraft-king-air-360/): Turboprops
+- [HondaJet Elite II](https://calderaviation.com/aircraft/hondajet-elite-ii/): Light jets
+- [Cirrus Vision Jet SF50](https://calderaviation.com/aircraft/cirrus-vision-jet-sf50/): Very light jets
+- [Embraer Phenom 100EX](https://calderaviation.com/aircraft/embraer-phenom-100ex/): Very light jets
+- [Cessna Citation M2 Gen2](https://calderaviation.com/aircraft/cessna-citation-m2-gen2/): Very light jets
+- [Cirrus SR22T](https://calderaviation.com/aircraft/cirrus-sr22t/): Piston aircraft
+- [Beechcraft Bonanza G36](https://calderaviation.com/aircraft/beechcraft-bonanza-g36/): Piston aircraft
+- [Beechcraft Baron G58](https://calderaviation.com/aircraft/beechcraft-baron-g58/): Piston aircraft
+- [Diamond DA62](https://calderaviation.com/aircraft/diamond-da62/): Piston aircraft
+- [Piper M350](https://calderaviation.com/aircraft/piper-m350/): Piston aircraft
+- [Daher TBM 960](https://calderaviation.com/aircraft/daher-tbm-960/): Turboprops
+- [Gulfstream G800](https://calderaviation.com/aircraft/gulfstream-g800/): Ultra Long Range jets
+- [Bombardier Global 5500](https://calderaviation.com/aircraft/bombardier-global-5500/): Large-cabin (heavy) jets
+- [Gulfstream G400](https://calderaviation.com/aircraft/gulfstream-g400/): Large-cabin (heavy) jets. In development, not yet in service
+- [Cessna Citation Sovereign+](https://calderaviation.com/aircraft/cessna-citation-sovereign-plus/): Midsize jets
+- [Hawker 900XP](https://calderaviation.com/aircraft/hawker-900xp/): Midsize jets
+
+## Aircraft comparisons
+
+- [Gulfstream G700 vs Bombardier Global 8000: Buyer's Comparison](https://calderaviation.com/compare/gulfstream-g700-vs-bombardier-global-8000/)
+- [Bombardier Challenger 3500 vs Embraer Praetor 600: Buyer's Comparison](https://calderaviation.com/compare/bombardier-challenger-3500-vs-embraer-praetor-600/)
+- [Cessna Citation Longitude vs Bombardier Challenger 3500: Buyer's Comparison](https://calderaviation.com/compare/cessna-citation-longitude-vs-bombardier-challenger-3500/)
+- [Pilatus PC-12 NGX vs Daher TBM 960: Buyer's Comparison](https://calderaviation.com/compare/pilatus-pc-12-ngx-vs-daher-tbm-960/)
+- [Cirrus Vision Jet SF50 vs Embraer Phenom 100EX: Buyer's Comparison](https://calderaviation.com/compare/cirrus-vision-jet-sf50-vs-embraer-phenom-100ex/)
+- [Cirrus SR22T vs Beechcraft Bonanza G36: Buyer's Comparison](https://calderaviation.com/compare/cirrus-sr22t-vs-beechcraft-bonanza-g36/)
+- [Gulfstream G600 vs Dassault Falcon 6X: Buyer's Comparison](https://calderaviation.com/compare/gulfstream-g600-vs-dassault-falcon-6x/)
+- [Gulfstream G500 vs Bombardier Challenger 650: Buyer's Comparison](https://calderaviation.com/compare/gulfstream-g500-vs-bombardier-challenger-650/)
+- [Dassault Falcon 8X vs Bombardier Global 6500: Buyer's Comparison](https://calderaviation.com/compare/dassault-falcon-8x-vs-bombardier-global-6500/)
+- [HondaJet Elite II vs Cessna Citation M2 Gen2: Buyer's Comparison](https://calderaviation.com/compare/hondajet-elite-ii-vs-cessna-citation-m2-gen2/)
+- [Beechcraft Baron G58 vs Diamond DA62: Buyer's Comparison](https://calderaviation.com/compare/beechcraft-baron-g58-vs-diamond-da62/)
+- [Piper M350 vs Cirrus SR22T: Buyer's Comparison](https://calderaviation.com/compare/piper-m350-vs-cirrus-sr22t/)
+
+## Buyer, seller, and owner guides
+
+- [How to Buy a Private Jet: The Complete Buyer's Guide](https://calderaviation.com/insights/how-to-buy-a-private-jet-complete-guide/)
+- [Private Jet Operating Costs by Class: A 2027 Budgeting Guide](https://calderaviation.com/insights/private-jet-operating-costs-by-class-2027/)
+- [Charter vs Fractional vs Whole Ownership: How to Find Your Breakeven](https://calderaviation.com/insights/charter-vs-fractional-vs-whole-ownership-breakeven/)
+- [Aircraft Pre-Buy Inspection Checklist and Red Flags](https://calderaviation.com/insights/aircraft-pre-buy-inspection-checklist-and-red-flags/)
+- [Business Aviation Bonus Depreciation and Tax Guide for 2027](https://calderaviation.com/insights/business-aviation-bonus-depreciation-tax-guide/)
+- [Gulfstream G650ER vs Bombardier Global 7500: A Buyer's Comparison](https://calderaviation.com/insights/gulfstream-g650er-vs-bombardier-global-7500-buyers-comparison/)
+- [How to Sell an Aircraft for Maximum Value: Valuation, Listing Strategy, Off-Market vs. Public & Closing](https://calderaviation.com/insights/how-to-sell-an-aircraft-for-maximum-value/)
+- [How Much Does a Private Jet Cost? Purchase and Ownership Costs Across Every Aircraft Class](https://calderaviation.com/insights/how-much-does-a-private-jet-cost/)
+- [Pilatus PC-12 NGX vs Beechcraft King Air 360: A Buyer's and Seller's Comparison](https://calderaviation.com/insights/pilatus-pc-12-ngx-vs-beechcraft-king-air-360/)
+- [Embraer Phenom 300E vs Cessna Citation CJ4 Gen2: A Light Jet Comparison for Buyers and Sellers](https://calderaviation.com/insights/embraer-phenom-300e-vs-cessna-citation-cj4-gen2/)
+- [Citation Latitude vs Embraer Praetor 500: A Midsize Jet Comparison for Buyers and Sellers](https://calderaviation.com/insights/cessna-citation-latitude-vs-embraer-praetor-500/)
+- [How to Choose an Aircraft Broker: A Practical Guide for Buyers and Sellers](https://calderaviation.com/insights/how-to-choose-an-aircraft-broker/)
+- [Aircraft Records and Logbooks Guide for Buyers and Sellers](https://calderaviation.com/insights/aircraft-records-and-logbooks-guide/)
+- [Aircraft Escrow and Title Process: A Step-by-Step Guide for Buyers and Sellers](https://calderaviation.com/insights/aircraft-escrow-and-title-process/)
+- [Private Jet Financing Guide: Loans, Leases and Lender Diligence](https://calderaviation.com/insights/private-jet-financing-guide/)
+- [Aircraft Management vs an In-House Flight Department: How Owners Decide](https://calderaviation.com/insights/aircraft-management-vs-in-house-flight-department/)
+- [Aircraft Sales and Use Tax by State: A Buyer's and Seller's Guide](https://calderaviation.com/insights/aircraft-sales-and-use-tax-by-state/)
+- [Private Jet Range Explained: NBAA IFR Reserves, Payload and Winds](https://calderaviation.com/insights/private-jet-range-explained/)
+- [2027 State of Pre-Owned Business Aviation](https://calderaviation.com/insights/2027-pre-owned-market-report/)
+- [Part 91 vs. Part 135 Ownership](https://calderaviation.com/insights/part-91-vs-part-135/)
+- [Understanding Engine and Airframe Maintenance Programs](https://calderaviation.com/insights/engine-and-airframe-programs/)
+
+## Planning tools
+
+- [Range & Mission Planner](https://calderaviation.com/tools/range-planner/): Measure a city pair in nautical miles and see which aircraft can fly it nonstop with NBAA IFR reserves.
+- [Operating Cost Calculator](https://calderaviation.com/tools/operating-cost/): Model hourly variable cost, annual fixed cost, and cost per nautical mile for any aircraft in the directory.
+- [Aircraft Comparison](https://calderaviation.com/tools/compare/): Place up to three models side by side across range, cabin, speed, cost, and typical market value.
+- [Ownership Break-Even](https://calderaviation.com/tools/ownership-breakeven/): Compare charter, fractional, and whole ownership across a multi-year horizon.
+- [Tax Depreciation Estimator](https://calderaviation.com/tools/tax-depreciation/): Illustrate Year 1 bonus depreciation and a five-year MACRS schedule for U.S. business use.
+- [Pre-Buy Checklist](https://calderaviation.com/tools/pre-buy-checklist/): Work through acquisition phases from mission definition to registry transfer, with a printable summary.
+- [Valuation Snapshot](https://calderaviation.com/tools/valuation/): Estimate an illustrative market range from model, year, hours, program status, and condition.
+
+## Route guides
+
+- [New York to London](https://calderaviation.com/routes/new-york-to-london-private-jet/)
+- [New York to Paris](https://calderaviation.com/routes/new-york-to-paris-private-jet/)
+- [New York to Geneva](https://calderaviation.com/routes/new-york-to-geneva-private-jet/)
+- [New York to Los Angeles](https://calderaviation.com/routes/new-york-to-los-angeles-private-jet/)
+- [Los Angeles to New York](https://calderaviation.com/routes/los-angeles-to-new-york-private-jet/)
+- [Miami to New York](https://calderaviation.com/routes/miami-to-new-york-private-jet/)
+- [New York to Aspen](https://calderaviation.com/routes/new-york-to-aspen-private-jet/)
+- [Chicago to Aspen](https://calderaviation.com/routes/chicago-to-aspen-private-jet/)
+- [Los Angeles to Tokyo](https://calderaviation.com/routes/los-angeles-to-tokyo-private-jet/)
+- [London to Dubai](https://calderaviation.com/routes/london-to-dubai-private-jet/)
+- [Los Angeles to Honolulu](https://calderaviation.com/routes/los-angeles-to-honolulu-private-jet/)
+- [San Francisco to Hong Kong](https://calderaviation.com/routes/san-francisco-to-hong-kong-private-jet/)
+- [London to New York](https://calderaviation.com/routes/london-to-new-york-private-jet/)
+- [Dallas to London](https://calderaviation.com/routes/dallas-to-london-private-jet/)
+- [Chicago to Los Angeles](https://calderaviation.com/routes/chicago-to-los-angeles-private-jet/)
+- [Toronto to London](https://calderaviation.com/routes/toronto-to-london-private-jet/)
+- [Zurich to New York](https://calderaviation.com/routes/zurich-to-new-york-private-jet/)
+- [Geneva to Dubai](https://calderaviation.com/routes/geneva-to-dubai-private-jet/)
+- [Miami to São Paulo](https://calderaviation.com/routes/miami-to-sao-paulo-private-jet/)
+- [Dubai to Singapore](https://calderaviation.com/routes/dubai-to-singapore-private-jet/)
+- [New York to Palm Beach](https://calderaviation.com/routes/new-york-to-palm-beach-private-jet/)
+- [Los Angeles to Las Vegas](https://calderaviation.com/routes/los-angeles-to-las-vegas-private-jet/)
+- [San Francisco to Los Angeles](https://calderaviation.com/routes/san-francisco-to-los-angeles-private-jet/)
+
+## Company
+
+- [Advisory services](https://calderaviation.com/advisory/)
+- [Contact](https://calderaviation.com/contact/)
+- [Disclosure](https://calderaviation.com/disclosure/)
