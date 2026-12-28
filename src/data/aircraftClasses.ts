@@ -298,7 +298,7 @@ export const aircraftClasses: AircraftClass[] = [
       "Midsize jets explained for buyers and sellers: regional and transcontinental missions, cabin tradeoffs, the models in the Calder directory, and pre-buy focus.",
     h1: "Midsize Jets",
     intro: [
-      "Midsize jets bridge light and super-midsize aircraft. They offer more cabin room than a light jet, often with a stand-up or near stand-up cabin, and the range for regional and many transcontinental missions. In the Calder aircraft directory, midsize models show published NBAA IFR ranges from about 2,100 nm to about 3,340 nm.",
+      "Midsize jets bridge light and super-midsize aircraft. They offer more cabin room than a light jet, often with a stand-up or near stand-up cabin, and the range for regional and many transcontinental missions. In the Calder aircraft directory, midsize models show published ranges from about 1,940 nm to about 3,340 nm.",
       "This hub gathers the midsize models in the Calder directory and explains who the class suits, where the tradeoffs lie, and what to check before buying or selling.",
     ],
     mission: [
@@ -340,17 +340,18 @@ export const aircraftClasses: AircraftClass[] = [
       "cessna-citation-xls-plus": "Light-midsize Citation with a large installed base and a published 2,100 nm range.",
       "cessna-citation-sovereign-plus": "Winglet-equipped midsize Citation with Garmin G5000 avionics and a published 3,200 nm maximum range.",
       "hawker-900xp": "Out-of-production midsize jet with a wide cabin and a published 2,818 nm range with four passengers.",
+      "cessna-citation-ascend": "Newest midsize Citation, FAA certified and in service, with Garmin G5000 avionics and a published 1,940 nm range with four passengers.",
     },
     faqs: [
       {
         question: "What is a midsize jet?",
         answer:
-          "A midsize jet is a business jet between light and super-midsize aircraft, offering more cabin room than a light jet and the range for regional and many longer missions. In the Calder directory, midsize models show published ranges from about 2,100 nm to about 3,340 nm.",
+          "A midsize jet is a business jet between light and super-midsize aircraft, offering more cabin room than a light jet and the range for regional and many longer missions. In the Calder directory, midsize models show published ranges from about 1,940 nm to about 3,340 nm.",
       },
       {
         question: "Which midsize jets are in the Calder aircraft directory?",
         answer:
-          "The directory lists the Embraer Praetor 500, Cessna Citation Sovereign+, Hawker 900XP, Cessna Citation Latitude, and Cessna Citation XLS+ as midsize jets.",
+          "The directory lists the Embraer Praetor 500, Cessna Citation Sovereign+, Hawker 900XP, Cessna Citation Latitude, Cessna Citation XLS+, and Cessna Citation Ascend as midsize jets.",
       },
       {
         question: "Do all midsize jets have stand-up cabins?",
@@ -424,6 +425,7 @@ export const aircraftClasses: AircraftClass[] = [
       "embraer-phenom-300e": "Widely supported light jet with a published range of about 2,010 nm.",
       "pilatus-pc-24": "Light jet built for short and unpaved runways, with a cargo door and a published 2,000 nm range.",
       "hondajet-elite-ii": "Light jet with over-the-wing engines, a full lavatory, and a published 1,547 nm range.",
+      "cessna-citation-cj3-plus": "Out-of-production, single-pilot certified light Citation with Garmin G3000 avionics and a published 2,040 nm maximum range.",
     },
     faqs: [
       {
@@ -434,7 +436,7 @@ export const aircraftClasses: AircraftClass[] = [
       {
         question: "Which light jets are in the Calder aircraft directory?",
         answer:
-          "The directory lists the Cessna Citation CJ4 Gen2, Embraer Phenom 300E, Pilatus PC-24, and HondaJet Elite II as light jets.",
+          "The directory lists the Cessna Citation CJ4 Gen2, Cessna Citation CJ3+, Embraer Phenom 300E, Pilatus PC-24, and HondaJet Elite II as light jets.",
       },
       {
         question: "Can a light jet be flown by one pilot?",

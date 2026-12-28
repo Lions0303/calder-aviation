@@ -1684,6 +1684,78 @@ export const aircraftModels: AircraftModel[] = [
     specNote:
       "Specifications are Hawker Beechcraft published figures from the Hawker 900XP specifications page: range 2,818 nm with 4 passengers (2,729 nm full fuel with available payload, 2,600 nm at maximum payload, 2,900 nm ferry), maximum cruise speed 465 kt, maximum operating altitude 41,000 ft, takeoff field length 4,965 ft (MTOW), cabin 5 ft 9 in high, 6 ft 0 in wide, and 21 ft 4 in long, seating 2 crew + 9 passengers, and baggage capacity 49.5 cu ft. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
   },
+  {
+    slug: "cessna-citation-cj3-plus",
+    name: "Cessna Citation CJ3+",
+    manufacturer: "Textron Aviation",
+    category: "Light",
+    rangeNm: 2040,
+    rangeLabel: "Maximum range",
+    cruiseKtas: null,
+    highSpeedKtas: 416,
+    maxMach: 0.737,
+    cabinHeightFt: 4.75,
+    cabinWidthFt: 4.83,
+    cabinLengthFt: 15.67,
+    passengersTypical: 6,
+    passengersMax: 9,
+    seatingLabel: "Up to 9 occupants",
+    baggageCuFt: 65,
+    engines: "Two Williams International FJ44-3A",
+    avionics: "Garmin G3000",
+    overview:
+      "The Citation CJ3+ is a single-pilot certified light jet in the CitationJet family, positioned between the Citation M2 and the larger CJ4, with Williams International FJ44-3A engines and the Garmin G3000 flight deck. Textron Aviation published a maximum range of 2,040 nm, a maximum cruise speed of 416 ktas, a takeoff field length of 3,180 ft, and seating for up to nine occupants with a belted lavatory. The CJ3+ is out of production, succeeded by the CJ3 Gen2 and later the CJ3 Gen3, so it is bought and sold as a pre-owned aircraft, often compared with the CJ4 and the Embraer Phenom 300E.",
+    cabinHighlights: [
+      "Cabin 57 in high, 58 in wide, and 15 ft 8 in long",
+      "Seating for up to 9 occupants, with a belted lavatory in every aircraft",
+      "Baggage capacity of 65 cu ft (1,000 lb)",
+      "Single-pilot certified, with Garmin G3000 avionics",
+    ],
+    acquisitionNotes: [
+      "Distinguish the CJ3+ from the earlier CJ3 and from the later CJ3 Gen2 and CJ3 Gen3 on avionics, interior, and equipment.",
+      "Confirm Williams International FJ44-3A engine program enrollment and status, and review engine hours and cycles.",
+      "Check Garmin G3000 software loads and installed options such as datalink or connectivity.",
+      "Review inspection status, logbook continuity, single-pilot equipment, and any damage or charter history before the pre-buy.",
+    ],
+    specNote:
+      "Specifications are Textron Aviation published figures from the Citation CJ3+ product page (cessna.txtav.com, archived manufacturer copy from May 2022, before the model was succeeded by the CJ3 Gen2): maximum range 2,040 nm, maximum cruise speed 416 ktas, maximum limit speed Mach 0.737, takeoff field length 3,180 ft, landing distance 2,770 ft, maximum operating altitude 45,000 ft, cabin interior 57 in high, 58 in wide, and 15 ft 8 in long, maximum occupants 9, single-pilot certified, and baggage capacity 65 cu ft. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  {
+    slug: "cessna-citation-ascend",
+    name: "Cessna Citation Ascend",
+    manufacturer: "Textron Aviation",
+    category: "Midsize",
+    rangeNm: 1940,
+    rangeLabel: "4 passenger range",
+    cruiseKtas: null,
+    highSpeedKtas: 441,
+    maxMach: 0.75,
+    cabinHeightFt: 5.0,
+    cabinWidthFt: 5.5,
+    cabinLengthFt: 18.5,
+    passengersTypical: 8,
+    passengersMax: 12,
+    seatingLabel: "Up to 12 passengers",
+    baggageCuFt: 90.2,
+    engines: "Two Pratt & Whitney Canada PW545D",
+    avionics: "Garmin G5000",
+    overview:
+      "The Citation Ascend is Textron Aviation's newest midsize Citation, the successor to the Citation XLS+ in Textron Aviation's midsize line, with Pratt & Whitney Canada PW545D engines, Garmin G5000 avionics with autothrottles, and a choice of flat-floor or dropped-aisle cabin. Textron Aviation publishes a 1,940 nm range on a four-passenger mission, a maximum cruise speed of 441 ktas, a takeoff field length of 3,800 ft, and seating for up to 12 passengers. Textron Aviation lists the Ascend as FAA certified, and it is in service.",
+    cabinHighlights: [
+      "Cabin 60 in high (68 in optional), 66 in wide, and 18 ft 6 in long",
+      "Flat floor or dropped aisle cabin configuration",
+      "Seating for up to 12 passengers",
+      "Baggage capacity of 90.2 cu ft (800 lb)",
+    ],
+    acquisitionNotes: [
+      "Confirm delivery position, specification, and cabin configuration (flat floor or dropped aisle) for a new aircraft.",
+      "Review Pratt & Whitney Canada PW545D engine program options and warranty terms.",
+      "Check Garmin G5000 software loads, autothrottles, and installed cabin options.",
+      "For any early pre-owned aircraft, review logbook continuity, inspection status, and damage history before the pre-buy.",
+    ],
+    specNote:
+      "Specifications are Textron Aviation published figures from the Citation Ascend product page: 4 passenger range 1,940 nm (four-passenger mission at high-speed cruise with NBAA IFR reserves and a 100 nm alternate), maximum cruise speed 441 ktas, maximum limit speed Mach 0.75, takeoff field length 3,800 ft, landing distance 3,180 ft, maximum operating altitude 45,000 ft, cabin interior height 60 in (68 in optional), 66 in wide, and 18 ft 6 in long, maximum passengers 12, and baggage capacity 90.2 cu ft. Performance data are based on standard conditions. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
 ];
 
 export function getAircraft(slug: string): AircraftModel | undefined {
