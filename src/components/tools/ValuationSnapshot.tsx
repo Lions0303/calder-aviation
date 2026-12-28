@@ -1,7 +1,7 @@
 "use client";
 
 import { FormEvent, useMemo, useState } from "react";
-import { getAircraft, hasMarketValue, valuedModels } from "@/data/aircraft";
+import { aircraftModels as aircraft, getAircraft, hasMarketValue } from "@/data/aircraft";
 import { formatUsd, formatUsdCompact } from "@/lib/format";
 
 const PROGRAMS = {
@@ -29,10 +29,11 @@ export function ValuationSnapshot() {
   const [requested, setRequested] = useState(false);
   const [mailtoHref, setMailtoHref] = useState("mailto:advisory@calderaviation.com");
 
-  const requestedModel = getAircraft(slug);
-  const model = requestedModel && hasMarketValue(requestedModel) ? requestedModel : valuedModels[0];
+  const model = getAircraft(slug) ?? aircraft[0];
+  const hasSnapshot = hasMarketValue(model) && !model.inDevelopment;
 
   const snapshot = useMemo(() => {
+    if (!hasSnapshot) return null;
     const age = Math.max(0, currentYear - year);
     const mid = ((model.marketValueLow ?? 0) + (model.marketValueHigh ?? 0)) / 2;
     const ageFactor = Math.max(0.55, 1 - age * 0.035);
@@ -42,7 +43,7 @@ export function ValuationSnapshot() {
     const low = adjusted * 0.92;
     const high = adjusted * 1.08;
     return { low, high, mid: adjusted };
-  }, [model, year, hours, program, condition]);
+  }, [hasSnapshot, model, year, hours, program, condition]);
 
   function onRequest(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -55,6 +56,8 @@ export function ValuationSnapshot() {
       `Email: ${String(data.get("email") ?? "")}`,
       `Aircraft: ${year} ${model.name}`,
       `Hours: ${hours}`,
+      `Engine program: ${PROGRAMS[program].label}`,
+      `Condition: ${CONDITIONS[condition].label}`,
       "",
       String(data.get("notes") ?? ""),
     ].join("\n");
@@ -66,11 +69,16 @@ export function ValuationSnapshot() {
     <div className="grid gap-8 lg:grid-cols-2">
       <div className="panel grid gap-5 p-6">
         <label className="grid gap-2 text-xs uppercase tracking-[0.14em] text-slate">
-          Model
-          <select className="field" value={model.slug} onChange={(event) => setSlug(event.target.value)}>
-            {valuedModels.map((item) => (
+          Model ({aircraft.length} directory models)
+          <select className="field" value={model.slug} onChange={(event) => { setSlug(event.target.value); setRequested(false); }}>
+            {aircraft.map((item) => (
               <option key={item.slug} value={item.slug}>
                 {item.name}
+                {item.inDevelopment
+                  ? " (in development)"
+                  : !hasMarketValue(item)
+                    ? " (desk review)"
+                    : ""}
               </option>
             ))}
           </select>
@@ -107,14 +115,29 @@ export function ValuationSnapshot() {
       <div className="grid gap-4">
         <div className="panel p-6">
           <p className="kicker">Illustrative market range</p>
-          <p className="mt-3 font-serif text-4xl text-ivory">
-            {formatUsdCompact(snapshot.low)} – {formatUsdCompact(snapshot.high)}
-          </p>
-          <p className="mt-3 text-sm leading-7 text-slate">
-            Midpoint {formatUsd(snapshot.mid)} for a {year} {model.name} with {hours.toLocaleString("en-US")} hours.
-            This snapshot is a screening range. It is not an appraisal, a bid, or an offer.
-            Damage history, inspection status, and comparable closings can move value outside this band.
-          </p>
+          {snapshot ? (
+            <>
+              <p className="mt-3 font-serif text-4xl text-ivory">
+                {formatUsdCompact(snapshot.low)} – {formatUsdCompact(snapshot.high)}
+              </p>
+              <p className="mt-3 text-sm leading-7 text-slate">
+                Midpoint {formatUsd(snapshot.mid)} for a {year} {model.name} with {hours.toLocaleString("en-US")} hours.
+                This snapshot is a screening range. It is not an appraisal, a bid, or an offer.
+                Damage history, inspection status, and comparable closings can move value outside this band.
+              </p>
+            </>
+          ) : (
+            <>
+              <p className="mt-3 font-serif text-3xl text-ivory">
+                {model.inDevelopment ? "In development — no pre-owned market range" : "Confidential desk review required"}
+              </p>
+              <p className="mt-3 text-sm leading-7 text-slate">
+                {model.inDevelopment
+                  ? `The ${model.name} is still in development and does not yet have an in-service pre-owned transaction market. Submit the form below to discuss delivery positions or comparable in-service alternatives.`
+                  : `Calder does not publish an automated online range for the ${model.name}. Valuation for this model depends closely on serial-specific equipment, avionics, records, and recent private closings. Use the form below to request a confidential desk review.`}
+              </p>
+            </>
+          )}
         </div>
         {requested ? (
           <div className="panel p-6" role="status">

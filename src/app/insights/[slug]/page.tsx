@@ -24,6 +24,41 @@ const CONSOLIDATED_GUIDES: Record<string, { target: string; targetTitle: string 
   },
 };
 
+
+const HOWTO_GUIDE_SLUGS = new Set([
+  "how-to-buy-a-private-jet-complete-guide",
+  "how-to-sell-an-aircraft-for-maximum-value",
+  "aircraft-pre-buy-inspection-checklist-and-red-flags",
+  "aircraft-escrow-and-title-process",
+]);
+
+function extractHowToSteps(body: string, slug: string): { name: string; text: string; url: string }[] {
+  const lines = body.split(/\r?\n/);
+  const steps: { name: string; text: string; url: string }[] = [];
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i].trim();
+    const m = line.match(/^#{2,3}\s+(?:Step\s+)?(\d+)[.:]\s+(.+)$/i);
+    if (!m) continue;
+    const rawName = m[2].trim();
+    const id = line
+      .replace(/^#{2,3}\s+/, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9\s-]/g, "")
+      .trim()
+      .replace(/\s+/g, "-");
+    // Grab first non-empty paragraph line after heading as step summary
+    let summary = rawName;
+    for (let j = i + 1; j < Math.min(i + 8, lines.length); j++) {
+      const p = lines[j].trim();
+      if (!p || p.startsWith("#") || p.startsWith(">") || p.startsWith("|")) continue;
+      summary = p.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/^[-*]\s+/, "");
+      break;
+    }
+    steps.push({ name: rawName, text: summary, url: `${SITE_URL}/insights/${slug}/#${id}` });
+  }
+  return steps;
+}
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -97,6 +132,27 @@ export default async function InsightArticlePage({ params }: { params: Promise<{
   }
   const cornerstone = getCornerstone(slug);
   if (cornerstone) {
+    const howToSteps = HOWTO_GUIDE_SLUGS.has(cornerstone.slug)
+      ? extractHowToSteps(cornerstone.body, cornerstone.slug)
+      : [];
+    const howToNode =
+      howToSteps.length > 0
+        ? [
+            {
+              "@context": "https://schema.org",
+              "@type": "HowTo",
+              name: cornerstone.title,
+              description: cornerstone.metaDescription,
+              step: howToSteps.map((s, idx) => ({
+                "@type": "HowToStep",
+                position: idx + 1,
+                name: s.name,
+                text: s.text,
+                url: s.url,
+              })),
+            },
+          ]
+        : [];
     return (
       <article className="mx-auto min-w-0 max-w-6xl px-5 py-14 lg:px-8">
         <JsonLd
@@ -135,6 +191,7 @@ export default async function InsightArticlePage({ params }: { params: Promise<{
                 acceptedAnswer: { "@type": "Answer", text: faq.answer },
               })),
             },
+            ...howToNode,
           ]}
         />
         <p className="kicker">

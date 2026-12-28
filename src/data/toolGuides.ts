@@ -197,3 +197,65 @@ export const compareGuide: ToolGuideContent = {
     { href: "/contact", label: "Discuss a shortlist" },
   ],
 };
+
+export const valuationGuide: ToolGuideContent = {
+  heading: "How the valuation snapshot works",
+  intro: [
+    "This tool covers all 40 aircraft models in the Calder Aviation directory. For in-service models with a published reference band, it produces an illustrative screening range adjusted for model year, total airframe hours, engine-program enrollment, and paint and interior condition.",
+    "For piston aircraft, very light jets, newer models without an automated band, or aircraft still in development, the tool routes directly to a confidential desk review rather than displaying an unsupported estimate.",
+  ],
+  steps: [
+    "Select any of the 40 aircraft models in the directory.",
+    "Enter the model year and total airframe hours.",
+    "Choose the current engine-program status and paint and interior condition.",
+    "Review the illustrative screening band (when published) or submit serial details for a confidential desk appraisal.",
+  ],
+  method: [
+    {
+      heading: "What moves value beyond a screening range",
+      paragraphs: [
+        "Two aircraft of the same model and year can transact well outside any automated band. Upcoming heavy calendar inspections, landing-gear overhauls, avionics compliance, Wi-Fi upgrades, damage history, and logbook continuity often move real market value more than total hours alone.",
+        "Engine and APU program enrollment (such as JSSI, MSP, PowerAdvantage, or OEM equivalents) also matters to both buyers and lenders because it converts large unscheduled overhaul exposure into predictable hourly reserves.",
+      ],
+    },
+    {
+      heading: "Screening range vs. confidential desk appraisal",
+      paragraphs: [
+        "The online snapshot is an educational screening tool, not a formal appraisal, bid, or offer. A confidential desk review incorporates maintenance tracking status, spec sheets, photographs, and recent comparable transactions before recommending an asking price or offer strategy.",
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Which aircraft models are included in the valuation tool?",
+      answer:
+        "All 40 models in the Calder Aviation directory can be selected, spanning piston aircraft, turboprops, very light jets, light jets, midsize, super-midsize, large-cabin, and ultra-long-range jets. In-service models with a published reference band display an illustrative range; other models route directly to a confidential desk review.",
+    },
+    {
+      question: "Why do some models say confidential desk review required instead of showing a number?",
+      answer:
+        "Calder does not publish automated estimates where serial-specific equipment, avionics packages, or limited public comparables would make a generic range misleading, or where an aircraft is still in development. Requesting a desk review gives you a serial-specific assessment.",
+    },
+    {
+      question: "How much does engine program enrollment affect resale value?",
+      answer:
+        "Full enrollment on an OEM or third-party hourly engine program typically broadens the buyer pool, simplifies financing, and reduces pre-buy negotiation friction compared with un-enrolled engines approaching hot-section or overhaul intervals.",
+    },
+    {
+      question: "What records should I prepare before requesting a confidential appraisal?",
+      answer:
+        "Gather the current maintenance tracking status report (such as CAMP or equivalent), airframe and engine logbook summaries, equipment and avionics list, paint and interior dates, and any damage or major repair history.",
+    },
+    {
+      question: "Is the online snapshot a formal aircraft appraisal?",
+      answer:
+        "No. It is an illustrative screening band for initial planning. Formal valuation for a sale, acquisition, financing, or tax reporting requires a records review and comparable market analysis.",
+    },
+  ],
+  related: [
+    { href: "/insights/how-to-sell-an-aircraft-for-maximum-value", label: "How to sell an aircraft for maximum value" },
+    { href: "/insights/how-to-buy-a-private-jet-complete-guide", label: "How to buy a private jet: complete guide" },
+    { href: "/insights/aircraft-records-and-logbooks-guide", label: "Aircraft records and logbooks guide" },
+    { href: "/tools/operating-cost", label: "Operating cost calculator" },
+  ],
+};

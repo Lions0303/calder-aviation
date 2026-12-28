@@ -44,6 +44,20 @@ Because rules vary, the same aircraft purchase can have different tax outcomes d
 
 Some states do not impose a general sales tax, while others impose state tax plus local taxes. Some states cap the tax on aircraft, and some offer specific exemptions. Because these details change, buyers should confirm current rules with a qualified advisor rather than relying on general summaries.
 
+
+## Aircraft Sales and Use Tax Decision Matrix
+
+Use this summary framework to organize questions for your aviation tax advisor before signing a purchase agreement or selecting a delivery airport:
+
+| Tax Factor | Primary Trigger | Common Planning Consideration | Key Documentation to Confirm |
+| --- | --- | --- | --- |
+| **State & Local Sales Tax** | State where title transfers and the aircraft is delivered and accepted | Some states impose no general sales tax, some cap aircraft tax, and others add local surtaxes | Signed delivery receipt, bill of sale, and escrow closing statement |
+| **State Use Tax** | State where the aircraft is hangared, based, stored, or first used | Buying in a low- or no-tax state does not eliminate use tax in the home-base state | Hangar lease, flight logs, and proof of any tax paid elsewhere for credit review |
+| **Fly-Away Provisions** | Taking delivery in a state and removing the aircraft promptly | Strict removal deadlines, out-of-state registration, and non-return rules apply by state | Fly-away exemption certificate, flight plan/logbook evidence, and delivery affidavit |
+| **Interstate / Commercial Exemptions** | Qualifying Part 135 charter, commercial leasing, or interstate commerce use | Requires ongoing operational compliance, not just entity formation at closing | Operating agreement, Part 135 conformity records, and state exemption filings |
+| **Occasional / Casual Sale Rules** | Purchase from a private party vs. a registered aircraft dealer | Available only in certain states and often affected by broker involvement | Seller status confirmation and state casual-sale rules |
+| **Multi-State Basing & Credits** | Seasonal hangaring or moving an aircraft between states | Many states credit sales/use tax paid to another state, subject to state-specific rules | Proof of prior tax payment and multi-state flight-day tracking |
+
 ## Delivery Location and Fly-Away Rules
 
 Delivery location is often central to aircraft sales tax planning. Some states have rules that address aircraft delivered in the state but immediately flown out, sometimes called fly-away provisions. These rules may exempt or limit tax when specific conditions are met, such as removing the aircraft from the state within a set period and meeting documentation requirements.
