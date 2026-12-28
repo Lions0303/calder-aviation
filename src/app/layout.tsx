@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   description:
     "Calder Aviation advises principals and family offices on private aircraft acquisitions, sales, and fleet decisions, with inventory, model data, and planning tools.",
   applicationName: SITE_NAME,
+  verification: {
+    google: "7oRxAx6L5oJrZPWKOzcAx5XjbN6ed6GY8TlykAwjjpI",
+  },
   openGraph: {
     siteName: SITE_NAME,
     type: "website",
