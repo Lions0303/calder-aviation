@@ -36,22 +36,46 @@ export function SiteFooter() {
                 Comparisons
               </Link>
             </li>
+            <li>
+              <Link href="/editorial-standards" className="hover:text-gold-bright">
+                Editorial Standards
+              </Link>
+            </li>
+            <li>
+              <Link href="/contact" className="hover:text-gold-bright">
+                Contact
+              </Link>
+            </li>
           </ul>
         </div>
         <div>
           <p className="kicker">Desk</p>
           <p className="mt-4 text-sm leading-7 text-slate">
-            Confidential inquiries are reviewed by the advisory desk. Representative
-            brokerage inventory is labeled as such and is not a live MLS feed.
+            Confidential buyer and seller inquiries are reviewed by the advisory desk.
+            Representative brokerage inventory is labeled as such and is not a live MLS feed.
           </p>
-          <Link href="/tools" className="mt-4 inline-block text-sm text-gold-bright">
-            Open the tools suite
-          </Link>
+          <div className="mt-4 flex flex-col gap-2 text-sm">
+            <Link href="/contact" className="text-gold-bright hover:underline">
+              Contact the confidential desk →
+            </Link>
+            <Link href="/tools" className="text-ivory-muted hover:text-gold-bright">
+              Open the tools suite
+            </Link>
+            <a href="mailto:advisory@calderaviation.com" className="text-ivory-muted hover:text-gold-bright">
+              advisory@calderaviation.com
+            </a>
+          </div>
         </div>
       </div>
       <div className="border-t border-line px-5 py-4 text-center text-xs tracking-wide text-slate-dim">
         <p>© 2026 Calder Aviation. All rights reserved.</p>
         <nav aria-label="Legal" className="mt-2 flex flex-wrap justify-center gap-x-5 gap-y-1">
+          <Link href="/about" className="hover:text-gold-bright">
+            About
+          </Link>
+          <Link href="/editorial-standards" className="hover:text-gold-bright">
+            Editorial Standards
+          </Link>
           <Link href="/privacy" className="hover:text-gold-bright">
             Privacy Policy
           </Link>

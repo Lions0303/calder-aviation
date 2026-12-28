@@ -84,7 +84,7 @@ export default async function RoutePage({ params }: { params: Promise<{ slug: st
       url: pageUrl,
       mainEntityOfPage: pageUrl,
       datePublished: "2026-12-23",
-      dateModified: "2026-12-23",
+      dateModified: "2026-12-28",
       author: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
       publisher: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
     },
@@ -160,10 +160,83 @@ export default async function RoutePage({ params }: { params: Promise<{ slug: st
           sector is marked tight: headwinds, routing, payload, and reserves can use up a thin margin, so treat tight
           models as candidates to check carefully rather than guaranteed nonstops.
         </p>
+
+        {capable.length > 0 ? (
+          <div className="mt-6">
+            <h3 className="font-serif text-2xl text-ivory">Nonstop range comparison table</h3>
+            <p className="mt-2 text-xs uppercase tracking-[0.14em] text-slate">
+              Manufacturer-published specifications vs {formatNumber(distance)} nm great-circle sector ({from.icao} → {to.icao})
+            </p>
+            <div className="panel mt-4 overflow-x-auto">
+              <table className="w-full min-w-[760px] text-left text-sm">
+                <thead className="border-b border-line text-xs uppercase tracking-[0.14em] text-gold">
+                  <tr>
+                    <th className="px-4 py-3 font-medium">Aircraft model</th>
+                    <th className="px-4 py-3 font-medium">Class</th>
+                    <th className="px-4 py-3 font-medium">Published range</th>
+                    <th className="px-4 py-3 font-medium">Range margin</th>
+                    <th className="px-4 py-3 font-medium">Cruise speed</th>
+                    <th className="px-4 py-3 font-medium">Est. flight time</th>
+                    <th className="px-4 py-3 font-medium">Seating</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {capable.map((row) => {
+                    const speed = row.model.cruiseKtas ?? row.model.highSpeedKtas;
+                    return (
+                      <tr key={row.model.slug} className="border-b border-line/60">
+                        <td className="px-4 py-3">
+                          <Link href={`/aircraft/${row.model.slug}`} className="text-ivory hover:text-gold-bright">
+                            {row.model.name}
+                          </Link>
+                          {row.model.inDevelopment ? (
+                            <span className="ml-2 text-[0.68rem] uppercase tracking-[0.12em] text-gold-bright">
+                              In development
+                            </span>
+                          ) : null}
+                        </td>
+                        <td className="px-4 py-3 text-slate">{categoryLabel(row.model.category)}</td>
+                        <td className="px-4 py-3 text-ivory-muted">
+                          {formatNumber(row.model.rangeNm)} nm
+                          <span className="block text-xs text-slate">{rangeBasis(row.model)}</span>
+                        </td>
+                        <td className="px-4 py-3 text-ivory-muted">
+                          +{formatNumber(row.marginNm)} nm
+                          {row.tight ? (
+                            <span className="ml-2 text-xs uppercase tracking-[0.12em] text-gold">Tight</span>
+                          ) : null}
+                        </td>
+                        <td className="px-4 py-3 text-slate">
+                          {speed !== null ? `${formatNumber(speed)} ktas` : "Not published"}
+                        </td>
+                        <td className="px-4 py-3 text-slate">
+                          {row.planningHours !== null ? formatHoursMinutes(row.planningHours) : "—"}
+                        </td>
+                        <td className="px-4 py-3 text-slate">
+                          {row.model.seatingLabel ?? `${row.model.passengersTypical} typical`}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+            <div className="panel mt-4 flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:justify-between">
+              <p className="text-sm leading-7 text-ivory-muted">
+                Evaluating an acquisition or sale for {route.originCity}–{route.destinationCity} missions?
+                Request a confidential shortlist with realistic wind and payload margins.
+              </p>
+              <Link href="/contact" className="btn shrink-0">
+                Request mission brief
+              </Link>
+            </div>
+          </div>
+        ) : null}
+
         {groups.map((group) => {
           const hub = classForCategory(group.category);
           return (
-            <div key={group.category} className="mt-8">
+            <div key={group.category} className="mt-10">
               <div className="flex flex-wrap items-baseline justify-between gap-3">
                 <h3 className="font-serif text-3xl text-ivory">{classForCategory(group.category)?.name ?? categoryLabel(group.category)}</h3>
                 {hub ? (
@@ -276,9 +349,10 @@ export default async function RoutePage({ params }: { params: Promise<{ slug: st
           <h2 className="font-serif text-3xl text-ivory">Tools and guides</h2>
           <ul className="mt-4 space-y-2 text-sm leading-7">
             <li><Link href={plannerHref} className="text-gold-bright">Plan {from.code} to {to.code} in the range planner</Link></li>
+            <li><Link href="/market" className="text-gold-bright">December 2026 Market Intelligence Hub</Link></li>
             <li><Link href="/compare" className="text-gold-bright">Aircraft comparisons</Link></li>
             <li><Link href="/insights/how-to-buy-a-private-jet-complete-guide" className="text-gold-bright">How to buy a private jet: complete guide</Link></li>
-            <li><Link href="/insights/private-jet-operating-costs-by-class-2027" className="text-gold-bright">Private jet operating costs by class</Link></li>
+            <li><Link href="/editorial-standards" className="text-gold-bright">Editorial standards &amp; range methodology</Link></li>
           </ul>
         </div>
       </section>
@@ -289,11 +363,11 @@ export default async function RoutePage({ params }: { params: Promise<{ slug: st
         <p className="mt-3 text-sm leading-7 text-slate">
           Test the city pair in the{" "}
           <Link href={plannerHref} className="text-gold-bright">range planner</Link>, then contact the Calder Aviation desk or email{" "}
-          <a href="mailto:advisory@calderaviation.com" className="text-gold-bright">advisory@calderaviation.com</a> for a confidential review.
+          <a href="mailto:advisory@calderaviation.com" className="text-gold-bright">advisory@calderaviation.com</a> for a confidential buyer or seller review.
         </p>
         <div className="mt-5 flex flex-wrap gap-3">
-          <Link href={plannerHref} className="btn">Range planner</Link>
-          <Link href="/contact" className="btn-ghost btn">Contact the desk</Link>
+          <Link href="/contact" className="btn">Contact the desk</Link>
+          <Link href={plannerHref} className="btn-ghost btn">Range planner</Link>
         </div>
       </aside>
     </div>

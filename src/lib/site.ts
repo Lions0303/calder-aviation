@@ -6,8 +6,9 @@ export const SITE_TAGLINE = "Global Aircraft Acquisitions & Advisory";
 export const NAV = [
   { href: "/inventory", label: "Inventory" },
   { href: "/aircraft", label: "Aircraft" },
+  { href: "/market", label: "Market" },
   { href: "/tools", label: "Tools" },
   { href: "/insights", label: "Insights" },
   { href: "/advisory", label: "Advisory" },
-  { href: "/contact", label: "Contact" },
+  { href: "/about", label: "About" },
 ] as const;

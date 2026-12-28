@@ -39,19 +39,22 @@ export default function HomePage() {
           <div>
             <p className="kicker">Private aviation brokerage</p>
             <h1 className="mt-5 max-w-3xl font-serif text-5xl leading-[0.95] text-ivory md:text-7xl">
-              Global Aircraft Acquisitions & Advisory
+              Global Aircraft Acquisitions &amp; Advisory
             </h1>
             <p className="mt-6 max-w-xl text-base leading-8 text-ivory-muted">
               Calder Aviation represents principals, family offices, and flight departments
-              in the purchase and sale of business aircraft. The work is confidential,
-              technical, and paced to the decision rather than the listing.
+              in the purchase and sale of private aircraft across every class. The work is
+              confidential, technical, and paced to the decision rather than the listing.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/inventory" className="btn">
+              <Link href="/contact" className="btn">
+                Start a confidential inquiry
+              </Link>
+              <Link href="/inventory" className="btn-ghost btn">
                 View inventory
               </Link>
-              <Link href="/advisory" className="btn-ghost btn">
-                Advisory mandate
+              <Link href="/market" className="btn-ghost btn">
+                December 2026 market hub
               </Link>
             </div>
           </div>
@@ -134,23 +137,36 @@ export default function HomePage() {
 
       <section className="mx-auto grid max-w-7xl gap-8 px-5 py-16 lg:grid-cols-2 lg:px-8">
         <div>
-          <p className="kicker">Market intelligence</p>
+          <p className="kicker">Market intelligence · December 2026</p>
           <h2 className="mt-3 font-serif text-4xl text-ivory">{report.title}</h2>
           <p className="mt-4 text-sm leading-7 text-slate">{report.dek}</p>
-          <Link href={`/insights/${report.slug}`} className="btn mt-6">
-            Read the outlook
-          </Link>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link href="/market" className="btn">
+              Open market hub
+            </Link>
+            <Link href={`/insights/${report.slug}`} className="btn-ghost btn">
+              Read the outlook
+            </Link>
+          </div>
         </div>
         <div className="panel p-6">
-          <p className="kicker">Directory</p>
+          <p className="kicker">Directory &amp; methodology</p>
           <p className="mt-3 font-serif text-3xl text-ivory">{aircraftModels.length} aircraft models</p>
           <p className="mt-3 text-sm leading-7 text-slate">
-            Range, cabin, cruise speed, operating cost, and typical pre-owned value for the
-            aircraft most often considered by private buyers.
+            Manufacturer-published range, cabin, cruise speed, and planning benchmarks from piston
+            aircraft through ultra-long-range jets, backed by documented sourcing standards.
           </p>
-          <Link href="/aircraft" className="mt-5 inline-block text-sm text-gold-bright">
-            Open the model directory
-          </Link>
+          <div className="mt-5 flex flex-wrap gap-5 text-sm">
+            <Link href="/aircraft" className="text-gold-bright hover:underline">
+              Open the model directory
+            </Link>
+            <Link href="/about" className="text-gold-bright hover:underline">
+              About Calder Aviation
+            </Link>
+            <Link href="/editorial-standards" className="text-gold-bright hover:underline">
+              Editorial standards
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -161,10 +177,23 @@ export default function HomePage() {
             <h2 className="mt-3 max-w-2xl font-serif text-4xl text-ivory">
               Begin with the mission, not the brochure.
             </h2>
+            <p className="mt-3 max-w-2xl text-sm leading-7 text-slate">
+              Acquiring an aircraft, preparing a discreet sale, or reviewing fleet options? Reach
+              the desk confidentially or write to{" "}
+              <a href="mailto:advisory@calderaviation.com" className="text-gold-bright">
+                advisory@calderaviation.com
+              </a>
+              .
+            </p>
           </div>
-          <Link href="/contact" className="btn">
-            Contact the desk
-          </Link>
+          <div className="flex flex-wrap gap-3">
+            <Link href="/contact" className="btn">
+              Contact the desk
+            </Link>
+            <Link href="/advisory" className="btn-ghost btn">
+              Advisory mandates
+            </Link>
+          </div>
         </div>
       </section>
     </>

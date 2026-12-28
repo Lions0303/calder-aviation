@@ -9,8 +9,22 @@ import { routes } from "@/data/routes";
 import { comparisons } from "@/data/comparisons";
 import { SITE_URL } from "@/lib/site";
 
-/** Tool pages with later content updates than the rest of the tools. */
-const TOOLS_UPDATED_2026_12_25: string[] = ["/tools/range-planner", "/tools/operating-cost", "/tools/compare"];
+/** Static routes added or updated on 2026-12-28. */
+const STATIC_UPDATED_2026_12_28: string[] = [
+  "",
+  "/about",
+  "/editorial-standards",
+  "/market",
+  "/compare",
+];
+
+/** Tool pages updated on 2026-12-28. */
+const TOOLS_UPDATED_2026_12_28: string[] = [
+  "/tools/valuation",
+  "/tools/range-planner",
+  "/tools/operating-cost",
+  "/tools/compare",
+];
 
 /** Model pages with corrected cabin dimensions. */
 const MODELS_UPDATED_2026_12_25 = ["gulfstream-g280", "gulfstream-g550"];
@@ -28,6 +42,9 @@ function absoluteUrl(path: string): string {
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "",
+    "/about",
+    "/editorial-standards",
+    "/market",
     "/inventory",
     "/aircraft",
     "/tools",
@@ -41,9 +58,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/disclosure",
   ].map((path) => ({
     url: absoluteUrl(path),
-    lastModified: new Date("2026-12-23"),
+    lastModified: new Date(STATIC_UPDATED_2026_12_28.includes(path) ? "2026-12-28" : "2026-12-23"),
     changeFrequency: "weekly" as const,
-    priority: path === "" ? 1 : 0.8,
+    priority: path === "" ? 1 : path === "/market" ? 0.9 : 0.8,
   }));
 
   return [
@@ -68,7 +85,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...routes.map((route) => ({
       url: absoluteUrl(`/routes/${route.slug}`),
-      lastModified: new Date("2026-12-23"),
+      lastModified: new Date("2026-12-28"),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
@@ -80,18 +97,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...tools.map((tool) => ({
       url: absoluteUrl(tool.href),
-      lastModified: new Date(TOOLS_UPDATED_2026_12_25.includes(tool.href) ? "2026-12-25" : "2026-12-23"),
+      lastModified: new Date(TOOLS_UPDATED_2026_12_28.includes(tool.href) ? "2026-12-28" : "2026-12-23"),
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
     ...insights
       .filter((article) => !CONSOLIDATED_INSIGHT_SLUGS.includes(article.slug))
       .map((article) => ({
-      url: absoluteUrl(`/insights/${article.slug}`),
-      lastModified: new Date(article.date),
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    })),
+        url: absoluteUrl(`/insights/${article.slug}`),
+        lastModified: new Date(article.date),
+        changeFrequency: "monthly" as const,
+        priority: 0.6,
+      })),
     ...cornerstoneCatalog.map((article) => ({
       url: absoluteUrl(`/insights/${article.slug}`),
       lastModified: new Date("2026-12-23"),

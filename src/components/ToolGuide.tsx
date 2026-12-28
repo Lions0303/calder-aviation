@@ -49,6 +49,32 @@ export function ToolGuide({ guide, children }: { guide: ToolGuideContent; childr
           ))}
         </div>
       </section>
+      <aside className="panel mt-14 p-6">
+        <p className="kicker">Confidential advisory desk</p>
+        <h2 className="mt-3 font-serif text-3xl text-ivory">
+          Move from screening figures to a real aircraft decision
+        </h2>
+        <p className="mt-3 max-w-3xl text-sm leading-7 text-slate">
+          Planning tools provide orientation using manufacturer-published figures and illustrative
+          inputs. For a confidential buyer mandate, discreet seller valuation, or serial-number
+          diligence, contact the Calder Aviation desk or email{" "}
+          <a href="mailto:advisory@calderaviation.com" className="text-gold-bright">
+            advisory@calderaviation.com
+          </a>
+          .
+        </p>
+        <div className="mt-5 flex flex-wrap gap-3">
+          <Link href="/contact" className="btn">
+            Contact the advisory desk
+          </Link>
+          <Link href="/market" className="btn-ghost btn">
+            Market intelligence hub
+          </Link>
+          <Link href="/editorial-standards" className="btn-ghost btn">
+            Data methodology
+          </Link>
+        </div>
+      </aside>
       <section className="mt-14">
         <h2 className="font-serif text-2xl text-ivory">Related</h2>
         <ul className="mt-4 grid gap-2 text-sm">
@@ -57,6 +83,9 @@ export function ToolGuide({ guide, children }: { guide: ToolGuideContent; childr
               <Link href={link.href} className="text-gold hover:text-gold-bright">{link.label}</Link>
             </li>
           ))}
+          <li>
+            <Link href="/about" className="text-gold hover:text-gold-bright">About Calder Aviation</Link>
+          </li>
         </ul>
       </section>
     </div>

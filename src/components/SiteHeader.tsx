@@ -62,6 +62,13 @@ export function SiteHeader() {
                 {item.label}
               </Link>
             ))}
+            <Link
+              href="/contact"
+              className="text-sm uppercase tracking-[0.16em] text-gold-bright"
+              onClick={() => setOpen(false)}
+            >
+              Confidential desk
+            </Link>
           </div>
         </nav>
       ) : null}
