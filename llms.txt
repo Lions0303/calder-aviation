@@ -9,7 +9,12 @@
 - Cost and value figures are illustrative planning figures, not quotes, appraisals, or transaction data.
 - Aircraft marked "In development" are not yet in service, and their published figures can change.
 - Calder Aviation makes no claims about its own transaction history.
+- Editorial standards & methodology: https://calderaviation.com/editorial-standards/
 - Full disclosure: https://calderaviation.com/disclosure/
+
+## Market intelligence
+
+- [December 2026 Aircraft Market Intelligence Hub](https://calderaviation.com/market/): Dated buyer/seller evaluation framework, planning tools, class hubs, and tax/pre-buy/escrow guides
 
 ## Aircraft classes
 
@@ -140,8 +145,10 @@
 - [Los Angeles to Las Vegas](https://calderaviation.com/routes/los-angeles-to-las-vegas-private-jet/)
 - [San Francisco to Los Angeles](https://calderaviation.com/routes/san-francisco-to-los-angeles-private-jet/)
 
-## Company
+## Company & methodology
 
+- [About Calder Aviation](https://calderaviation.com/about/): Mission-first aircraft acquisitions, discreet sales, and fleet advisory across all classes
+- [Editorial Standards & Data Methodology](https://calderaviation.com/editorial-standards/): OEM specification sourcing, route range math, tool assumptions, and review cadence
 - [Advisory services](https://calderaviation.com/advisory/)
 - [Contact](https://calderaviation.com/contact/)
 - [Disclosure](https://calderaviation.com/disclosure/)
