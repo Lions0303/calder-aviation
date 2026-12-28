@@ -69,6 +69,8 @@
 - [Gulfstream G400](https://calderaviation.com/aircraft/gulfstream-g400/): Large-cabin (heavy) jets. In development, not yet in service
 - [Cessna Citation Sovereign+](https://calderaviation.com/aircraft/cessna-citation-sovereign-plus/): Midsize jets
 - [Hawker 900XP](https://calderaviation.com/aircraft/hawker-900xp/): Midsize jets
+- [Cessna Citation CJ3+](https://calderaviation.com/aircraft/cessna-citation-cj3-plus/): Light jets
+- [Cessna Citation Ascend](https://calderaviation.com/aircraft/cessna-citation-ascend/): Midsize jets
 
 ## Aircraft comparisons
 
