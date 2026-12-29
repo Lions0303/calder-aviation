@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Faircraft\u002F[slug]","\u002Faircraft\u002Fclass\u002F[class]","\u002Fcompare\u002F[slug]","\u002Finsights\u002F[slug]","\u002Finventory\u002F[slug]","\u002Froutes\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
