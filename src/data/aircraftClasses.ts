@@ -170,6 +170,7 @@ export const aircraftClasses: AircraftClass[] = [
       "bombardier-challenger-650": "Heavy jet with a wide cabin and a published 4,000 nm range, often used for corporate shuttles.",
       "gulfstream-g400": "Large-cabin Gulfstream in development and not yet in service, with a published 4,200 nm range that remains preliminary.",
       "dassault-falcon-2000lxs": "Large-cabin twin with a published 4,000 nm range and Dassault short-field performance.",
+      "dassault-falcon-900lx": "Intercontinental large-cabin trijet with EASy II avionics, short-field access, and a published 4,750 nm range at long-range cruise.",
       "bombardier-global-5500": "Global cabin with Pearl 15 engines and a published maximum range of 5,900 nm, the shorter-range sibling of the Global 6500.",
     },
     faqs: [
@@ -181,7 +182,7 @@ export const aircraftClasses: AircraftClass[] = [
       {
         question: "Which large-cabin jets are in the Calder aircraft directory?",
         answer:
-          "The directory lists the Bombardier Global 5500, Gulfstream G500, Dassault Falcon 6X, Gulfstream G400, Bombardier Challenger 650, and Dassault Falcon 2000LXS in the heavy category that this hub covers. The G400 is in development and not yet in service.",
+          "The directory lists the Bombardier Global 5500, Gulfstream G500, Dassault Falcon 6X, Dassault Falcon 900LX, Gulfstream G400, Bombardier Challenger 650, and Dassault Falcon 2000LXS in the heavy category that this hub covers. The G400 is in development and not yet in service.",
       },
       {
         question: "Can a large-cabin jet fly across the Atlantic nonstop?",
@@ -600,6 +601,8 @@ export const aircraftClasses: AircraftClass[] = [
         "Single-engine turboprop with a pressurized cabin, a standard cargo door, and a published range of about 1,800 nm.",
       "beechcraft-king-air-360":
         "Twin-engine turboprop flagship with autothrottles, the Pro Line Fusion flight deck, and a published range of about 1,800 nm.",
+      "beechcraft-king-air-260":
+        "Twin-engine turboprop with standard ThrustSense autothrottles, Collins Pro Line Fusion avionics, and a published 1,720 nm maximum range.",
       "daher-tbm-960":
         "Single-engine turboprop aimed at owner-pilots, with a published maximum range of 1,730 nm, a maximum cruise speed of 330 kts, and HomeSafe emergency autoland.",
     },
@@ -612,7 +615,7 @@ export const aircraftClasses: AircraftClass[] = [
       {
         question: "Which turboprops are in the Calder aircraft directory?",
         answer:
-          "The directory lists the Pilatus PC-12 NGX, the Beechcraft King Air 360, and the Daher TBM 960 in the turboprop category that this hub covers.",
+          "The directory lists the Pilatus PC-12 NGX, the Beechcraft King Air 360, the Beechcraft King Air 260, and the Daher TBM 960 in the turboprop category that this hub covers.",
       },
       {
         question: "Should I choose a single-engine or twin-engine turboprop?",

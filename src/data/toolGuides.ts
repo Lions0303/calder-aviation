@@ -201,11 +201,11 @@ export const compareGuide: ToolGuideContent = {
 export const valuationGuide: ToolGuideContent = {
   heading: "How the valuation snapshot works",
   intro: [
-    "This tool covers all 42 aircraft models in the Calder Aviation directory. For in-service models with a published reference band, it produces an illustrative screening range adjusted for model year, total airframe hours, engine-program enrollment, and paint and interior condition.",
+    "This tool covers all 44 aircraft models in the Calder Aviation directory. For in-service models with a published reference band, it produces an illustrative screening range adjusted for model year, total airframe hours, engine-program enrollment, and paint and interior condition.",
     "For piston aircraft, very light jets, newer models without an automated band, or aircraft still in development, the tool routes directly to a confidential desk review rather than displaying an unsupported estimate.",
   ],
   steps: [
-    "Select any of the 42 aircraft models in the directory.",
+    "Select any of the 44 aircraft models in the directory.",
     "Enter the model year and total airframe hours.",
     "Choose the current engine-program status and paint and interior condition.",
     "Review the illustrative screening band (when published) or submit serial details for a confidential desk appraisal.",
@@ -229,7 +229,7 @@ export const valuationGuide: ToolGuideContent = {
     {
       question: "Which aircraft models are included in the valuation tool?",
       answer:
-        "All 42 models in the Calder Aviation directory can be selected, spanning piston aircraft, turboprops, very light jets, light jets, midsize, super-midsize, large-cabin, and ultra-long-range jets. In-service models with a published reference band display an illustrative range; other models route directly to a confidential desk review.",
+        "All 44 models in the Calder Aviation directory can be selected, spanning piston aircraft, turboprops, very light jets, light jets, midsize, super-midsize, large-cabin, and ultra-long-range jets. In-service models with a published reference band display an illustrative range; other models route directly to a confidential desk review.",
     },
     {
       question: "Why do some models say confidential desk review required instead of showing a number?",

@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
   "Market Valuation Snapshot",
-  "Illustrative private aircraft market value range and confidential desk appraisal coverage across all 42 directory models, based on year, hours, engine program, and condition.",
+  "Illustrative private aircraft market value range and confidential desk appraisal coverage across all 44 directory models, based on year, hours, engine program, and condition.",
   "/tools/valuation",
 );
 

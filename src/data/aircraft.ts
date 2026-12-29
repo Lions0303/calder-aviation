@@ -1756,6 +1756,78 @@ export const aircraftModels: AircraftModel[] = [
     specNote:
       "Specifications are Textron Aviation published figures from the Citation Ascend product page: 4 passenger range 1,940 nm (four-passenger mission at high-speed cruise with NBAA IFR reserves and a 100 nm alternate), maximum cruise speed 441 ktas, maximum limit speed Mach 0.75, takeoff field length 3,800 ft, landing distance 3,180 ft, maximum operating altitude 45,000 ft, cabin interior height 60 in (68 in optional), 66 in wide, and 18 ft 6 in long, maximum passengers 12, and baggage capacity 90.2 cu ft. Performance data are based on standard conditions. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
   },
+  {
+    slug: "dassault-falcon-900lx",
+    name: "Dassault Falcon 900LX",
+    manufacturer: "Dassault",
+    category: "Heavy",
+    rangeNm: 4750,
+    rangeLabel: "LRC range (6 pax, NBAA IFR)",
+    cruiseKtas: null,
+    highSpeedKtas: null,
+    maxMach: 0.87,
+    cabinHeightFt: 6.17,
+    cabinWidthFt: 7.67,
+    cabinLengthFt: 33.17,
+    passengersTypical: 12,
+    passengersMax: 14,
+    seatingLabel: "Up to 14 passengers",
+    baggageCuFt: 127,
+    engines: "Three Honeywell TFE731-60",
+    avionics: "EASy II flight deck (Honeywell Primus Epic)",
+    overview:
+      "The Falcon 900LX is an intercontinental large-cabin trijet developed from the Falcon 900 family with High-Mach Blended Winglets, three Honeywell TFE731-60 engines, and Dassault's EASy II flight deck. Dassault Aviation publishes a range of 4,750 nm at long-range cruise with six passengers and NBAA IFR reserves, a maximum operating speed of Mach 0.87 (typical cruise Mach 0.80), a takeoff distance of 5,360 ft at sea level ISA MTOW, a 2,415 ft FAR 91 landing distance, and a three-zone cabin seating up to 14 passengers. Certified in 2010 and modernized in 2016, the Falcon 900LX is in service and widely traded on the pre-owned market.",
+    cabinHighlights: [
+      "Three-zone cabin 74 in (6 ft 2 in) high, 92 in (7 ft 8 in) wide, and 33 ft 2 in long (1,264 cu ft)",
+      "Seating for up to 14 passengers with berthable seating options",
+      "Baggage volume of 127 cu ft",
+      "EASy II flight deck with available FalconEye Combined Vision System",
+    ],
+    acquisitionNotes: [
+      "Confirm Honeywell TFE731-60 engine program enrollment and status across all three engines, plus APU program coverage.",
+      "Review C-check cycle status (1C/2C/3C inspections), structural inspection history, and complete airframe logbook continuity.",
+      "Verify EASy II certification level, FANS 1/A+, CPDLC, and whether FalconEye Combined Vision System or cabin connectivity upgrades are installed.",
+      "Distinguish early 900LX deliveries from 2016-and-later modernized interiors, soundproofing, and FalconCabin HD+ installations before the pre-buy.",
+    ],
+    specNote:
+      "Specifications are Dassault Aviation published figures from the official Falcon 900LX Backgrounder (dassaultfalcon.com, June 2020): range 4,750 nm at LRC (6 pax, 2 crew, NBAA IFR reserves), MMO Mach 0.84/0.87 (typical cruise Mach 0.80), takeoff distance 5,360 ft (SL-ISA, MTOW), landing distance 2,415 ft (FAR 91, 6 pax, SL, NBAA IFR reserves), approach speed 110 kias, maximum certified altitude 51,000 ft, three Honeywell TFE731-60 engines (5,000 lb thrust each), EASy II flight deck with Honeywell Primus Epic, cabin 74 in high, 92 in wide, and 33 ft 2 in long (1,264 cu ft), up to 14 passengers, and 127 cu ft baggage volume. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
+  {
+    slug: "beechcraft-king-air-260",
+    name: "Beechcraft King Air 260",
+    manufacturer: "Textron Aviation",
+    category: "Turboprop",
+    rangeNm: 1720,
+    rangeLabel: "Maximum range",
+    cruiseKtas: null,
+    highSpeedKtas: 310,
+    maxMach: null,
+    cabinHeightFt: 4.75,
+    cabinWidthFt: 4.5,
+    cabinLengthFt: 16.67,
+    passengersTypical: 7,
+    passengersMax: 9,
+    seatingLabel: "Up to 9 occupants",
+    baggageCuFt: 55.3,
+    engines: "Two Pratt & Whitney Canada PT6A-52 (850 shp)",
+    avionics: "Collins Aerospace Pro Line Fusion",
+    overview:
+      "The Beechcraft King Air 260 is Textron Aviation's current mid-series twin-engine turboprop, pairing two Pratt & Whitney Canada PT6A-52 engines with Collins Aerospace Pro Line Fusion touchscreen avionics, standard IS&S ThrustSense autothrottles, digital pressurization, and multi-scan weather radar. Textron Aviation publishes a maximum range of 1,720 nm, a maximum cruise speed of 310 ktas, a takeoff distance of 2,111 ft, a maximum operating altitude of 35,000 ft, and seating for up to nine occupants. Certified and in service, the King Air 260 is frequently compared with the larger King Air 360 and single-engine turboprops such as the Pilatus PC-12 NGX.",
+    cabinHighlights: [
+      "Square-oval pressurized cabin 57 in high, 54 in wide, and 16 ft 8 in long",
+      "Maximum seating for 9 occupants with club seating and CoolView windows",
+      "Baggage capacity of 55.3 cu ft (550 lb)",
+      "Standard IS&S ThrustSense autothrottle, digital pressurization, and Collins Pro Line Fusion avionics",
+    ],
+    acquisitionNotes: [
+      "Review Pratt & Whitney Canada PT6A-52 hot-section and overhaul status, engine program enrollment, and Hartzell 4-blade composite propeller records.",
+      "Verify Collins Pro Line Fusion software loads, IS&S ThrustSense autothrottle records, and optional connectivity or SiriusXM weather equipment.",
+      "Inspect landing gear, airframe corrosion history, unimproved-strip operating history, and airworthiness directive compliance.",
+      "Compare cabin length and useful load (3,760 lb) against the King Air 360 and single-engine turboprops for your typical passenger count and runway length.",
+    ],
+    specNote:
+      "Specifications are Textron Aviation published figures from the live Beechcraft King Air 260 product page (beechcraft.txtav.com/en/king-air-260): maximum range 1,720 nm, maximum cruise speed 310 ktas, takeoff distance 2,111 ft, landing distance 2,845 ft, maximum operating altitude 35,000 ft, maximum climb rate 2,437 fpm, useful load 3,760 lb, MTOW 12,500 lb, two Pratt & Whitney Canada PT6A-52 engines (850 shp each) with Hartzell 4-blade composite propellers, Collins Aerospace Pro Line Fusion avionics with IS&S ThrustSense autothrottle, cabin 57 in high, 54 in wide, and 16 ft 8 in long, maximum occupants 9, and baggage capacity 55.3 cu ft (550 lb). Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+  },
 ];
 
 export function getAircraft(slug: string): AircraftModel | undefined {
