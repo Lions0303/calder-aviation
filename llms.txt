@@ -71,6 +71,8 @@
 - [Hawker 900XP](https://calderaviation.com/aircraft/hawker-900xp/): Midsize jets
 - [Cessna Citation CJ3+](https://calderaviation.com/aircraft/cessna-citation-cj3-plus/): Light jets
 - [Cessna Citation Ascend](https://calderaviation.com/aircraft/cessna-citation-ascend/): Midsize jets
+- [Dassault Falcon 900LX](https://calderaviation.com/aircraft/dassault-falcon-900lx/): Large-cabin (heavy) jets
+- [Beechcraft King Air 260](https://calderaviation.com/aircraft/beechcraft-king-air-260/): Turboprops
 
 ## Aircraft comparisons
 
