@@ -1828,6 +1828,82 @@ export const aircraftModels: AircraftModel[] = [
     specNote:
       "Specifications are Textron Aviation published figures from the live Beechcraft King Air 260 product page (beechcraft.txtav.com/en/king-air-260): maximum range 1,720 nm, maximum cruise speed 310 ktas, takeoff distance 2,111 ft, landing distance 2,845 ft, maximum operating altitude 35,000 ft, maximum climb rate 2,437 fpm, useful load 3,760 lb, MTOW 12,500 lb, two Pratt & Whitney Canada PT6A-52 engines (850 shp each) with Hartzell 4-blade composite propellers, Collins Aerospace Pro Line Fusion avionics with IS&S ThrustSense autothrottle, cabin 57 in high, 54 in wide, and 16 ft 8 in long, maximum occupants 9, and baggage capacity 55.3 cu ft (550 lb). Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
   },
+  {
+    slug: "beechcraft-king-air-350i",
+    name: "Beechcraft King Air 350i",
+    manufacturer: "Textron Aviation",
+    category: "Turboprop",
+    rangeNm: 1792,
+    rangeLabel: "Maximum range",
+    cruiseKtas: null,
+    highSpeedKtas: 312,
+    maxMach: null,
+    cabinHeightFt: 4.75,
+    cabinWidthFt: 4.5,
+    cabinLengthFt: 19.5,
+    passengersTypical: 11,
+    passengersMax: 11,
+    seatingLabel: "Up to 11 passengers",
+    baggageCuFt: 71,
+    engines: "Pratt & Whitney Canada PT6A-60A (1,050 shp)",
+    avionics: "Rockwell Collins Pro Line 21",
+    overview: "The Beechcraft King Air 350i is a turboprop equipped with Rockwell Collins Pro Line 21 avionics and Pratt & Whitney Canada PT6A-60A engines. On its product page archived in April 2015, Textron lists a maximum range of 1,792 nm, a maximum cruise speed of 312 ktas, a takeoff field length of 3,300 ft, and a maximum of 11 passengers. The King Air 350i is an in-service, pre-owned aircraft. Textron lists a cabin length of 19 ft 6 in, compared with 16 ft 8 in for the King Air 250.",
+    cabinHighlights: [
+      "Squared-oval cabin 57 in high, 54 in wide, and 19 ft 6 in long",
+      "Maximum of 11 passengers",
+      "Baggage capacity of 71 cu ft (1,150 lb)",
+      "LED lighting at each seat; Venue entertainment system with a 15-inch swing-out HD monitor described in Textron's 2015 product page"
+    ],
+    acquisitionNotes: [
+      "Review Pratt & Whitney Canada PT6A-60A hot-section and overhaul records, propeller records, and any engine program terms.",
+      "Confirm the installed flight deck configuration, including whether the aircraft has a single or dual flight management system, and review records for later avionics upgrades.",
+      "Check the current seating configuration, landing gear status, corrosion history, and airworthiness directive compliance.",
+      "Compare cabin length and baggage capacity with the King Air 250, King Air 260, and King Air 360 for the number of passengers you usually carry."
+    ],
+    specNote: "Specifications are from Textron Aviation's Beechcraft King Air 350i product page, archived by the Internet Archive on April 26, 2015: maximum range 1,792 nm, maximum cruise speed 312 ktas, takeoff field length 3,300 ft, landing distance 2,692 ft, maximum operating altitude 35,000 ft, useful load 5,060 lb, maximum takeoff weight 15,000 lb, maximum passengers 11, cabin 57 in high, 54 in wide, and 19 ft 6 in long, and baggage 71 cu ft (1,150 lb). Textron lists the model as single-pilot certified. Later publications and individual aircraft configurations may differ; confirm the figures for a specific aircraft. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+    specSource: {
+      url: "https://web.archive.org/web/20150426164057/http://beechcraft.txtav.com/en/king-air-350i",
+      label: "Textron Aviation King Air 350i product page (archived April 2015)"
+    }
+  },
+  {
+    slug: "beechcraft-king-air-250",
+    name: "Beechcraft King Air 250",
+    manufacturer: "Textron Aviation",
+    category: "Turboprop",
+    rangeNm: 1726,
+    rangeLabel: "Maximum range",
+    cruiseKtas: null,
+    highSpeedKtas: 310,
+    maxMach: null,
+    cabinHeightFt: 4.75,
+    cabinWidthFt: 4.5,
+    cabinLengthFt: 16.67,
+    passengersTypical: 10,
+    passengersMax: 10,
+    seatingLabel: "Up to 10 passengers",
+    baggageCuFt: 55,
+    engines: "Pratt & Whitney Canada PT6A-52 (850 shp)",
+    avionics: "Rockwell Collins Pro Line Fusion (as listed by Textron in 2016)",
+    overview: "The Beechcraft King Air 250 is a turboprop powered by Pratt & Whitney Canada PT6A-52 engines. On its product page archived in January 2016, Textron Aviation lists a maximum range of 1,726 nm, a maximum cruise speed of 310 ktas, a takeoff distance of 2,111 ft, and a maximum of 10 passengers for the standard King Air 250. The same page lists separate specifications for the enhanced-payload King Air 250 EP. The King Air 250 is an in-service, pre-owned aircraft.",
+    cabinHighlights: [
+      "Square-oval cabin 57 in high, 54 in wide, and 16 ft 8 in long",
+      "Maximum of 10 passengers, with club seating and work tables",
+      "Baggage capacity of 55 cu ft (550 lb)",
+      "Seats that track laterally, swivel, and recline"
+    ],
+    acquisitionNotes: [
+      "Determine whether the aircraft is a standard King Air 250 or a King Air 250 EP. Textron's 2016 page lists a maximum takeoff weight of 12,500 lb for the standard model and 13,420 lb for the EP, whose listed maximum range is 1,757 nm.",
+      "Verify the installed avionics against the aircraft records; the Pro Line Fusion flight deck described here is the configuration Textron listed in January 2016.",
+      "Review Pratt & Whitney Canada PT6A-52 hot-section and overhaul records, propeller records, landing gear status, and airworthiness directive compliance.",
+      "Check the current weight and balance and equipment list, and compare the aircraft with the King Air 260 and the longer-cabin King Air 350i."
+    ],
+    specNote: "Specifications are for the standard King Air 250 from Textron Aviation's Beechcraft King Air 250 product page, archived by the Internet Archive on January 23, 2016: maximum range 1,726 nm, maximum cruise speed 310 ktas, takeoff distance 2,111 ft, landing distance 2,845 ft, maximum operating altitude 35,000 ft, useful load 3,760 lb, maximum takeoff weight 12,500 lb, maximum passengers 10, cabin 57 in high, 54 in wide, and 16 ft 8 in long, and baggage 55 cu ft (550 lb). Textron lists the model as single-pilot certified. The King Air 250 EP has different published weights and performance. Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+    specSource: {
+      url: "https://web.archive.org/web/20160123214453/http://beechcraft.txtav.com/en/king-air-250",
+      label: "Textron Aviation King Air 250 product page (archived January 2016)"
+    }
+  },
 ];
 
 export function getAircraft(slug: string): AircraftModel | undefined {

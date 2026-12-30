@@ -603,6 +603,10 @@ export const aircraftClasses: AircraftClass[] = [
         "Twin-engine turboprop flagship with autothrottles, the Pro Line Fusion flight deck, and a published range of about 1,800 nm.",
       "beechcraft-king-air-260":
         "Twin-engine turboprop with standard ThrustSense autothrottles, Collins Pro Line Fusion avionics, and a published 1,720 nm maximum range.",
+      "beechcraft-king-air-350i":
+        "Pre-owned turboprop with a 19 ft 6 in cabin, seating for up to 11 passengers, and a published 1,792 nm maximum range.",
+      "beechcraft-king-air-250":
+        "Pre-owned turboprop with a 16 ft 8 in cabin, seating for up to 10 passengers, and a published 1,726 nm maximum range.",
       "daher-tbm-960":
         "Single-engine turboprop aimed at owner-pilots, with a published maximum range of 1,730 nm, a maximum cruise speed of 330 kts, and HomeSafe emergency autoland.",
     },
@@ -615,7 +619,7 @@ export const aircraftClasses: AircraftClass[] = [
       {
         question: "Which turboprops are in the Calder aircraft directory?",
         answer:
-          "The directory lists the Pilatus PC-12 NGX, the Beechcraft King Air 360, the Beechcraft King Air 260, and the Daher TBM 960 in the turboprop category that this hub covers.",
+          "The directory lists the Pilatus PC-12 NGX, the Beechcraft King Air 360, the Beechcraft King Air 350i, the Beechcraft King Air 260, the Beechcraft King Air 250, and the Daher TBM 960 in the turboprop category that this hub covers.",
       },
       {
         question: "Should I choose a single-engine or twin-engine turboprop?",

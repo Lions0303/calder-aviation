@@ -17,6 +17,9 @@ const SHORT_NAMES: Record<string, string> = {
   "cessna-citation-cj4-gen2": "Citation CJ4 Gen2",
   "cessna-citation-m2-gen2": "Citation M2 Gen2",
   "beechcraft-king-air-360": "King Air 360",
+  "beechcraft-king-air-350i": "King Air 350i",
+  "beechcraft-king-air-250": "King Air 250",
+  "beechcraft-king-air-260": "King Air 260",
   "beechcraft-bonanza-g36": "Bonanza G36",
   "beechcraft-baron-g58": "Baron G58",
   "hondajet-elite-ii": "HondaJet Elite II",
@@ -307,7 +310,15 @@ export function relatedGuides(model: AircraftModel): RelatedLink[] {
       const b = getAircraft(c.bSlug);
       return { href: "/compare/" + c.slug, label: (a?.name ?? c.aSlug) + " vs " + (b?.name ?? c.bSlug) };
     });
+  const kingAirs = ["beechcraft-king-air-360", "beechcraft-king-air-350i", "beechcraft-king-air-260", "beechcraft-king-air-250"];
+  const familyLinks: RelatedLink[] = kingAirs.includes(model.slug)
+    ? kingAirs.filter((slug) => slug !== model.slug).flatMap((slug) => {
+        const other = getAircraft(slug);
+        return other ? [{ href: "/aircraft/" + slug, label: other.name }] : [];
+      })
+    : [];
   const links: RelatedLink[] = [
+    ...familyLinks,
     ...comparisons,
     ...newComparisons,
     ...CORE_GUIDES.filter((g) => live.has(g.href.replace("/insights/", ""))),

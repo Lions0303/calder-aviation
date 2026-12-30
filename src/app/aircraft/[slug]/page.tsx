@@ -295,6 +295,14 @@ export default async function AircraftModelPage({ params }: { params: Promise<{ 
         {model.specNote ??
           "Range figures follow manufacturer NBAA IFR publications where available. Operating costs assume $6.75 per gallon and a managed-aircraft cost structure. Market values are typical ranges for orientation, not appraisals."}
       </p>
+      {model.specSource ? (
+        <p className="mt-3 text-sm leading-7 text-slate">
+          Manufacturer source:{" "}
+          <a href={model.specSource.url} className="text-gold-bright underline" rel="noopener noreferrer">
+            {model.specSource.label}
+          </a>
+        </p>
+      ) : null}
     </div>
   );
 }
