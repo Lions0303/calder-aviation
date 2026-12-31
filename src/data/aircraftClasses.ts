@@ -641,6 +641,8 @@ export const aircraftClasses: AircraftClass[] = [
       { href: "/aircraft", label: "Aircraft model directory" },
       { href: "/aircraft/class/piston-aircraft", label: "Piston aircraft" },
       { href: "/aircraft/class/very-light-jets", label: "Very light jets" },
+      { href: "/compare/beechcraft-king-air-360-vs-beechcraft-king-air-260", label: "Beechcraft King Air 360 vs Beechcraft King Air 260" },
+      { href: "/compare/beechcraft-king-air-350i-vs-beechcraft-king-air-250", label: "Beechcraft King Air 350i vs Beechcraft King Air 250" },
       { href: "/insights/pilatus-pc-12-ngx-vs-beechcraft-king-air-360", label: "Pilatus PC-12 NGX vs Beechcraft King Air 360" },
       { href: "/insights/how-to-sell-an-aircraft-for-maximum-value", label: "How to sell an aircraft for maximum value" },
       { href: "/insights/aircraft-records-and-logbooks-guide", label: "Aircraft records and logbooks guide" },

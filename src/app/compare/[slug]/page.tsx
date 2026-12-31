@@ -106,6 +106,17 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
     { label: "Engines", a: a.engines, b: b.engines },
     { label: "Avionics", a: a.avionics, b: b.avionics },
   ];
+  if (item.extraRows) {
+    const verifiedSpeed = (model: AircraftModel) =>
+      model.highSpeedKtas !== null ? `${formatNumber(model.highSpeedKtas)} kt maximum cruise` : speed(model);
+    const exactBaggage = (model: AircraftModel) =>
+      model.baggageCuFt !== null ? `${formatNumber(model.baggageCuFt, 1)} cu ft` : baggage(model);
+    rows.forEach((row, index) => {
+      if (row.label === "Cruise speed") rows[index] = { label: row.label, a: verifiedSpeed(a), b: verifiedSpeed(b) };
+      if (row.label === "Baggage") rows[index] = { label: row.label, a: exactBaggage(a), b: exactBaggage(b) };
+    });
+    rows.push(...item.extraRows);
+  }
 
   const graph = [
     {
@@ -115,8 +126,8 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
       description: item.metaDescription,
       url: pageUrl,
       mainEntityOfPage: pageUrl,
-      datePublished: "2026-12-23",
-      dateModified: "2026-12-23",
+      datePublished: item.published ?? "2026-12-23",
+      dateModified: item.published ?? "2026-12-23",
       author: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
       publisher: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
       about: [a, b].map((model) => ({ "@type": "Product", name: model.name, url: `${SITE_URL}/aircraft/${model.slug}/` })),
@@ -191,6 +202,19 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
         </div>
       </section>
 
+      {item.sources ? (
+        <section className="mt-6 max-w-3xl text-sm leading-7 text-slate">
+          <h2 className="font-serif text-2xl text-ivory">Manufacturer sources</h2>
+          <ul className="mt-2 list-disc pl-5">
+            {item.sources.map((source) => (
+              <li key={source.url}>
+                <a href={source.url} className="text-gold-bright underline" rel="noopener noreferrer">{source.label}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
       <section className="mt-14">
         <h2 className="font-serif text-4xl text-ivory">Mission profile: which fits better?</h2>
         <div className="mt-6 grid gap-6 lg:grid-cols-2">
@@ -252,6 +276,17 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
           <ul className="mt-4 space-y-2 text-sm leading-7">
             <li><Link href={`/aircraft/${a.slug}`} className="text-gold-bright">{a.name} specifications</Link></li>
             <li><Link href={`/aircraft/${b.slug}`} className="text-gold-bright">{b.name} specifications</Link></li>
+            {item.sources
+              ? comparisons
+                  .filter((other) => other.sources && other.slug !== item.slug)
+                  .map((other) => (
+                    <li key={other.slug}>
+                      <Link href={`/compare/${other.slug}`} className="text-gold-bright">
+                        {getAircraft(other.aSlug)?.name} vs {getAircraft(other.bSlug)?.name}
+                      </Link>
+                    </li>
+                  ))
+              : null}
             {hubs.map((hub) => (
               <li key={hub.slug}><Link href={`/aircraft/class/${hub.slug}`} className="text-gold-bright">{hub.name} class guide</Link></li>
             ))}

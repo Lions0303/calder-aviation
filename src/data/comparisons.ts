@@ -13,6 +13,9 @@ export type ComparisonPage = {
   preBuy: string[];
   resale: string[];
   faqs: CompareFaq[];
+  published?: string;
+  sources?: { url: string; label: string }[];
+  extraRows?: { label: string; a: string; b: string }[];
 };
 
 export const comparisons: ComparisonPage[] = [
@@ -664,6 +667,150 @@ export const comparisons: ComparisonPage[] = [
           "Yes. Contact the advisory desk at advisory@calderaviation.com for a confidential review.",
       },
     ],
+  },
+  {
+    slug: "beechcraft-king-air-360-vs-beechcraft-king-air-260",
+    aSlug: "beechcraft-king-air-360",
+    bSlug: "beechcraft-king-air-260",
+    titleTag: "King Air 360 vs King Air 260: Buyer's Comparison",
+    metaDescription: "King Air 360 vs King Air 260: compare Textron's published range, cruise speed, seating, cabin length, baggage, engines and takeoff figures.",
+    summary: "Two current twin-engine King Air turboprops compared on published specifications.",
+    intro: [
+      "The Beechcraft King Air 360 and King Air 260 are twin-engine turboprops, and both have cabins that are 57 in high and 54 in wide. The main differences are cabin length, seating and baggage capacity. Both models are certified and in service.",
+      "Textron Aviation lists the King Air 360 with a 19 ft 6 in cabin and up to 11 occupants, and the King Air 260 with a 16 ft 8 in cabin and up to 9 occupants. Their published maximum cruise speeds are close: 312 ktas and 310 ktas, respectively."
+    ],
+    aFits: [
+      "Buyers who regularly carry larger groups: Textron lists up to 11 occupants for the King Air 360, compared with up to 9 for the King Air 260.",
+      "Missions that need more baggage room. Textron lists 71.3 cu ft (1,150 lb) for the King Air 360 and 55.3 cu ft (550 lb) for the King Air 260.",
+      "Operators who want the longer published range: 1,806 nm, compared with 1,720 nm for the King Air 260."
+    ],
+    bFits: [
+      "Buyers whose usual group fits within the King Air 260's limit of 9 occupants and who do not need the longer cabin.",
+      "Operations from shorter runways. Textron lists a 2,111 ft takeoff distance for the King Air 260; check performance for the actual airport, weight and weather.",
+      "Buyers who want a King Air with Collins Aerospace Pro Line Fusion avionics, digital pressurization and the IS&S ThrustSense autothrottle."
+    ],
+    preBuy: [
+      "For the King Air 360, review Pratt & Whitney Canada PT6A-60A records, propeller records and the maintenance history of both engines.",
+      "For the King Air 260, review Pratt & Whitney Canada PT6A-52 records and Hartzell propeller records.",
+      "For both, confirm the installed seating and avionics, check whether any engine program can be transferred, and inspect for corrosion, landing gear condition and airworthiness directive compliance."
+    ],
+    resale: [
+      "Describe the aircraft by its exact model and include the current seating layout, because passenger and baggage needs often decide between these two models.",
+      "Keep engine, propeller, airframe and avionics records together and note any completed inspections or upcoming maintenance."
+    ],
+    faqs: [
+      {
+        question: "What is the main difference between the King Air 360 and the King Air 260?",
+        answer: "The King Air 360 has a longer cabin, 19 ft 6 in compared with 16 ft 8 in for the King Air 260, and seats up to 11 occupants compared with up to 9. It uses two Pratt & Whitney Canada PT6A-60A engines rated at 1,050 shp each; the King Air 260 uses two PT6A-52 engines rated at 850 shp each."
+      },
+      {
+        question: "Which has the longer range, the King Air 360 or the King Air 260?",
+        answer: "Textron Aviation publishes a maximum range of 1,806 nm for the King Air 360 and 1,720 nm for the King Air 260. Actual range depends on payload, weather, routing and reserves."
+      },
+      {
+        question: "How do the King Air 360 and King Air 260 compare on takeoff distance?",
+        answer: "Textron Aviation lists a takeoff field length of 3,300 ft for the King Air 360 and a takeoff distance of 2,111 ft for the King Air 260. Use the aircraft flight manual to calculate performance for a specific flight."
+      },
+      {
+        question: "How do these models compare with the King Air 350i and King Air 250?",
+        answer: "The King Air 350i and King Air 250 are pre-owned models in the Calder directory. The 360 and the 350i are each listed with a 19 ft 6 in cabin, and the 260 and the 250 are each listed with a 16 ft 8 in cabin. Their published equipment and other specifications differ, so compare the individual model pages and aircraft records."
+      }
+    ],
+    published: "2026-12-31",
+    sources: [
+      {
+        url: "https://beechcraft.txtav.com/en/king-air-360",
+        label: "Textron Aviation King Air 360 product page"
+      },
+      {
+        url: "https://beechcraft.txtav.com/en/king-air-260",
+        label: "Textron Aviation King Air 260 product page"
+      }
+    ],
+    extraRows: [
+      {
+        label: "Published takeoff figure",
+        a: "3,300 ft (takeoff field length)",
+        b: "2,111 ft (takeoff distance)"
+      },
+      {
+        label: "Maximum takeoff weight",
+        a: "15,000 lb",
+        b: "12,500 lb"
+      }
+    ]
+  },
+  {
+    slug: "beechcraft-king-air-350i-vs-beechcraft-king-air-250",
+    aSlug: "beechcraft-king-air-350i",
+    bSlug: "beechcraft-king-air-250",
+    titleTag: "King Air 350i vs King Air 250: Pre-Owned Comparison",
+    metaDescription: "King Air 350i vs King Air 250 for pre-owned buyers: compare cabin size, passengers, range, baggage and avionics using Textron's published specifications.",
+    summary: "Two pre-owned twin-engine King Air turboprops compared on published specifications.",
+    intro: [
+      "The Beechcraft King Air 350i and King Air 250 are pre-owned twin-engine turboprops that remain in service. Both have a cabin 57 in high and 54 in wide, but Textron Aviation's published figures give the King Air 350i the longer cabin and more baggage capacity.",
+      "The figures here come from Textron Aviation's product pages archived in April 2015 for the King Air 350i and January 2016 for the King Air 250. The King Air 250 data describe the standard model, not the King Air 250 EP. Later publications, modifications and upgrades may change the details of an individual aircraft."
+    ],
+    aFits: [
+      "Buyers who need more cabin length: 19 ft 6 in for the King Air 350i, compared with 16 ft 8 in for the King Air 250.",
+      "Groups that carry more baggage. Textron lists 71 cu ft (1,150 lb) for the King Air 350i and 55 cu ft (550 lb) for the King Air 250.",
+      "Missions carrying up to 11 passengers, compared with the King Air 250's published maximum of 10."
+    ],
+    bFits: [
+      "Buyers whose group has no more than 10 passengers and whose trips fit within the published 1,726 nm maximum range.",
+      "Operations involving shorter runways: Textron lists a 2,111 ft takeoff distance for the standard King Air 250.",
+      "Buyers who prefer the Rockwell Collins Pro Line Fusion flight deck that Textron described for the King Air 250 in 2016."
+    ],
+    preBuy: [
+      "For the King Air 350i, confirm whether the aircraft retains its original Rockwell Collins Pro Line 21 flight deck or has been upgraded, and review records for any changes.",
+      "For the King Air 250, distinguish the standard aircraft from the King Air 250 EP and confirm which weight limits and flight manual supplements apply.",
+      "For both, review engine hot-section and overhaul records, propellers, landing gear, corrosion history, damage history and airworthiness directive compliance."
+    ],
+    resale: [
+      "List cabin and avionics upgrades separately from original equipment, with supporting approval and installation records.",
+      "Prepare a clear summary of engine and propeller status for both engines, along with the current passenger seating configuration."
+    ],
+    faqs: [
+      {
+        question: "What is the difference between the King Air 350i and the King Air 250?",
+        answer: "Textron Aviation's archived product pages list the King Air 350i with a 19 ft 6 in cabin, up to 11 passengers and two PT6A-60A engines. They list the standard King Air 250 with a 16 ft 8 in cabin, up to 10 passengers and two PT6A-52 engines."
+      },
+      {
+        question: "Which has more range, the King Air 350i or the King Air 250?",
+        answer: "Textron Aviation's archived pages list a maximum range of 1,792 nm for the King Air 350i and 1,726 nm for the standard King Air 250. Later publications may list different figures, and actual range varies with the flight."
+      },
+      {
+        question: "Do the King Air 350i and King Air 250 have the same avionics?",
+        answer: "Not in the original configurations described by Textron Aviation. Its 2015 page describes Rockwell Collins Pro Line 21 for the King Air 350i, and its 2016 page describes Rockwell Collins Pro Line Fusion for the King Air 250. Check the equipment installed in the aircraft you are considering."
+      },
+      {
+        question: "Are the King Air 350i and King Air 250 still in service?",
+        answer: "Yes. Calder lists both as in-service, pre-owned aircraft. Buyers also considering the later King Air 360 and King Air 260 can use the separate comparison of those two models."
+      }
+    ],
+    published: "2026-12-31",
+    sources: [
+      {
+        url: "https://web.archive.org/web/20150426164057/http://beechcraft.txtav.com/en/king-air-350i",
+        label: "Textron Aviation King Air 350i product page (archived April 2015)"
+      },
+      {
+        url: "https://web.archive.org/web/20160123214453/http://beechcraft.txtav.com/en/king-air-250",
+        label: "Textron Aviation King Air 250 product page (archived January 2016)"
+      }
+    ],
+    extraRows: [
+      {
+        label: "Published takeoff figure",
+        a: "3,300 ft (takeoff field length)",
+        b: "2,111 ft (takeoff distance)"
+      },
+      {
+        label: "Maximum takeoff weight",
+        a: "15,000 lb",
+        b: "12,500 lb"
+      }
+    ]
   },
 ];
 

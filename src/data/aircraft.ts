@@ -1075,6 +1075,8 @@ export const aircraftModels: AircraftModel[] = [
     manufacturer: "Textron Aviation",
     category: "Turboprop",
     rangeNm: 1806,
+    rangeLabel: "Maximum range",
+    seatingLabel: "Up to 11 occupants",
     cruiseKtas: 300,
     highSpeedKtas: 312,
     maxMach: null,
@@ -1083,7 +1085,7 @@ export const aircraftModels: AircraftModel[] = [
     cabinLengthFt: 19.5,
     passengersTypical: 8,
     passengersMax: 11,
-    baggageCuFt: 55,
+    baggageCuFt: 71.3,
     engines: "Two Pratt & Whitney Canada PT6A-60A",
     avionics: "Collins Pro Line Fusion",
     fuelBurnGph: 90,
@@ -1112,6 +1114,8 @@ export const aircraftModels: AircraftModel[] = [
       "Confirm 360-specific autothrottle and furnishings against earlier 350i aircraft.",
       "A complete logbook trail is essential; gaps are expensive to reconstruct.",
     ],
+    specNote: "Range basis, seating, and baggage capacity were checked against Textron Aviation's Beechcraft King Air 360 product page on December 31, 2026. Textron lists a maximum range of 1,806 nm, up to 11 occupants, and a baggage capacity of 71.3 cu ft (1,150 lb). Confirm the configuration of a specific aircraft.",
+    specSource: { url: "https://beechcraft.txtav.com/en/king-air-360", label: "Textron Aviation King Air 360 product page" },
   },
   {
     slug: "hondajet-elite-ii",
@@ -1827,6 +1831,7 @@ export const aircraftModels: AircraftModel[] = [
     ],
     specNote:
       "Specifications are Textron Aviation published figures from the live Beechcraft King Air 260 product page (beechcraft.txtav.com/en/king-air-260): maximum range 1,720 nm, maximum cruise speed 310 ktas, takeoff distance 2,111 ft, landing distance 2,845 ft, maximum operating altitude 35,000 ft, maximum climb rate 2,437 fpm, useful load 3,760 lb, MTOW 12,500 lb, two Pratt & Whitney Canada PT6A-52 engines (850 shp each) with Hartzell 4-blade composite propellers, Collins Aerospace Pro Line Fusion avionics with IS&S ThrustSense autothrottle, cabin 57 in high, 54 in wide, and 16 ft 8 in long, maximum occupants 9, and baggage capacity 55.3 cu ft (550 lb). Operating-cost and market-value figures are not published for this model; contact the desk for a current review.",
+    specSource: { url: "https://beechcraft.txtav.com/en/king-air-260", label: "Textron Aviation King Air 260 product page" },
   },
   {
     slug: "beechcraft-king-air-350i",
