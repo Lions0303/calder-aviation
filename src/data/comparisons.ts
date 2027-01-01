@@ -16,6 +16,7 @@ export type ComparisonPage = {
   published?: string;
   sources?: { url: string; label: string }[];
   extraRows?: { label: string; a: string; b: string }[];
+  verifiedRows?: { label: string; a: string; b: string }[];
 };
 
 export const comparisons: ComparisonPage[] = [
@@ -809,6 +810,219 @@ export const comparisons: ComparisonPage[] = [
         label: "Maximum takeoff weight",
         a: "15,000 lb",
         b: "12,500 lb"
+      }
+    ]
+  },
+  {
+    slug: "pilatus-pc-24-vs-embraer-phenom-300e",
+    aSlug: "pilatus-pc-24",
+    bSlug: "embraer-phenom-300e",
+    titleTag: "Pilatus PC-24 vs Phenom 300E: Buyer's Comparison",
+    metaDescription: "Pilatus PC-24 vs Embraer Phenom 300E: compare manufacturer range, speed, cabin, cargo access, seating and runway figures before buying.",
+    summary: "Two light jets compared on range, speed, cabin size and airport access using Pilatus and Embraer specifications.",
+    intro: [
+      "The Pilatus PC-24 and Embraer Phenom 300E have similar published ranges: Pilatus lists 2,000 nm for the PC-24 with six passengers, and Embraer's 2025 brochure lists 2,010 nm for the Phenom 300E with five occupants. The main differences are speed, cabin size and the airports each aircraft is designed to use.",
+      "Embraer lists a high-speed cruise of 464 ktas for the Phenom 300E, while Pilatus lists a maximum cruise speed of 440 KTAS for the PC-24. The PC-24 has a standard aft cargo door and is designed for paved and unpaved surfaces. Both models are in service. The Phenom figures below are for the Phenom 300E, not the newer Phenom 300EV."
+    ],
+    aFits: [
+      "Buyers who need a longer, wider cabin. Pilatus lists the PC-24 cabin at 23 ft long, 5 ft 7 in wide and 5 ft 1 in high, with a continuous flat floor.",
+      "Operators carrying bulky equipment or a mix of passengers and cargo: the PC-24 has a standard aft cargo door and flexible interior configurations.",
+      "Missions that use unpaved airfields. Pilatus describes the PC-24 landing gear as designed for operations from paved and unpaved surfaces."
+    ],
+    bFits: [
+      "Buyers who prioritize cruise speed: Embraer lists 464 ktas high-speed cruise for the Phenom 300E.",
+      "Groups whose usual passenger count fits the Phenom 300E's six standard passenger seats, or its maximum of up to 10 passengers.",
+      "Buyers who want Garmin G3000 Prodigy Touch avionics and 84 cu ft of total baggage and stowage."
+    ],
+    preBuy: [
+      "For the PC-24, review the aircraft's operating history, including any unpaved-airfield use, and inspect the landing gear, tires, cargo door and baggage compartment.",
+      "For the Phenom, confirm from the records that the aircraft is a Phenom 300E rather than another Phenom 300 variant, and confirm the installed Garmin equipment and software.",
+      "For both, review engine and airframe maintenance records, maintenance program transfer terms, damage history, corrosion and airworthiness directive compliance."
+    ],
+    resale: [
+      "State the exact aircraft model and year, and describe the installed seating layout so buyers can compare it with the manufacturer's standard figures.",
+      "Keep airframe, engine and avionics records together, and list completed inspections and upgrades with supporting documents."
+    ],
+    faqs: [
+      {
+        question: "Which has more range, the Pilatus PC-24 or the Embraer Phenom 300E?",
+        answer: "Their published ranges are nearly the same, under different passenger loads. Pilatus lists 2,000 nm for the PC-24 with six passengers, and Embraer's 2025 brochure lists 2,010 nm for the Phenom 300E with five occupants. Actual range depends on payload, weather, routing and reserves."
+      },
+      {
+        question: "Which is faster, the PC-24 or the Phenom 300E?",
+        answer: "Embraer lists a high-speed cruise of 464 ktas for the Phenom 300E. Pilatus lists a maximum cruise speed of 440 KTAS for the PC-24 at flight level 280."
+      },
+      {
+        question: "Can the Pilatus PC-24 operate from unpaved runways?",
+        answer: "Pilatus states that the PC-24 has dual-wheel main landing gear with low-pressure tires designed for operations from paved and unpaved surfaces. Operators still need to check the aircraft flight manual and the conditions of the specific runway."
+      },
+      {
+        question: "How much baggage do the PC-24 and Phenom 300E carry?",
+        answer: "Pilatus lists the PC-24 baggage compartment at 90 cu ft with the aft partition in the forward position and 51 cu ft with it in the aft position. Embraer lists 84 cu ft of total baggage and stowage for the Phenom 300E."
+      }
+    ],
+    published: "2027-01-01",
+    sources: [
+      {
+        url: "https://www.pilatus-aircraft.com/assets/files/PC-24-Just-The-Facts_2026-05-22-083119_osoc.pdf",
+        label: "Pilatus PC-24 Just The Facts (2026)"
+      },
+      {
+        url: "https://www.embraer.com/media/prehi32t/114-2025-brochure-phenom-300e-18-fb-eletronic.pdf",
+        label: "Embraer Phenom 300E brochure (2025)"
+      }
+    ],
+    verifiedRows: [
+      {
+        label: "Published range",
+        a: "2,000 nm (6 passengers)",
+        b: "2,010 nm (5 occupants)"
+      },
+      {
+        label: "Cruise speed",
+        a: "440 KTAS maximum cruise",
+        b: "464 ktas high-speed cruise"
+      },
+      {
+        label: "Maximum operating altitude",
+        a: "45,000 ft",
+        b: "45,000 ft"
+      },
+      {
+        label: "Seating",
+        a: "Up to 11 passengers and 1 pilot",
+        b: "6 standard passengers; up to 10 passengers"
+      },
+      {
+        label: "Baggage",
+        a: "90 cu ft, or 51 cu ft depending on aft partition position",
+        b: "84 cu ft total baggage and stowage"
+      },
+      {
+        label: "Published takeoff figure",
+        a: "3,090 ft balanced field length (MTOW, sea level, ISA, dry paved runway)",
+        b: "3,209 ft takeoff distance (MTOW, sea level, ISA)"
+      },
+      {
+        label: "Engines",
+        a: "Two Williams International FJ44-4A",
+        b: "Pratt & Whitney Canada PW535E1"
+      },
+      {
+        label: "Avionics",
+        a: "Pilatus Advanced Cockpit Environment",
+        b: "Garmin G3000 Prodigy Touch"
+      }
+    ]
+  },
+  {
+    slug: "bombardier-challenger-650-vs-dassault-falcon-2000lxs",
+    aSlug: "bombardier-challenger-650",
+    bSlug: "dassault-falcon-2000lxs",
+    titleTag: "Challenger 650 vs Falcon 2000LXS: Buyer's Comparison",
+    metaDescription: "Bombardier Challenger 650 vs Dassault Falcon 2000LXS: compare range, passengers, cabin dimensions, baggage and runway figures from both manufacturers.",
+    summary: "Two large-cabin business jets with the same published 4,000 nm range, compared using Bombardier and Dassault specifications.",
+    intro: [
+      "Bombardier and Dassault both publish a range of 4,000 nm for the Challenger 650 and the Falcon 2000LXS, respectively, but under different passenger loads: six passengers for the Challenger 650 and eight for the Falcon 2000LXS.",
+      "The Challenger 650 is wider and seats more passengers: Bombardier lists a cabin width of 7 ft 11 in and up to 12 passengers. Dassault lists the Falcon 2000LXS at 7 ft 8 in wide and 6 ft 2 in high, with up to 8–10 passengers, and publishes a shorter takeoff distance. Both models are in service."
+    ],
+    aFits: [
+      "Buyers who carry larger groups: Bombardier lists available seating for up to 12 passengers on the Challenger 650.",
+      "Passengers who value cabin width. The Challenger 650 cabin is 7 ft 11 in wide, three inches wider than the Falcon 2000LXS.",
+      "Buyers looking for the Bombardier Vision flight deck listed in Bombardier's current Challenger 650 fact sheet; confirm the installed avionics on the specific aircraft."
+    ],
+    bFits: [
+      "Operators using airports with shorter runways. Dassault lists a takeoff distance of 4,675 ft at sea level, ISA and maximum takeoff weight, compared with 5,640 ft listed by Bombardier for the Challenger 650.",
+      "Buyers who want more cabin headroom and length: the Falcon 2000LXS cabin is 6 ft 2 in high and 26.18 ft long.",
+      "Missions where published maximum altitude matters. Dassault lists 47,000 ft for the Falcon 2000LXS, compared with 41,000 ft for the Challenger 650."
+    ],
+    preBuy: [
+      "For the Challenger 650, confirm which flight deck, connectivity and seating layout are installed, and review GE CF34-3B engine records.",
+      "For the Falcon 2000LXS, confirm the exact Falcon 2000 variant from the records, check whether options such as FalconEye are installed, and review Pratt & Whitney Canada PW308C engine records.",
+      "For both, check maintenance program transfer terms, upcoming inspections, cabin condition, corrosion, damage history and airworthiness directive compliance."
+    ],
+    resale: [
+      "Document the current interior layout, flight deck and connectivity equipment, separating original equipment from later upgrades.",
+      "Provide complete airframe and engine logs and a summary of maintenance program status before presenting the aircraft to buyers."
+    ],
+    faqs: [
+      {
+        question: "Do the Challenger 650 and Falcon 2000LXS have the same range?",
+        answer: "Both manufacturers publish 4,000 nm. Bombardier's figure assumes six passengers and two crew with NBAA IFR reserves, while Dassault's figure is for eight passengers with NBAA IFR reserves. Actual range depends on payload, weather, routing and reserves."
+      },
+      {
+        question: "Which carries more passengers, the Challenger 650 or the Falcon 2000LXS?",
+        answer: "Bombardier lists the Challenger 650 with up to 12 passengers. Dassault lists the Falcon 2000LXS with up to 8–10 passengers. The seating in an individual aircraft depends on its completion."
+      },
+      {
+        question: "How do the Challenger 650 and Falcon 2000LXS cabins compare?",
+        answer: "The Challenger 650 cabin is 6 ft 0 in high, 7 ft 11 in wide and 25 ft 7 in long. The Falcon 2000LXS cabin is 6 ft 2 in high, 7 ft 8 in wide and 26.18 ft long. Bombardier lists 115 cu ft of baggage space, and Dassault lists a baggage volume of 130.6 cu ft."
+      },
+      {
+        question: "Which needs less runway for takeoff?",
+        answer: "Dassault publishes a takeoff distance of 4,675 ft for the Falcon 2000LXS, and Bombardier publishes 5,640 ft for the Challenger 650, both at sea level, ISA and maximum takeoff weight. Calculate performance for the actual airport, weight and weather using the aircraft flight manual."
+      }
+    ],
+    published: "2027-01-01",
+    sources: [
+      {
+        url: "https://bombardier.com/sites/default/files/2026-08/Bombardier-Challenger-650-Factsheet-EN.pdf",
+        label: "Bombardier Challenger 650 fact sheet"
+      },
+      {
+        url: "https://bombardier.com/en/aircraft/challenger-650",
+        label: "Bombardier Challenger 650 product page"
+      },
+      {
+        url: "https://www.dassaultfalcon.com/businessjets/falcon-2000lxs/",
+        label: "Dassault Falcon 2000LXS product page"
+      }
+    ],
+    verifiedRows: [
+      {
+        label: "Published range",
+        a: "4,000 nm (6 passengers, 2 crew)",
+        b: "4,000 nm (8 passengers)"
+      },
+      {
+        label: "Maximum operating Mach",
+        a: "Mach 0.85",
+        b: "Mach 0.86"
+      },
+      {
+        label: "Maximum operating altitude",
+        a: "41,000 ft",
+        b: "47,000 ft"
+      },
+      {
+        label: "Seating",
+        a: "Up to 12 passengers",
+        b: "Up to 8–10 passengers"
+      },
+      {
+        label: "Cabin dimensions",
+        a: "6 ft 0 in high, 7 ft 11 in wide, 25 ft 7 in long",
+        b: "6 ft 2 in high, 7 ft 8 in wide, 26.18 ft long"
+      },
+      {
+        label: "Baggage",
+        a: "115 cu ft",
+        b: "130.6 cu ft"
+      },
+      {
+        label: "Published takeoff figure",
+        a: "5,640 ft (sea level, ISA, MTOW)",
+        b: "4,675 ft (sea level, ISA, MTOW)"
+      },
+      {
+        label: "Engines",
+        a: "GE CF34-3B",
+        b: "Two Pratt & Whitney Canada PW308C"
+      },
+      {
+        label: "Avionics",
+        a: "Bombardier Vision flight deck (current Bombardier fact sheet)",
+        b: "Dassault EASy flight deck"
       }
     ]
   },

@@ -117,6 +117,9 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
     });
     rows.push(...item.extraRows);
   }
+  if (item.verifiedRows) {
+    rows.splice(2, rows.length - 2, ...item.verifiedRows);
+  }
 
   const graph = [
     {
@@ -176,7 +179,7 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
       <section className="mt-12">
         <h2 className="font-serif text-4xl text-ivory">Side-by-side specifications</h2>
         <p className="mt-3 max-w-3xl text-sm leading-7 text-slate">
-          Manufacturer-published figures from the Calder aircraft directory. Actual aircraft vary by completion, weight,
+          {item.verifiedRows ? "Manufacturer-published figures from the sources listed below, checked January 1, 2027." : "Manufacturer-published figures from the Calder aircraft directory."} Actual aircraft vary by completion, weight,
           equipment, and condition. Prices and market values are not shown; contact the desk for a current review.
         </p>
         <p className="mt-3 text-xs uppercase tracking-[0.14em] text-slate md:hidden">Scroll sideways to compare</p>

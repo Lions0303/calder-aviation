@@ -196,6 +196,7 @@ export const aircraftClasses: AircraftClass[] = [
       },
     ],
     related: [
+      { href: "/compare/bombardier-challenger-650-vs-dassault-falcon-2000lxs", label: "Bombardier Challenger 650 vs Dassault Falcon 2000LXS" },
       { href: "/insights/private-jet-operating-costs-by-class-2027", label: "Private jet operating costs by class" },
       { href: "/insights/how-much-does-a-private-jet-cost", label: "How much does a private jet cost" },
       { href: "/insights/aircraft-records-and-logbooks-guide", label: "Aircraft records and logbooks guide" },
@@ -451,6 +452,7 @@ export const aircraftClasses: AircraftClass[] = [
       },
     ],
     related: [
+      { href: "/compare/pilatus-pc-24-vs-embraer-phenom-300e", label: "Pilatus PC-24 vs Embraer Phenom 300E" },
       { href: "/insights/embraer-phenom-300e-vs-cessna-citation-cj4-gen2", label: "Embraer Phenom 300E vs Citation CJ4 Gen2" },
       { href: "/insights/pilatus-pc-12-ngx-vs-beechcraft-king-air-360", label: "Pilatus PC-12 NGX vs Beechcraft King Air 360" },
       { href: "/insights/private-jet-operating-costs-by-class-2027", label: "Private jet operating costs by class" },
